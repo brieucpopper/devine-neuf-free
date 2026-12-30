@@ -2,70 +2,200 @@
   {
     "theme": "gastronomie",
     "question": "Cite 9 fromages français à pâte molle",
-    "reponses": ["Camembert", "Brie de Meaux", "Munster", "Maroilles", "Livarot", "Pont-l'Évêque", "Chaource", "Neufchâtel", "Coulommiers", "Époisses", "Vacherin Mont-d'Or", "Saint-Marcellin"],
+    "reponses": [
+      { "texte": "Camembert", "points": 1 },
+      { "texte": "Brie de Meaux", "points": 1 },
+      { "texte": "Munster", "points": 2 },
+      { "texte": "Maroilles", "points": 2 },
+      { "texte": "Livarot", "points": 2 },
+      { "texte": "Pont-l'Évêque", "points": 1 },
+      { "texte": "Chaource", "points": 5 },
+      { "texte": "Neufchâtel", "points": 2 },
+      { "texte": "Coulommiers", "points": 1 },
+      { "texte": "Époisses", "points": 2 },
+      { "texte": "Vacherin Mont-d'Or", "points": 5 },
+      { "texte": "Saint-Marcellin", "points": 5 }
+    ],
     "bombe": "Comté",
     "difficulte": 2
   },
   {
     "theme": "gastronomie",
     "question": "Cite 9 cocktails à base de rhum",
-    "reponses": ["Mojito", "Piña colada", "Daiquiri", "Ti'punch", "Cuba libre", "Hurricane", "Maï Taï", "Dark 'n' Stormy", "Planteur", "Zombie", "Bahama Mama", "El Presidente"],
+    "reponses": [
+      { "texte": "Mojito", "points": 1 },
+      { "texte": "Piña colada", "points": 1 },
+      { "texte": "Daiquiri", "points": 1 },
+      { "texte": "Ti'punch", "points": 1 },
+      { "texte": "Cuba libre", "points": 1 },
+      { "texte": "Hurricane", "points": 2 },
+      { "texte": "Maï Taï", "points": 2 },
+      { "texte": "Dark 'n' Stormy", "points": 2 },
+      { "texte": "Planteur", "points": 2 },
+      { "texte": "Zombie", "points": 5 },
+      { "texte": "Bahama Mama", "points": 5 },
+      { "texte": "El Presidente", "points": 5 }
+    ],
     "bombe": "Caipirinha",
     "difficulte": 3
   },
   {
     "theme": "gastronomie",
     "question": "Cite 9 fromages italiens",
-    "reponses": ["Mozzarella", "Parmesan", "Gorgonzola", "Burrata", "Ricotta", "Pecorino", "Taleggio", "Provolone", "Asiago", "Mascarpone", "Fontina", "Scamorza"],
+    "reponses": [
+      { "texte": "Mozzarella", "points": 1 },
+      { "texte": "Parmesan", "points": 1 },
+      { "texte": "Gorgonzola", "points": 1 },
+      { "texte": "Burrata", "points": 1 },
+      { "texte": "Ricotta", "points": 1 },
+      { "texte": "Pecorino", "points": 2 },
+      { "texte": "Taleggio", "points": 2 },
+      { "texte": "Provolone", "points": 2 },
+      { "texte": "Asiago", "points": 2 },
+      { "texte": "Mascarpone", "points": 2 },
+      { "texte": "Fontina", "points": 5 },
+      { "texte": "Scamorza", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 1
   },
   {
     "theme": "gastronomie",
     "question": "Cite 9 pâtisseries ou viennoiseries à base de pâte feuilletée",
-    "reponses": ["Croissant", "Pain au chocolat", "Mille-feuille", "Galette des rois", "Pithiviers", "Palmier", "Chausson aux pommes", "Vol-au-vent", "Bouchée à la reine", "Allumette", "Sacristain", "Pain aux raisins"],
+    "reponses": [
+      { "texte": "Croissant", "points": 1 },
+      { "texte": "Pain au chocolat", "points": 1 },
+      { "texte": "Mille-feuille", "points": 2 },
+      { "texte": "Galette des rois", "points": 1 },
+      { "texte": "Pithiviers", "points": 5 },
+      { "texte": "Palmier", "points": 2 },
+      { "texte": "Chausson aux pommes", "points": 1 },
+      { "texte": "Vol-au-vent", "points": 2 },
+      { "texte": "Bouchée à la reine", "points": 2 },
+      { "texte": "Allumette", "points": 5 },
+      { "texte": "Sacristain", "points": 5 },
+      { "texte": "Pain aux raisins", "points": 2 }
+    ],
     "bombe": "Éclair au chocolat",
     "difficulte": 2
   },
   {
     "theme": "gastronomie",
     "question": "Cite 9 plats de pâtes de la cuisine italienne",
-    "reponses": ["Spaghetti bolognaise", "Pâtes carbonara", "Lasagnes", "Penne all'arrabbiata", "Pâtes à l'amatriciana", "Fettuccine alfredo", "Pâtes à la putanesca", "Cacio e pepe", "Spaghetti alle vongole", "Cannellonis", "Pâtes à la Norma", "Pâtes au pesto"],
+    "reponses": [
+      { "texte": "Spaghetti bolognaise", "points": 1 },
+      { "texte": "Pâtes carbonara", "points": 1 },
+      { "texte": "Lasagnes", "points": 1 },
+      { "texte": "Penne all'arrabbiata", "points": 2 },
+      { "texte": "Pâtes à l'amatriciana", "points": 2 },
+      { "texte": "Fettuccine alfredo", "points": 2 },
+      { "texte": "Pâtes à la putanesca", "points": 5 },
+      { "texte": "Cacio e pepe", "points": 2 },
+      { "texte": "Spaghetti alle vongole", "points": 2 },
+      { "texte": "Cannellonis", "points": 1 },
+      { "texte": "Pâtes à la Norma", "points": 5 },
+      { "texte": "Pâtes au pesto", "points": 1 }
+    ],
     "bombe": null,
     "difficulte": 2
   },
   {
     "theme": "gastronomie",
     "question": "Cite 9 fromages français au lait de chèvre",
-    "reponses": ["Sainte-Maure de Touraine", "Crottin de Chavignol", "Valençay", "Pouligny-Saint-Pierre", "Selles-sur-Cher", "Chabichou du Poitou", "Picodon", "Rocamadour", "Banon", "Mâconnais", "Charolais", "Chevrotin"],
+    "reponses": [
+      { "texte": "Sainte-Maure de Touraine", "points": 1 },
+      { "texte": "Crottin de Chavignol", "points": 1 },
+      { "texte": "Valençay", "points": 1 },
+      { "texte": "Pouligny-Saint-Pierre", "points": 2 },
+      { "texte": "Selles-sur-Cher", "points": 2 },
+      { "texte": "Chabichou du Poitou", "points": 2 },
+      { "texte": "Picodon", "points": 2 },
+      { "texte": "Rocamadour", "points": 1 },
+      { "texte": "Banon", "points": 2 },
+      { "texte": "Mâconnais", "points": 5 },
+      { "texte": "Charolais", "points": 5 },
+      { "texte": "Chevrotin", "points": 5 }
+    ],
     "bombe": "Ossau-Iraty",
     "difficulte": 3
   },
   {
     "theme": "gastronomie",
     "question": "Cite 9 vins AOP de la vallée du Rhône",
-    "reponses": ["Châteauneuf-du-Pape", "Côte-Rôtie", "Hermitage", "Crozes-Hermitage", "Gigondas", "Vacqueyras", "Cornas", "Condrieu", "Saint-Joseph", "Lirac", "Tavel", "Rasteau"],
+    "reponses": [
+      { "texte": "Châteauneuf-du-Pape", "points": 1 },
+      { "texte": "Côte-Rôtie", "points": 1 },
+      { "texte": "Hermitage", "points": 1 },
+      { "texte": "Crozes-Hermitage", "points": 2 },
+      { "texte": "Gigondas", "points": 1 },
+      { "texte": "Vacqueyras", "points": 2 },
+      { "texte": "Cornas", "points": 2 },
+      { "texte": "Condrieu", "points": 2 },
+      { "texte": "Saint-Joseph", "points": 2 },
+      { "texte": "Lirac", "points": 5 },
+      { "texte": "Tavel", "points": 5 },
+      { "texte": "Rasteau", "points": 5 }
+    ],
     "bombe": "Sancerre",
     "difficulte": 3
   },
   {
     "theme": "gastronomie",
     "question": "Cite 9 légumes courants du potager",
-    "reponses": ["Carotte", "Tomate", "Courgette", "Poireau", "Oignon", "Radis", "Aubergine", "Chou-fleur", "Épinards", "Haricots verts", "Concombre", "Poivron"],
+    "reponses": [
+      { "texte": "Carotte", "points": 1 },
+      { "texte": "Tomate", "points": 1 },
+      { "texte": "Courgette", "points": 1 },
+      { "texte": "Poireau", "points": 1 },
+      { "texte": "Oignon", "points": 1 },
+      { "texte": "Radis", "points": 2 },
+      { "texte": "Aubergine", "points": 2 },
+      { "texte": "Chou-fleur", "points": 5 },
+      { "texte": "Épinards", "points": 5 },
+      { "texte": "Haricots verts", "points": 2 },
+      { "texte": "Concombre", "points": 2 },
+      { "texte": "Poivron", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 1
   },
   {
     "theme": "gastronomie",
     "question": "Cite 9 plats de la cuisine japonaise (hors sushi)",
-    "reponses": ["Ramen", "Udon", "Soba", "Tempura", "Yakitori", "Tonkatsu", "Karaage", "Gyoza", "Onigiri", "Okonomiyaki", "Soupe miso", "Donburi"],
+    "reponses": [
+      { "texte": "Ramen", "points": 1 },
+      { "texte": "Udon", "points": 2 },
+      { "texte": "Soba", "points": 2 },
+      { "texte": "Tempura", "points": 1 },
+      { "texte": "Yakitori", "points": 2 },
+      { "texte": "Tonkatsu", "points": 5 },
+      { "texte": "Karaage", "points": 5 },
+      { "texte": "Gyoza", "points": 1 },
+      { "texte": "Onigiri", "points": 2 },
+      { "texte": "Okonomiyaki", "points": 2 },
+      { "texte": "Soupe miso", "points": 1 },
+      { "texte": "Donburi", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 2
   },
   {
     "theme": "gastronomie",
     "question": "Cite 9 plats emblématiques de la cuisine française",
-    "reponses": ["Blanquette de veau", "Bœuf bourguignon", "Pot-au-feu", "Coq au vin", "Cassoulet", "Choucroute garnie", "Ratatouille", "Bouillabaisse", "Quiche lorraine", "Soupe à l'oignon", "Fondue savoyarde", "Confit de canard"],
+    "reponses": [
+      { "texte": "Blanquette de veau", "points": 1 },
+      { "texte": "Bœuf bourguignon", "points": 1 },
+      { "texte": "Pot-au-feu", "points": 1 },
+      { "texte": "Coq au vin", "points": 1 },
+      { "texte": "Cassoulet", "points": 1 },
+      { "texte": "Choucroute garnie", "points": 2 },
+      { "texte": "Ratatouille", "points": 2 },
+      { "texte": "Bouillabaisse", "points": 2 },
+      { "texte": "Quiche lorraine", "points": 2 },
+      { "texte": "Soupe à l'oignon", "points": 5 },
+      { "texte": "Fondue savoyarde", "points": 5 },
+      { "texte": "Confit de canard", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 1
   }

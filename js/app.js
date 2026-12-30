@@ -1,4 +1,6 @@
-/* Devine Neuf — jeu de soirée trivia, 100 % hors-ligne, sans dépendance. */
+/* Devine Neuf — jeu de soirée trivia, 100 % hors-ligne, sans dépendance.
+   Principe : une équipe devine à voix haute, l'équipe adverse coche les réponses citées
+   sur l'écran (liste de 9 réponses + bombe éventuelle) pendant 60 secondes. */
 "use strict";
 
 /* ---------------- données ---------------- */
@@ -14,82 +16,60 @@ const THEMES = {
   "culture-generale": { label: "Culture générale",  emoji: "🎲" },
   "france":           { label: "France",            emoji: "🇫🇷" },
 };
-const TEAM_COLORS = ["#ef476f", "#4cc9f0", "#06d6a0", "#ffd166"];
+const TEAM_COLORS = ["#16c9b9", "#ffcb47", "#ff6b8b", "#6fc3ff"];
 const TURN_SECONDS = 60;
-const PTS_ANSWER = 10;
-const PTS_ALL9 = 20;
-const PTS_BOMB = -10;
+const BOMB_POINTS = -5;
+const HOME_SVG = `<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg>`;
+const NEXT_SVG = `<svg viewBox="0 0 44 24" fill="#fff"><path d="M4 3l14 9-14 9z"/><path d="M20 3l14 9-14 9z"/><rect x="36" y="3" width="4" height="18" rx="1.5"/></svg>`;
 
 const QUESTIONS = (window.DEVINE_NEUF_QUESTIONS || []).filter((q) =>
-  q && q.theme && q.question && Array.isArray(q.reponses) && q.reponses.length >= 9);
+  q && q.question && Array.isArray(q.reponses) &&
+  q.reponses.filter((r) => r && typeof r.texte === "string" && [1, 2, 5].includes(r.points)).length >= 9);
 
 /* ---------------- utilitaires ---------------- */
 const $ = (sel) => document.querySelector(sel);
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const shuffle = (arr) => { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const displayQuestion = (q) => String(q).replace(/^Cite\b/i, "Citez");
+const plural = (n, s) => `${n} ${s}${n > 1 ? "s" : ""}`;
 
-function normalize(s) {
-  return String(s).toLowerCase()
-    .normalize("NFD").replace(/[\u0300-\u036f]/g, "") // accents
-    .replace(/[’'`´]/g, " ")
-    .replace(/[^a-z0-9 ]/g, " ")
-    .replace(/\b(le|la|les|l|un|une|du|de|des|d)\b/g, " ") // articles
-    .replace(/\s+/g, " ").trim();
-}
-function levenshtein(a, b) {
-  if (a === b) return 0;
-  const m = a.length, n = b.length;
-  if (!m || !n) return Math.max(m, n);
-  let prev = Array.from({ length: n + 1 }, (_, i) => i);
-  for (let i = 1; i <= m; i++) {
-    const cur = [i];
-    for (let j = 1; j <= n; j++) {
-      cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
-    }
-    prev = cur;
-  }
-  return prev[n];
-}
-function fuzzyEqual(guess, target) {
-  const g = normalize(guess), t = normalize(target);
-  if (!g) return false;
-  if (g === t) return true;
-  const max = Math.min(2, Math.floor(t.length / 5)); // tolérance : 1 faute < 10 car., 2 fautes ≥
-  return levenshtein(g, t) <= max && g.length >= Math.max(3, t.length - max);
-}
+const save = {
+  get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
+};
 
 /* ---------------- état ---------------- */
 const S = {
   screen: "home",
   teamCount: 2,
   rounds: 5,
-  teams: [],        // {name, color, score, jokers:{indice,temps,passer}}
+  teams: [],        // {name, color, score}
   round: 0,
   turnIndex: 0,
-  deck: [],         // questions mélangées (indices), thème par thème
-  turn: null,       // {teamIdx, q, gridAnswers, found:Set, bombHit, hint, timeLeft, over}
-  lastTurn: null,   // résultat du dernier tour
+  deck: [],         // questions mélangées
+  turn: null,       // {teamIdx, q, items:[{texte, points, selected}], bomb:{texte, points, selected}|null, timeLeft, timeUp, over}
+  lastTurn: null,
   timerId: null,
-};
-const save = {
-  get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
-  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
 };
 
 /* ---------------- rendu ---------------- */
+function stopTimer() { if (S.timerId) { clearInterval(S.timerId); S.timerId = null; } }
+
 function render() {
   stopTimer();
   const app = $("#app");
   app.innerHTML = "";
-  app.appendChild({ home: screenHome, setup: screenSetup, handoff: screenHandoff, play: screenPlay,
-                    result: screenResult, scores: screenScores, final: screenFinal, rules: screenRules }[S.screen]());
+  const screens = {
+    home: screenHome, rules: screenRules, setup: screenSetup, handoff: screenHandoff,
+    play: screenPlay, result: screenResult, scores: screenScores, final: screenFinal,
+  };
+  app.appendChild(screens[S.screen]());
 }
 
-function stopTimer() { if (S.timerId) { clearInterval(S.timerId); S.timerId = null; } }
-
-function beep(freq, ms = 90, vol = 0.12) {
+function beep(freq, ms = 80, vol = 0.1) {
   try {
     S.ac = S.ac || new (window.AudioContext || window.webkitAudioContext)();
+    if (S.ac.state === "suspended") S.ac.resume();
     const o = S.ac.createOscillator(), g = S.ac.createGain();
     o.frequency.value = freq; o.type = "sine";
     g.gain.setValueAtTime(vol, S.ac.currentTime);
@@ -99,45 +79,49 @@ function beep(freq, ms = 90, vol = 0.12) {
   } catch {}
 }
 
-/* ---------------- écrans ---------------- */
+function banner(text) {
+  return `<div class="topbar"><span></span><div class="banner">${esc(text)}</div><span></span></div>`;
+}
+
+/* ---------------- accueil ---------------- */
 function screenHome() {
   const el = document.createElement("div");
   el.className = "screen";
   const best = save.get("dn_best", null);
   el.innerHTML = `
-    <div class="logo">Devine <span class="nine">Neuf</span> 💣</div>
-    <p class="tagline">Le quiz de soirée pass-and-play<br>9 réponses · 60 secondes · attention à la bombe !</p>
+    <div class="logo">Devine <span class="nine">Neuf</span></div>
+    <p class="tagline">Le quiz de soirée à deviner entre amis<br>9 réponses · 60 secondes · gare à la bombe 💣</p>
     <div class="stack grow">
       <button class="primary menu-btn" id="btn-play">Jouer</button>
-      <button class="menu-btn" id="btn-rules">Règles</button>
-      ${best ? `<p class="center muted">Record : <b>${esc(best.name)}</b> — ${best.score} pts</p>` : ""}
+      <button class="ghost menu-btn" id="btn-rules">Règles</button>
+      ${best ? `<p class="center muted">Meilleur score : <b>${esc(best.name)}</b> — ${best.score} pts</p>` : ""}
     </div>
-    <div class="row wrap" style="justify-content:center">
-      <span class="badge">🚫 sans pub</span><span class="badge">📴 100 % hors-ligne</span><span class="badge">🪶 ultra léger</span>
+    <div class="badges">
+      <span class="badge">📴 100 % hors-ligne</span><span class="badge">🚫 sans pub</span><span class="badge">🪶 ultra léger</span>
     </div>
-    <footer>${QUESTIONS.length} questions intégrées · aucune connexion requise</footer>`;
+    <footer class="center muted small">${QUESTIONS.length} questions · aucune connexion requise</footer>`;
   el.querySelector("#btn-play").onclick = () => { S.screen = "setup"; render(); };
   el.querySelector("#btn-rules").onclick = () => { S.screen = "rules"; render(); };
   return el;
 }
 
+/* ---------------- règles ---------------- */
 function screenRules() {
   const el = document.createElement("div");
   el.className = "screen";
   el.innerHTML = `
-    <h2>Règles du jeu</h2>
-    <div class="card rules stack">
+    ${banner("Règles")}
+    <div class="card rules">
       <ol>
-        <li>De <b>2 à 4 équipes</b> jouent à tour de rôle sur le même appareil (pass-and-play).</li>
-        <li>À chaque tour, une question demande de trouver <b>9 réponses</b> en <b>60 secondes</b>.</li>
-        <li>Tape tes réponses : le jeu valide celles qui correspondent (orthographe souple, accents ignorés). <b>+${PTS_ANSWER} pts</b> par réponse.</li>
-        <li>Les <b>9 réponses affichées</b> ne sont pas les seules acceptées : d'autres bonnes réponses valident aussi !</li>
-        <li>💣 Attention à la <b>bombe</b> : certaines questions cachent une réponse-piège. La citer coûte <b>${PTS_BOMB} pts</b>.</li>
-        <li>Trouver les 9 réponses rapporte un bonus de <b>+${PTS_ALL9} pts</b>.</li>
-        <li>Chaque équipe dispose de <b>3 jokers</b> pour toute la partie : 💡 indice, ⏱️ +20 s, ⏭️ passer la question.</li>
-        <li>Après ${'<span id="r-n"></span>'} manches, l'équipe avec le plus de points gagne !</li>
+        <li>De <b>2 à 4 équipes</b> jouent à tour de rôle sur le même appareil.</li>
+        <li><b>Une équipe devine à voix haute</b> ; l'équipe adverse tient l'appareil, lit la question et <b>coche les réponses</b> citées pendant <b>60 secondes</b>.</li>
+        <li>Chaque réponse a une valeur selon sa rareté : <b>1 pt</b> (commune), <b>2 pts</b> (moyenne), <b>5 pts</b> (rare).</li>
+        <li>💣 Parfois, une <b>bombe</b> se cache en bas de la liste : si l'équipe qui devine cite la réponse piège et que l'adversaire la coche, c'est <b>${BOMB_POINTS} pts</b> !</li>
+        <li>Quand le temps est écoulé, on reste sur l'écran : on peut encore <b>cocher ou décocher</b>, puis valider avec <b>⏭</b>.</li>
+        <li>Le bouton <b>⏭</b> permet aussi de valider avant la fin du chrono.</li>
+        <li>Après chaque manche (toutes les équipes ont joué), un <b>tableau des scores</b> récapitule les points ; après ${"<span id=\"r-n\"></span>"} manches, l'équipe en tête gagne 🏆.</li>
       </ol>
-      <p>Le jeu fonctionne entièrement hors-ligne, sans publicité ni compte.</p>
+      <div class="legend"><span>⭐ commune : 1 pt</span><span>⭐⭐ moyenne : 2 pts</span><span>⭐⭐⭐ rare : 5 pts</span><span>💣 bombe : ${BOMB_POINTS} pts</span></div>
     </div>
     <button class="primary menu-btn" id="btn-back">Retour</button>`;
   el.querySelector("#r-n").textContent = S.rounds;
@@ -145,36 +129,29 @@ function screenRules() {
   return el;
 }
 
+/* ---------------- réglage de la partie ---------------- */
 function screenSetup() {
   const el = document.createElement("div");
   el.className = "screen";
   if (!S.teams.length) {
-    S.teams = [1, 2, 3, 4].map((i) => ({
-      name: "Équipe " + i, color: TEAM_COLORS[i - 1],
-      score: 0, jokers: { indice: true, temps: true, passer: true },
-    }));
+    S.teams = [1, 2, 3, 4].map((i) => ({ name: "Équipe " + i, color: TEAM_COLORS[i - 1], score: 0 }));
   }
   el.innerHTML = `
-    <h2>Nouvelle partie</h2>
+    ${banner("Nouvelle partie")}
     <div class="card stack">
       <div>
-        <label class="field">Nombre d'équipes (pass-and-play sur un appareil)</label>
+        <label class="label">Nombre d'équipes</label>
         <div class="seg" id="seg-teams"></div>
       </div>
-      <div class="teams-list" id="teams-list"></div>
+      <div class="stack" id="teams-list"></div>
       <div>
-        <label class="field">Manches (chaque équipe joue à chaque manche)</label>
+        <label class="label">Manches (chaque équipe joue à chaque manche)</label>
         <div class="seg" id="seg-rounds"></div>
       </div>
     </div>
+    ${QUESTIONS.length ? "" : `<p class="center muted">Aucune question chargée — vérifie js/questions.js</p>`}
     <button class="primary menu-btn" id="btn-start" ${QUESTIONS.length ? "" : "disabled"}>Commencer la partie</button>
-    <button class="menu-btn" id="btn-back">Retour</button>`;
-  if (!QUESTIONS.length) {
-    const warn = document.createElement("p");
-    warn.className = "muted center";
-    warn.textContent = "Aucune question chargée — vérifie js/questions.js";
-    el.insertBefore(warn, el.querySelector("#btn-start"));
-  }
+    <button class="ghost menu-btn" id="btn-back">Retour</button>`;
 
   const drawSeg = (host, values, cur, cb) => {
     values.forEach((v) => {
@@ -193,7 +170,7 @@ function screenSetup() {
     const row = document.createElement("div");
     row.className = "team-row";
     row.innerHTML = `<span class="team-dot" style="background:${S.teams[i].color}"></span>
-      <input type="text" maxlength="20" value="${esc(S.teams[i].name)}" aria-label="Nom de l'équipe ${i + 1}">`;
+      <input class="inp" type="text" maxlength="20" value="${esc(S.teams[i].name)}" aria-label="Nom de l'équipe ${i + 1}">`;
     row.querySelector("input").oninput = (e) => { S.teams[i].name = e.target.value.trim() || ("Équipe " + (i + 1)); };
     list.appendChild(row);
   }
@@ -203,16 +180,16 @@ function screenSetup() {
   return el;
 }
 
-/* ---------------- partie ---------------- */
+/* ---------------- tirage & tours ---------------- */
 function startGame() {
-  S.teams.forEach((t) => { t.score = 0; t.jokers = { indice: true, temps: true, passer: true }; });
+  S.teams.slice(0, S.teamCount).forEach((t) => { t.score = 0; });
   S.round = 0; S.turnIndex = 0;
   buildDeck();
-  nextTurn(); // crée le premier tour et affiche l'écran de passation
+  nextTurn();
 }
 
 function buildDeck() {
-  // Un tirage équilibré : on mélange chaque thème, puis on alterne les thèmes.
+  // Tirage équilibré : on mélange chaque thème puis on alterne les thèmes.
   const byTheme = {};
   Object.keys(THEMES).forEach((t) => {
     const qs = QUESTIONS.filter((q) => q.theme === t);
@@ -229,28 +206,35 @@ function buildDeck() {
     }
   }
   S.deck = shuffle(deck);
-  S.usedQuestions = new Set();
 }
 
 function nextTurn() {
-  const t = S.turn = {
+  const q = S.deck.shift() || shuffle(QUESTIONS)[0];
+  // 9 réponses tirées parmi les 12, affichées par ordre alphabétique (comme dans le jeu).
+  const picked = shuffle(q.reponses).slice(0, 9);
+  const items = picked
+    .map((r) => ({ texte: r.texte, points: r.points, selected: false }))
+    .sort((a, b) => a.texte.localeCompare(b.texte, "fr", { sensitivity: "base" }));
+  S.turn = {
     teamIdx: S.turnIndex,
-    q: S.deck.shift() || shuffle(QUESTIONS)[0],
-    gridAnswers: [],
-    found: new Set(),
-    bombHit: false,
-    hint: null,
+    q,
+    items,
+    bomb: q.bombe ? { texte: q.bombe, points: BOMB_POINTS, selected: false } : null,
     timeLeft: TURN_SECONDS,
+    timeUp: false,
     over: false,
   };
-  const rep = shuffle(t.q.reponses);
-  t.gridAnswers = rep.slice(0, 9);
-  t.accepted = rep;
-  t.usedIndice = false;
   S.screen = "handoff";
   render();
 }
 
+function computeTurnPoints(t) {
+  let pts = t.items.reduce((s, it) => s + (it.selected ? it.points : 0), 0);
+  if (t.bomb && t.bomb.selected) pts += t.bomb.points;
+  return pts;
+}
+
+/* ---------------- passation ---------------- */
 function screenHandoff() {
   const team = S.teams[S.turn.teamIdx];
   const el = document.createElement("div");
@@ -258,10 +242,11 @@ function screenHandoff() {
   el.innerHTML = `
     <div class="handoff">
       <span class="chip">Manche ${S.round + 1} / ${S.rounds}</span>
-      <div class="muted passe">Passe l'appareil à</div>
-      <div class="big-team" style="color:${team.color}">${esc(team.name)}</div>
-      <p class="muted passe">Les autres équipes : détournez les yeux ! 🙈</p>
-      <button class="primary menu-btn" id="btn-go" style="max-width:280px">C'est parti !</button>
+      <div class="muted">L'équipe qui devine</div>
+      <div class="big-team">${esc(team.name)}</div>
+      <p class="explain">Passe l'appareil à <span class="who">l'équipe adverse 🕵️</span><br>
+        Elle lit la question à voix haute et coche les réponses que<br><b>${esc(team.name)}</b> cite à voix haute.</p>
+      <button class="primary menu-btn" id="btn-go">C'est parti !</button>
     </div>`;
   el.querySelector("#btn-go").onclick = () => { S.screen = "play"; render(); };
   return el;
@@ -271,229 +256,171 @@ function screenHandoff() {
 function screenPlay() {
   const t = S.turn, team = S.teams[t.teamIdx];
   const el = document.createElement("div");
-  el.className = "screen";
+  el.className = "screen play";
+
+  const rowsHtml = t.items.map((it, i) =>
+    `<button type="button" class="ans" data-i="${i}" aria-pressed="false"><span class="txt">${esc(it.texte)}</span><span class="pts">${it.points}</span></button>`
+  ).join("");
+  const bombHtml = t.bomb
+    ? `<button type="button" class="ans bomb" data-i="b" aria-pressed="false"><span class="bomb-ico" aria-hidden="true">💣</span><span class="txt">${esc(t.bomb.texte)}</span><span class="pts">${t.bomb.points}</span></button>`
+    : "";
+
   el.innerHTML = `
-    <div class="play-head">
-      <span class="team-dot" style="background:${team.color}"></span>
-      <span class="team-name" style="color:${team.color}">${esc(team.name)}</span>
-      <span class="turn-meta">Manche ${S.round + 1}/${S.rounds}</span>
-      <span class="timer" id="timer">${t.timeLeft}</span>
+    <div class="topbar">
+      <button class="home-btn" id="btn-home" aria-label="Quitter la partie">${HOME_SVG}</button>
+      <div class="banner">${esc(team.name)}</div>
+      <span></span>
     </div>
-    <div class="timerbar" id="timerbar"><div id="timerfill" style="width:100%"></div></div>
-    <div class="row"><span class="chip">${(THEMES[t.q.theme] || {}).emoji || "🎲"} ${(THEMES[t.q.theme] || {}).label || t.q.theme}</span></div>
-    <h2 class="question">${esc(t.q.question)}</h2>
-    <div class="grid" id="grid"></div>
-    <form class="guessform" id="form">
-      <input type="text" id="guess" autocomplete="off" autocapitalize="words" placeholder="Tape une réponse…" enterkeyhint="send">
-      <button type="submit" class="primary">OK</button>
-    </form>
-    <div class="feedback" id="feedback"></div>
-    <div class="jokers" id="jokers"></div>
-    <button class="danger menu-btn" id="btn-end">Terminer le tour</button>`;
+    <div class="board" id="board">
+      <div class="q-block"><h2 class="question">${esc(displayQuestion(t.q.question))}</h2></div>
+      <div class="timer-row">
+        <span class="timer-num" id="timer">${Math.ceil(t.timeLeft)}</span>
+        <div class="timerbar" id="timerbar"><i id="timerfill"></i></div>
+      </div>
+      <div class="timeup-note">⏰ Temps écoulé ! Cochez ou décochez encore, puis validez avec ⏭</div>
+      <div class="answers" id="answers">${rowsHtml}${bombHtml}</div>
+    </div>
+    <div class="play-foot">
+      <button class="next-btn" id="next" aria-label="Valider le tour" title="Valider le tour">${NEXT_SVG}</button>
+    </div>`;
 
-  const grid = el.querySelector("#grid");
-  t.gridAnswers.forEach((_, i) => {
-    const s = document.createElement("div");
-    s.className = "slot";
-    s.innerHTML = `<span class="num">${i + 1}</span>`;
-    grid.appendChild(s);
-  });
+  const answers = el.querySelector("#answers");
+  const nextBtn = el.querySelector("#next");
+  const timerEl = el.querySelector("#timer");
+  const timerBar = el.querySelector("#timerbar");
+  const timerFill = el.querySelector("#timerfill");
 
-  const fb = el.querySelector("#feedback");
-  let fbTimer = null;
-  const showFb = (msg, cls, ms = 1600) => {
-    fb.textContent = msg; fb.className = "feedback " + cls;
-    clearTimeout(fbTimer);
-    if (ms) fbTimer = setTimeout(() => { fb.textContent = ""; fb.className = "feedback"; }, ms);
+  const syncRow = (btn, item) => {
+    btn.classList.toggle("selected", item.selected);
+    btn.setAttribute("aria-pressed", item.selected ? "true" : "false");
   };
 
-  const refreshGrid = () => {
-    [...grid.children].forEach((s, i) => {
-      const ans = t.gridAnswers[i];
-      if (t.found.has(normalize(ans))) { s.classList.add("found"); s.innerHTML = esc(ans); }
-      else if (t.hint && normalize(t.hint) === normalize(ans)) { s.classList.add("hint"); s.innerHTML = esc(ans); }
-    });
+  // L'équipe adverse coche / décoche les réponses : toujours actif, même temps écoulé.
+  answers.addEventListener("click", (e) => {
+    const btn = e.target.closest(".ans");
+    if (!btn || t.over) return;
+    const item = btn.dataset.i === "b" ? t.bomb : t.items[Number(btn.dataset.i)];
+    if (!item) return;
+    item.selected = !item.selected;
+    syncRow(btn, item);
+    beep(item.selected ? 520 : 392, 45, 0.05);
+  });
+
+  el.querySelector("#btn-home").onclick = () => {
+    if (window.confirm("Quitter la partie en cours ?")) { stopTimer(); S.screen = "home"; render(); }
+  };
+  nextBtn.onclick = endTurn;
+
+  const timeUpUi = () => {
+    stopTimer();
+    t.timeLeft = 0; t.timeUp = true;
+    el.classList.add("timeup");
+    timerEl.textContent = "0";
+    timerEl.classList.remove("low");
+    timerBar.classList.remove("low");
+    timerFill.style.width = "0%";
+    nextBtn.classList.add("ready");
   };
 
-  // jokers
-  const jokersEl = el.querySelector("#jokers");
-  const jokerDefs = [
-    { id: "indice", label: "💡 Indice" },
-    { id: "temps",  label: "⏱️ +20 s" },
-    { id: "passer", label: "⏭️ Passer" },
-  ];
-  jokerDefs.forEach((j) => {
-    const b = document.createElement("button");
-    b.textContent = j.label;
-    b.disabled = !team.jokers[j.id];
-    b.onclick = () => useJoker(j.id);
-    jokersEl.appendChild(b);
-  });
-  const refreshJokers = () => [...jokersEl.children].forEach((b, i) => { b.disabled = !team.jokers[jokerDefs[i].id]; });
-
-  function useJoker(id) {
-    if (t.over || !team.jokers[id]) return;
-    if (id === "indice") {
-      const left = t.gridAnswers.filter((a) => !t.found.has(normalize(a)));
-      if (!left.length) return;
-      t.hint = left[Math.floor(Math.random() * left.length)];
-      showFb("💡 Indice : la réponse " + t.hint + " est affichée en jaune — tape-la pour marquer !", "ok", 2500);
-    } else if (id === "temps") {
-      t.timeLeft += 20;
-      showFb("⏱️ +20 secondes !", "ok");
-    } else if (id === "passer") {
-      const fresh = S.deck.shift();
-      if (!fresh) { showFb("Plus aucune question de réserve !", "bad"); return; }
-      t.q = fresh;
-      const rep = shuffle(fresh.reponses);
-      t.gridAnswers = rep.slice(0, 9); t.accepted = rep;
-      t.found = new Set(); t.bombHit = false; t.hint = null; t.usedIndice = false;
-      [...grid.children].forEach((s, i) => { s.className = "slot"; s.innerHTML = `<span class="num">${i + 1}</span>`; });
-      el.querySelector(".question").textContent = fresh.question;
-      el.querySelector(".chip").innerHTML =
-        `${(THEMES[fresh.theme] || {}).emoji || "🎲"} ${(THEMES[fresh.theme] || {}).label || fresh.theme}`;
-      showFb("⏭️ Nouvelle question !", "ok");
-    }
-    team.jokers[id] = false;
-    refreshJokers(); refreshGrid();
+  if (t.timeUp || t.timeLeft <= 0) {
+    timeUpUi();
+  } else {
+    t.deadline = Date.now() + t.timeLeft * 1000;
+    let lastBeep = null;
+    const tick = () => {
+      if (t.over) return;
+      t.timeLeft = Math.max(0, (t.deadline - Date.now()) / 1000);
+      const left = Math.ceil(t.timeLeft);
+      timerEl.textContent = left;
+      timerFill.style.width = (t.timeLeft / TURN_SECONDS * 100) + "%";
+      const low = t.timeLeft <= 10;
+      timerEl.classList.toggle("low", low);
+      timerBar.classList.toggle("low", low);
+      if (low && left !== lastBeep && left > 0) { lastBeep = left; beep(880, 50, 0.06); }
+      if (t.timeLeft <= 0) timeUpUi();
+    };
+    S.timerId = setInterval(tick, 100);
+    tick();
   }
-
-  // saisie
-  const input = el.querySelector("#guess");
-  el.querySelector("#form").onsubmit = (e) => {
-    e.preventDefault();
-    if (t.over) return;
-    const guess = input.value;
-    if (!guess.trim()) return;
-    input.value = "";
-    const g = normalize(guess);
-
-    if (t.q.bombe && !t.bombHit && fuzzyEqual(guess, t.q.bombe)) {
-      t.bombHit = true;
-      beep(110, 350, 0.2);
-      showFb("💣 BOMBE ! « " + t.q.bombe + " » était un piège : " + PTS_BOMB + " pts", "bomb", 2600);
-      checkEnd();
-      return;
-    }
-    const match = t.accepted.find((a) => !t.found.has(normalize(a)) && fuzzyEqual(guess, a));
-    if (match) {
-      const isNew = !t.found.has(normalize(match));
-      if (isNew) {
-        t.found.add(normalize(match));
-        beep(660, 80);
-        showFb("✔ " + match + (t.found.size >= 9 ? " — LES 9 ! +Bonus" : " (+10)"), "ok");
-        refreshGrid();
-        checkEnd();
-      }
-    } else if (t.found.has(g)) {
-      showFb("Déjà trouvé !", "bad", 900);
-    } else {
-      beep(220, 120);
-      showFb("✖ Raté…", "bad", 1100);
-    }
-  };
-
-  el.querySelector("#btn-end").onclick = () => endTurn();
-
-  // chrono
-  const timerEl = el.querySelector("#timer"), bar = el.querySelector("#timerbar"), fill = el.querySelector("#timerfill");
-  const tick = () => {
-    if (t.over) return;
-    t.timeLeft -= 0.25;
-    const left = Math.max(0, Math.ceil(t.timeLeft));
-    timerEl.textContent = left;
-    fill.style.width = Math.max(0, (t.timeLeft / TURN_SECONDS) * 100) + "%";
-    const low = t.timeLeft <= 10;
-    timerEl.classList.toggle("low", low);
-    bar.classList.toggle("low", low);
-    if (low && Number.isInteger(t.timeLeft) && t.timeLeft > 0) beep(880, 60, 0.08);
-    if (t.timeLeft <= 0) endTurn();
-  };
-  S.timerId = setInterval(tick, 250);
-
-  input.focus();
   return el;
 }
 
-function checkEnd() {
-  if (S.turn.found.size >= 9) setTimeout(() => { if (!S.turn.over) endTurn(); }, 900);
-}
-
+/* ---------------- fin de tour ---------------- */
 function endTurn() {
   const t = S.turn;
-  if (t.over) return;
+  if (!t || t.over) return;
   t.over = true;
   stopTimer();
-  t.timeLeft = Math.max(0, t.timeLeft);
-  t.pts = t.found.size * PTS_ANSWER + (t.found.size >= 9 ? PTS_ALL9 : 0) + (t.bombHit ? PTS_BOMB : 0);
+  t.pts = computeTurnPoints(t);
   S.teams[t.teamIdx].score += t.pts;
   S.lastTurn = t;
   S.screen = "result";
   render();
 }
 
-/* ---------------- résultat de tour ---------------- */
+function resultRow(item, isBomb) {
+  return `<div class="ans ${item.selected ? "selected" : "off"}${isBomb ? " bomb" : ""}">
+    ${isBomb ? `<span class="bomb-ico" aria-hidden="true">💣</span>` : ""}
+    <span class="txt">${esc(item.texte)}</span><span class="pts">${item.points}</span></div>`;
+}
+
 function screenResult() {
   const t = S.lastTurn, team = S.teams[t.teamIdx];
+  const rows = t.items.map((it) => resultRow(it, false)).join("") + (t.bomb ? resultRow(t.bomb, true) : "");
+  const nextIdx = (t.teamIdx + 1) % S.teamCount;
+  const roundOver = nextIdx === 0;
+  const last = S.round === S.rounds - 1;
+  const label = !roundOver ? "Équipe suivante ▶" : last ? "Résultats finaux 🏆" : "Tableau des scores ▶";
+
   const el = document.createElement("div");
   el.className = "screen";
-  const foundNorm = new Set([...t.found]);
-  const slots = t.gridAnswers.map((a) =>
-    foundNorm.has(normalize(a))
-      ? `<div class="slot found">${esc(a)}</div>`
-      : `<div class="slot missed"><span class="num"></span>${esc(a)}</div>`).join("");
-  const nextTeamIdx = (t.teamIdx + 1) % S.teamCount;
-  const isRoundOver = nextTeamIdx === 0;
-  const isLastRound = S.round === S.rounds - 1;
-
   el.innerHTML = `
-    <h2 class="center" style="color:${team.color}">${esc(team.name)}</h2>
-    <div class="delta ${t.pts >= 0 ? "plus" : "minus"}">${t.pts >= 0 ? "+" : ""}${t.pts} pts</div>
-    <div class="card">
-      <div class="grid">${slots}</div>
-      ${t.q.bombe ? `<p class="center" style="color:${t.bombHit ? "var(--red)" : "var(--muted)"}; margin-bottom:0">
-        💣 Piège : « ${esc(t.q.bombe)} » ${t.bombHit ? "— attrapé !" : "— évité !"}</p>` : ""}
+    ${banner(team.name)}
+    <div class="result-total ${t.pts < 0 ? "neg" : ""}">${t.pts > 0 ? "+" : ""}${t.pts} pts</div>
+    <div class="board result" id="board">
+      <div class="answers">${rows}</div>
     </div>
-    <button class="primary menu-btn" id="btn-next">${isRoundOver ? (isLastRound ? "Résultats finaux 🏆" : "Tableau des scores") : "Passe l'appareil →"}</button>`;
+    <button class="primary menu-btn" id="btn-next">${label}</button>`;
+
   el.querySelector("#btn-next").onclick = () => {
-    S.turnIndex = nextTeamIdx;
-    S.screen = isRoundOver ? "scores" : "handoff";
-    if (S.screen === "handoff") { nextTurn(); return; }
-    if (isRoundOver && isLastRound) { S.screen = "final"; saveScores(); }
-    render();
+    if (!roundOver) {
+      S.turnIndex = nextIdx;
+      nextTurn();
+    } else {
+      S.turnIndex = 0;
+      if (last) { saveScores(); S.screen = "final"; render(); }
+      else { S.screen = "scores"; render(); }
+    }
   };
   return el;
 }
 
-/* ---------------- tableau des scores / fin ---------------- */
+/* ---------------- scores & fin ---------------- */
 function screenScores() {
   const el = document.createElement("div");
   el.className = "screen";
   el.innerHTML = `
-    <h2 class="center">Scores — après la manche ${S.round + 1}</h2>
-    <div class="card">${scoreTable()}</div>
+    ${banner("Scores")}
+    <p class="center muted">Après la manche ${S.round + 1} / ${S.rounds}</p>
+    <div class="card">${scoreTable(false)}</div>
     <button class="primary menu-btn" id="btn-next">Manche suivante ▶</button>`;
-  el.querySelector("#btn-next").onclick = () => {
-    S.round++; S.turnIndex = 0;
-    nextTurn();
-  };
+  el.querySelector("#btn-next").onclick = () => { S.round++; S.turnIndex = 0; nextTurn(); };
   return el;
 }
 
 function screenFinal() {
   const sorted = S.teams.slice(0, S.teamCount).sort((a, b) => b.score - a.score);
-  const medals = ["🥇", "🥈", "🥉", "4️⃣"];
   const el = document.createElement("div");
   el.className = "screen";
   el.innerHTML = `
     <div class="podium">
-      <div>${medals[0]} 🎉</div>
-      <div class="first" style="color:${sorted[0].color}">${esc(sorted[0].name)} gagne !</div>
-      <div class="muted">${sorted[0].score} points</div>
+      <div class="cup">🏆</div>
+      <div class="winner">${esc(sorted[0].name)} remporte la partie !</div>
+      <div class="score">${plural(sorted[0].score, "point")}</div>
     </div>
     <div class="card">${scoreTable(true)}</div>
     <button class="primary menu-btn" id="btn-again">Rejouer</button>
-    <button class="menu-btn" id="btn-home">Accueil</button>`;
+    <button class="ghost menu-btn" id="btn-home">Accueil</button>`;
   el.querySelector("#btn-again").onclick = () => { S.screen = "setup"; render(); };
   el.querySelector("#btn-home").onclick = () => { S.screen = "home"; render(); };
   return el;
@@ -501,11 +428,11 @@ function screenFinal() {
 
 function scoreTable(final) {
   const sorted = S.teams.slice(0, S.teamCount).sort((a, b) => b.score - a.score);
-  const medals = ["🥇", "🥈", "🥉", " "];
+  const medals = ["🥇", "🥈", "🥉", "4️⃣"];
   return `<table class="score-table"><tbody>${sorted.map((t, i) =>
-    `<tr><td>${final ? medals[i] : ""}</td>
-      <td><span class="team-dot" style="background:${t.color};display:inline-block;vertical-align:-3px;margin-right:8px"></span>${esc(t.name)}</td>
-      <td class="pts">${t.score} pts</td></tr>`).join("")}</tbody></table>`;
+    `<tr><td class="medal">${final ? medals[i] : ""}</td>
+      <td><span class="team-dot" style="background:${t.color}"></span>${esc(t.name)}</td>
+      <td class="pts">${plural(t.score, "point")}</td></tr>`).join("")}</tbody></table>`;
 }
 
 function saveScores() {

@@ -2,70 +2,200 @@
   {
     "theme": "geographie",
     "question": "Cite 9 pays d'Amérique du Sud",
-    "reponses": ["Argentine", "Bolivie", "Brésil", "Chili", "Colombie", "Équateur", "Guyana", "Paraguay", "Pérou", "Suriname", "Uruguay", "Venezuela"],
+    "reponses": [
+      { "texte": "Argentine", "points": 1 },
+      { "texte": "Bolivie", "points": 2 },
+      { "texte": "Brésil", "points": 1 },
+      { "texte": "Chili", "points": 1 },
+      { "texte": "Colombie", "points": 1 },
+      { "texte": "Équateur", "points": 2 },
+      { "texte": "Guyana", "points": 5 },
+      { "texte": "Paraguay", "points": 5 },
+      { "texte": "Pérou", "points": 1 },
+      { "texte": "Suriname", "points": 5 },
+      { "texte": "Uruguay", "points": 2 },
+      { "texte": "Venezuela", "points": 2 }
+    ],
     "bombe": "Mexique",
     "difficulte": 1
   },
   {
     "theme": "geographie",
     "question": "Cite 9 pays d'Europe",
-    "reponses": ["France", "Allemagne", "Italie", "Espagne", "Portugal", "Belgique", "Pays-Bas", "Danemark", "Irlande", "Suède", "Norvège", "Pologne"],
+    "reponses": [
+      { "texte": "France", "points": 1 },
+      { "texte": "Allemagne", "points": 1 },
+      { "texte": "Italie", "points": 1 },
+      { "texte": "Espagne", "points": 1 },
+      { "texte": "Portugal", "points": 2 },
+      { "texte": "Belgique", "points": 1 },
+      { "texte": "Pays-Bas", "points": 2 },
+      { "texte": "Danemark", "points": 5 },
+      { "texte": "Irlande", "points": 5 },
+      { "texte": "Suède", "points": 2 },
+      { "texte": "Norvège", "points": 2 },
+      { "texte": "Pologne", "points": 2 }
+    ],
     "bombe": "Groenland",
     "difficulte": 1
   },
   {
     "theme": "geographie",
     "question": "Cite 9 capitales de pays d'Europe",
-    "reponses": ["Paris", "Londres", "Berlin", "Madrid", "Rome", "Lisbonne", "Bruxelles", "Amsterdam", "Vienne", "Berne", "Stockholm", "Oslo"],
+    "reponses": [
+      { "texte": "Paris", "points": 1 },
+      { "texte": "Londres", "points": 1 },
+      { "texte": "Berlin", "points": 1 },
+      { "texte": "Madrid", "points": 1 },
+      { "texte": "Rome", "points": 1 },
+      { "texte": "Lisbonne", "points": 2 },
+      { "texte": "Bruxelles", "points": 2 },
+      { "texte": "Amsterdam", "points": 2 },
+      { "texte": "Vienne", "points": 2 },
+      { "texte": "Berne", "points": 5 },
+      { "texte": "Stockholm", "points": 5 },
+      { "texte": "Oslo", "points": 5 }
+    ],
     "bombe": "Barcelone",
     "difficulte": 2
   },
   {
     "theme": "geographie",
     "question": "Cite 9 pays d'Afrique",
-    "reponses": ["Algérie", "Maroc", "Tunisie", "Égypte", "Sénégal", "Mali", "Ghana", "Nigeria", "Kenya", "Éthiopie", "Cameroun", "Afrique du Sud"],
+    "reponses": [
+      { "texte": "Algérie", "points": 1 },
+      { "texte": "Maroc", "points": 1 },
+      { "texte": "Tunisie", "points": 1 },
+      { "texte": "Égypte", "points": 1 },
+      { "texte": "Sénégal", "points": 2 },
+      { "texte": "Mali", "points": 2 },
+      { "texte": "Ghana", "points": 5 },
+      { "texte": "Nigeria", "points": 2 },
+      { "texte": "Kenya", "points": 2 },
+      { "texte": "Éthiopie", "points": 5 },
+      { "texte": "Cameroun", "points": 2 },
+      { "texte": "Afrique du Sud", "points": 1 }
+    ],
     "bombe": null,
     "difficulte": 2
   },
   {
     "theme": "geographie",
     "question": "Cite 9 fleuves d'Europe",
-    "reponses": ["Rhin", "Danube", "Seine", "Loire", "Rhône", "Pô", "Elbe", "Oder", "Vistule", "Tage", "Volga", "Dniepr"],
+    "reponses": [
+      { "texte": "Rhin", "points": 1 },
+      { "texte": "Danube", "points": 1 },
+      { "texte": "Seine", "points": 1 },
+      { "texte": "Loire", "points": 1 },
+      { "texte": "Rhône", "points": 1 },
+      { "texte": "Pô", "points": 2 },
+      { "texte": "Elbe", "points": 2 },
+      { "texte": "Oder", "points": 5 },
+      { "texte": "Vistule", "points": 5 },
+      { "texte": "Tage", "points": 2 },
+      { "texte": "Volga", "points": 2 },
+      { "texte": "Dniepr", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 2
   },
   {
     "theme": "geographie",
     "question": "Cite 9 mers d'Europe",
-    "reponses": ["Méditerranée", "Mer du Nord", "Mer Baltique", "Mer Noire", "Mer Adriatique", "Mer Égée", "Mer Ionienne", "Mer Tyrrhénienne", "Mer de Barents", "Mer d'Irlande", "Mer Blanche", "Mer Ligurienne"],
+    "reponses": [
+      { "texte": "Méditerranée", "points": 1 },
+      { "texte": "Mer du Nord", "points": 1 },
+      { "texte": "Mer Baltique", "points": 1 },
+      { "texte": "Mer Noire", "points": 1 },
+      { "texte": "Mer Adriatique", "points": 1 },
+      { "texte": "Mer Égée", "points": 2 },
+      { "texte": "Mer Ionienne", "points": 2 },
+      { "texte": "Mer Tyrrhénienne", "points": 2 },
+      { "texte": "Mer de Barents", "points": 5 },
+      { "texte": "Mer d'Irlande", "points": 2 },
+      { "texte": "Mer Blanche", "points": 5 },
+      { "texte": "Mer Ligurienne", "points": 5 }
+    ],
     "bombe": "Mer Morte",
     "difficulte": 3
   },
   {
     "theme": "geographie",
     "question": "Cite 9 volcans actifs",
-    "reponses": ["Etna", "Stromboli", "Vésuve", "Santorin", "Eyjafjallajökull", "Piton de la Fournaise", "Mont Pelée", "Kilauea", "Mauna Loa", "Fujiyama", "Popocatépetl", "Cotopaxi"],
+    "reponses": [
+      { "texte": "Etna", "points": 1 },
+      { "texte": "Stromboli", "points": 1 },
+      { "texte": "Vésuve", "points": 1 },
+      { "texte": "Santorin", "points": 2 },
+      { "texte": "Eyjafjallajökull", "points": 1 },
+      { "texte": "Piton de la Fournaise", "points": 1 },
+      { "texte": "Mont Pelée", "points": 2 },
+      { "texte": "Kilauea", "points": 2 },
+      { "texte": "Mauna Loa", "points": 5 },
+      { "texte": "Fujiyama", "points": 2 },
+      { "texte": "Popocatépetl", "points": 5 },
+      { "texte": "Cotopaxi", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 2
   },
   {
     "theme": "geographie",
     "question": "Cite 9 pays d'Asie",
-    "reponses": ["Chine", "Japon", "Inde", "Corée du Sud", "Thaïlande", "Vietnam", "Indonésie", "Pakistan", "Arabie saoudite", "Iran", "Népal", "Mongolie"],
+    "reponses": [
+      { "texte": "Chine", "points": 1 },
+      { "texte": "Japon", "points": 1 },
+      { "texte": "Inde", "points": 1 },
+      { "texte": "Corée du Sud", "points": 2 },
+      { "texte": "Thaïlande", "points": 1 },
+      { "texte": "Vietnam", "points": 1 },
+      { "texte": "Indonésie", "points": 2 },
+      { "texte": "Pakistan", "points": 5 },
+      { "texte": "Arabie saoudite", "points": 2 },
+      { "texte": "Iran", "points": 2 },
+      { "texte": "Népal", "points": 2 },
+      { "texte": "Mongolie", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 1
   },
   {
     "theme": "geographie",
     "question": "Cite 9 pays d'Europe sans accès à la mer",
-    "reponses": ["Suisse", "Autriche", "Hongrie", "Tchéquie", "Slovaquie", "Serbie", "Macédoine du Nord", "Biélorussie", "Moldavie", "Luxembourg", "Andorre", "Liechtenstein"],
+    "reponses": [
+      { "texte": "Suisse", "points": 1 },
+      { "texte": "Autriche", "points": 1 },
+      { "texte": "Hongrie", "points": 1 },
+      { "texte": "Tchéquie", "points": 1 },
+      { "texte": "Slovaquie", "points": 2 },
+      { "texte": "Serbie", "points": 2 },
+      { "texte": "Macédoine du Nord", "points": 5 },
+      { "texte": "Biélorussie", "points": 5 },
+      { "texte": "Moldavie", "points": 2 },
+      { "texte": "Luxembourg", "points": 1 },
+      { "texte": "Andorre", "points": 2 },
+      { "texte": "Liechtenstein", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 3
   },
   {
     "theme": "geographie",
     "question": "Cite 9 capitales d'Amérique du Sud",
-    "reponses": ["Buenos Aires", "La Paz", "Brasilia", "Santiago", "Bogota", "Quito", "Lima", "Montevideo", "Asunción", "Caracas", "Georgetown", "Paramaribo"],
+    "reponses": [
+      { "texte": "Buenos Aires", "points": 1 },
+      { "texte": "La Paz", "points": 2 },
+      { "texte": "Brasilia", "points": 1 },
+      { "texte": "Santiago", "points": 1 },
+      { "texte": "Bogota", "points": 1 },
+      { "texte": "Quito", "points": 2 },
+      { "texte": "Lima", "points": 1 },
+      { "texte": "Montevideo", "points": 2 },
+      { "texte": "Asunción", "points": 5 },
+      { "texte": "Caracas", "points": 2 },
+      { "texte": "Georgetown", "points": 5 },
+      { "texte": "Paramaribo", "points": 5 }
+    ],
     "bombe": "Rio de Janeiro",
     "difficulte": 3
   }

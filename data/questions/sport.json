@@ -2,70 +2,200 @@
   {
     "theme": "sport",
     "question": "Cite 9 pays ayant accueilli la Coupe du monde de football",
-    "reponses": ["Uruguay", "Italie", "France", "Brésil", "Angleterre", "Allemagne", "Argentine", "Espagne", "Mexique", "Japon", "Afrique du Sud", "Russie"],
+    "reponses": [
+      { "texte": "Uruguay", "points": 5 },
+      { "texte": "Italie", "points": 1 },
+      { "texte": "France", "points": 1 },
+      { "texte": "Brésil", "points": 1 },
+      { "texte": "Angleterre", "points": 2 },
+      { "texte": "Allemagne", "points": 1 },
+      { "texte": "Argentine", "points": 2 },
+      { "texte": "Espagne", "points": 1 },
+      { "texte": "Mexique", "points": 5 },
+      { "texte": "Japon", "points": 2 },
+      { "texte": "Afrique du Sud", "points": 5 },
+      { "texte": "Russie", "points": 2 }
+    ],
     "bombe": "Portugal",
     "difficulte": 1
   },
   {
     "theme": "sport",
     "question": "Cite 9 membres de l'équipe de France championne du monde 1998",
-    "reponses": ["Barthez", "Thuram", "Desailly", "Blanc", "Lizarazu", "Karembeu", "Deschamps", "Vieira", "Petit", "Zidane", "Djorkaeff", "Henry"],
+    "reponses": [
+      { "texte": "Barthez", "points": 1 },
+      { "texte": "Thuram", "points": 1 },
+      { "texte": "Desailly", "points": 2 },
+      { "texte": "Blanc", "points": 2 },
+      { "texte": "Lizarazu", "points": 2 },
+      { "texte": "Karembeu", "points": 5 },
+      { "texte": "Deschamps", "points": 1 },
+      { "texte": "Vieira", "points": 2 },
+      { "texte": "Petit", "points": 5 },
+      { "texte": "Zidane", "points": 1 },
+      { "texte": "Djorkaeff", "points": 5 },
+      { "texte": "Henry", "points": 1 }
+    ],
     "bombe": "Ginola",
     "difficulte": 1
   },
   {
     "theme": "sport",
     "question": "Cite 9 équipes ayant remporté le titre NBA",
-    "reponses": ["Lakers", "Celtics", "Bulls", "Warriors", "Spurs", "Heat", "Pistons", "Rockets", "Knicks", "76ers", "Bucks", "Cavaliers"],
+    "reponses": [
+      { "texte": "Lakers", "points": 1 },
+      { "texte": "Celtics", "points": 1 },
+      { "texte": "Bulls", "points": 1 },
+      { "texte": "Warriors", "points": 1 },
+      { "texte": "Spurs", "points": 2 },
+      { "texte": "Heat", "points": 1 },
+      { "texte": "Pistons", "points": 2 },
+      { "texte": "Rockets", "points": 2 },
+      { "texte": "Knicks", "points": 5 },
+      { "texte": "76ers", "points": 5 },
+      { "texte": "Bucks", "points": 5 },
+      { "texte": "Cavaliers", "points": 2 }
+    ],
     "bombe": null,
     "difficulte": 1
   },
   {
     "theme": "sport",
     "question": "Cite 9 vainqueurs du Ballon d'or masculin",
-    "reponses": ["Messi", "Cristiano Ronaldo", "Ronaldo", "Platini", "Cruyff", "Beckenbauer", "Kaká", "Ronaldinho", "Modrić", "Benzema", "Papin", "Cannavaro"],
+    "reponses": [
+      { "texte": "Messi", "points": 1 },
+      { "texte": "Cristiano Ronaldo", "points": 1 },
+      { "texte": "Ronaldo", "points": 2 },
+      { "texte": "Platini", "points": 1 },
+      { "texte": "Cruyff", "points": 2 },
+      { "texte": "Beckenbauer", "points": 5 },
+      { "texte": "Kaká", "points": 2 },
+      { "texte": "Ronaldinho", "points": 1 },
+      { "texte": "Modrić", "points": 2 },
+      { "texte": "Benzema", "points": 1 },
+      { "texte": "Papin", "points": 5 },
+      { "texte": "Cannavaro", "points": 5 }
+    ],
     "bombe": "Neymar",
     "difficulte": 2
   },
   {
     "theme": "sport",
     "question": "Cite 9 clubs ayant gagné la Ligue des champions (ou Coupe d'Europe)",
-    "reponses": ["Real Madrid", "Barcelone", "Liverpool", "Milan", "Bayern Munich", "Manchester United", "Juventus", "Porto", "Chelsea", "Inter Milan", "Ajax Amsterdam", "Borussia Dortmund"],
+    "reponses": [
+      { "texte": "Real Madrid", "points": 1 },
+      { "texte": "Barcelone", "points": 1 },
+      { "texte": "Liverpool", "points": 1 },
+      { "texte": "Milan", "points": 2 },
+      { "texte": "Bayern Munich", "points": 1 },
+      { "texte": "Manchester United", "points": 1 },
+      { "texte": "Juventus", "points": 2 },
+      { "texte": "Porto", "points": 5 },
+      { "texte": "Chelsea", "points": 2 },
+      { "texte": "Inter Milan", "points": 2 },
+      { "texte": "Ajax Amsterdam", "points": 5 },
+      { "texte": "Borussia Dortmund", "points": 5 }
+    ],
     "bombe": "Arsenal",
     "difficulte": 2
   },
   {
     "theme": "sport",
     "question": "Cite 9 pays ayant accueilli les Jeux olympiques d'été",
-    "reponses": ["Grèce", "France", "États-Unis", "Allemagne", "Australie", "Chine", "Brésil", "Japon", "Mexique", "Canada", "Espagne", "Corée du Sud"],
+    "reponses": [
+      { "texte": "Grèce", "points": 1 },
+      { "texte": "France", "points": 1 },
+      { "texte": "États-Unis", "points": 1 },
+      { "texte": "Allemagne", "points": 2 },
+      { "texte": "Australie", "points": 2 },
+      { "texte": "Chine", "points": 1 },
+      { "texte": "Brésil", "points": 2 },
+      { "texte": "Japon", "points": 1 },
+      { "texte": "Mexique", "points": 5 },
+      { "texte": "Canada", "points": 2 },
+      { "texte": "Espagne", "points": 2 },
+      { "texte": "Corée du Sud", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 2
   },
   {
     "theme": "sport",
     "question": "Cite 9 joueurs ayant été désignés MVP de la saison régulière NBA",
-    "reponses": ["Michael Jordan", "LeBron James", "Kareem Abdul-Jabbar", "Wilt Chamberlain", "Magic Johnson", "Larry Bird", "Shaquille O'Neal", "Tim Duncan", "Steve Nash", "Dirk Nowitzki", "Kevin Durant", "Giannis Antetokounmpo"],
+    "reponses": [
+      { "texte": "Michael Jordan", "points": 1 },
+      { "texte": "LeBron James", "points": 1 },
+      { "texte": "Kareem Abdul-Jabbar", "points": 2 },
+      { "texte": "Wilt Chamberlain", "points": 5 },
+      { "texte": "Magic Johnson", "points": 1 },
+      { "texte": "Larry Bird", "points": 1 },
+      { "texte": "Shaquille O'Neal", "points": 1 },
+      { "texte": "Tim Duncan", "points": 2 },
+      { "texte": "Steve Nash", "points": 5 },
+      { "texte": "Dirk Nowitzki", "points": 5 },
+      { "texte": "Kevin Durant", "points": 2 },
+      { "texte": "Giannis Antetokounmpo", "points": 2 }
+    ],
     "bombe": null,
     "difficulte": 2
   },
   {
     "theme": "sport",
     "question": "Cite 9 joueurs ayant remporté Roland-Garros dans l'ère open",
-    "reponses": ["Nadal", "Djokovic", "Federer", "Borg", "Wilander", "Lendl", "Agassi", "Kuerten", "Muster", "Kafelnikov", "Wawrinka", "Murray"],
+    "reponses": [
+      { "texte": "Nadal", "points": 1 },
+      { "texte": "Djokovic", "points": 1 },
+      { "texte": "Federer", "points": 1 },
+      { "texte": "Borg", "points": 2 },
+      { "texte": "Wilander", "points": 2 },
+      { "texte": "Lendl", "points": 2 },
+      { "texte": "Agassi", "points": 2 },
+      { "texte": "Kuerten", "points": 5 },
+      { "texte": "Muster", "points": 5 },
+      { "texte": "Kafelnikov", "points": 5 },
+      { "texte": "Wawrinka", "points": 2 },
+      { "texte": "Murray", "points": 1 }
+    ],
     "bombe": null,
     "difficulte": 3
   },
   {
     "theme": "sport",
     "question": "Cite 9 pilotes champions du monde de Formule 1",
-    "reponses": ["Michael Schumacher", "Hamilton", "Senna", "Prost", "Fangio", "Vettel", "Lauda", "Clark", "Stewart", "Piquet", "Häkkinen", "Alonso"],
+    "reponses": [
+      { "texte": "Michael Schumacher", "points": 1 },
+      { "texte": "Hamilton", "points": 1 },
+      { "texte": "Senna", "points": 1 },
+      { "texte": "Prost", "points": 1 },
+      { "texte": "Fangio", "points": 2 },
+      { "texte": "Vettel", "points": 2 },
+      { "texte": "Lauda", "points": 2 },
+      { "texte": "Clark", "points": 5 },
+      { "texte": "Stewart", "points": 5 },
+      { "texte": "Piquet", "points": 5 },
+      { "texte": "Häkkinen", "points": 2 },
+      { "texte": "Alonso", "points": 1 }
+    ],
     "bombe": null,
     "difficulte": 3
   },
   {
     "theme": "sport",
     "question": "Cite 9 joueuses ayant remporté le tournoi de Wimbledon",
-    "reponses": ["Navratilova", "Evert", "Graf", "Venus Williams", "Serena Williams", "Sharapova", "Kvitova", "Muguruza", "Bartoli", "Kerber", "Rybakina", "Mauresmo"],
+    "reponses": [
+      { "texte": "Navratilova", "points": 2 },
+      { "texte": "Evert", "points": 2 },
+      { "texte": "Graf", "points": 1 },
+      { "texte": "Venus Williams", "points": 1 },
+      { "texte": "Serena Williams", "points": 1 },
+      { "texte": "Sharapova", "points": 1 },
+      { "texte": "Kvitova", "points": 2 },
+      { "texte": "Muguruza", "points": 5 },
+      { "texte": "Bartoli", "points": 1 },
+      { "texte": "Kerber", "points": 5 },
+      { "texte": "Rybakina", "points": 5 },
+      { "texte": "Mauresmo", "points": 2 }
+    ],
     "bombe": null,
     "difficulte": 3
   }

@@ -2,70 +2,200 @@
   {
     "theme": "musique",
     "question": "Cite 9 instruments de musique à cordes",
-    "reponses": ["Violon", "Alto", "Violoncelle", "Contrebasse", "Guitare", "Harpe", "Mandoline", "Banjo", "Luth", "Cithare", "Lyre", "Clavecin"],
+    "reponses": [
+      { "texte": "Violon", "points": 1 },
+      { "texte": "Alto", "points": 2 },
+      { "texte": "Violoncelle", "points": 1 },
+      { "texte": "Contrebasse", "points": 2 },
+      { "texte": "Guitare", "points": 1 },
+      { "texte": "Harpe", "points": 1 },
+      { "texte": "Mandoline", "points": 2 },
+      { "texte": "Banjo", "points": 2 },
+      { "texte": "Luth", "points": 2 },
+      { "texte": "Cithare", "points": 5 },
+      { "texte": "Lyre", "points": 5 },
+      { "texte": "Clavecin", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 1
   },
   {
     "theme": "musique",
     "question": "Cite 9 instruments de musique à vent",
-    "reponses": ["Flûte traversière", "Clarinette", "Hautbois", "Basson", "Saxophone", "Trompette", "Trombone", "Tuba", "Cor d'harmonie", "Piccolo", "Flûte de bec", "Bugle"],
+    "reponses": [
+      { "texte": "Flûte traversière", "points": 1 },
+      { "texte": "Clarinette", "points": 1 },
+      { "texte": "Hautbois", "points": 2 },
+      { "texte": "Basson", "points": 2 },
+      { "texte": "Saxophone", "points": 1 },
+      { "texte": "Trompette", "points": 1 },
+      { "texte": "Trombone", "points": 1 },
+      { "texte": "Tuba", "points": 2 },
+      { "texte": "Cor d'harmonie", "points": 2 },
+      { "texte": "Piccolo", "points": 5 },
+      { "texte": "Flûte de bec", "points": 5 },
+      { "texte": "Bugle", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 1
   },
   {
     "theme": "musique",
     "question": "Cite 9 genres musicaux",
-    "reponses": ["Rock", "Jazz", "Blues", "Reggae", "Rap", "Classique", "Funk", "Soul", "Disco", "Techno", "Metal", "Country"],
+    "reponses": [
+      { "texte": "Rock", "points": 1 },
+      { "texte": "Jazz", "points": 1 },
+      { "texte": "Blues", "points": 1 },
+      { "texte": "Reggae", "points": 2 },
+      { "texte": "Rap", "points": 1 },
+      { "texte": "Classique", "points": 1 },
+      { "texte": "Funk", "points": 2 },
+      { "texte": "Soul", "points": 5 },
+      { "texte": "Disco", "points": 2 },
+      { "texte": "Techno", "points": 2 },
+      { "texte": "Metal", "points": 2 },
+      { "texte": "Country", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 1
   },
   {
     "theme": "musique",
     "question": "Cite 9 chanteurs français célèbres",
-    "reponses": ["Édith Piaf", "Charles Aznavour", "Serge Gainsbourg", "Johnny Hallyday", "Dalida", "Claude François", "Georges Brassens", "Barbara", "Juliette Gréco", "Yves Montand", "Françoise Hardy", "Michel Sardou"],
+    "reponses": [
+      { "texte": "Édith Piaf", "points": 1 },
+      { "texte": "Charles Aznavour", "points": 1 },
+      { "texte": "Serge Gainsbourg", "points": 2 },
+      { "texte": "Johnny Hallyday", "points": 1 },
+      { "texte": "Dalida", "points": 1 },
+      { "texte": "Claude François", "points": 1 },
+      { "texte": "Georges Brassens", "points": 2 },
+      { "texte": "Barbara", "points": 2 },
+      { "texte": "Juliette Gréco", "points": 5 },
+      { "texte": "Yves Montand", "points": 2 },
+      { "texte": "Françoise Hardy", "points": 5 },
+      { "texte": "Michel Sardou", "points": 2 }
+    ],
     "bombe": "Céline Dion",
     "difficulte": 1
   },
   {
     "theme": "musique",
     "question": "Cite 9 comédies musicales célèbres",
-    "reponses": ["Grease", "Chicago", "Cats", "Les Misérables", "Mamma Mia", "West Side Story", "Notre-Dame de Paris", "Le Roi Lion", "Rent", "Hairspray", "Roméo et Juliette", "The Rocky Horror Show"],
+    "reponses": [
+      { "texte": "Grease", "points": 1 },
+      { "texte": "Chicago", "points": 2 },
+      { "texte": "Cats", "points": 2 },
+      { "texte": "Les Misérables", "points": 1 },
+      { "texte": "Mamma Mia", "points": 1 },
+      { "texte": "West Side Story", "points": 2 },
+      { "texte": "Notre-Dame de Paris", "points": 1 },
+      { "texte": "Le Roi Lion", "points": 1 },
+      { "texte": "Rent", "points": 5 },
+      { "texte": "Hairspray", "points": 2 },
+      { "texte": "Roméo et Juliette", "points": 2 },
+      { "texte": "The Rocky Horror Show", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 2
   },
   {
     "theme": "musique",
     "question": "Cite 9 chanteurs internationaux célèbres",
-    "reponses": ["Michael Jackson", "Madonna", "Beyoncé", "Freddie Mercury", "Elvis Presley", "Rihanna", "Lady Gaga", "Prince", "Whitney Houston", "Bob Marley", "Adele", "Taylor Swift"],
+    "reponses": [
+      { "texte": "Michael Jackson", "points": 1 },
+      { "texte": "Madonna", "points": 1 },
+      { "texte": "Beyoncé", "points": 1 },
+      { "texte": "Freddie Mercury", "points": 2 },
+      { "texte": "Elvis Presley", "points": 1 },
+      { "texte": "Rihanna", "points": 1 },
+      { "texte": "Lady Gaga", "points": 2 },
+      { "texte": "Prince", "points": 5 },
+      { "texte": "Whitney Houston", "points": 5 },
+      { "texte": "Bob Marley", "points": 2 },
+      { "texte": "Adele", "points": 2 },
+      { "texte": "Taylor Swift", "points": 2 }
+    ],
     "bombe": null,
     "difficulte": 2
   },
   {
     "theme": "musique",
     "question": "Cite 9 rappeurs ou groupes de rap français",
-    "reponses": ["MC Solaar", "Booba", "Orelsan", "Nekfeu", "Kaaris", "Rohff", "La Fouine", "Jul", "PNL", "IAM", "NTM", "Sexion d'Assaut"],
+    "reponses": [
+      { "texte": "MC Solaar", "points": 2 },
+      { "texte": "Booba", "points": 1 },
+      { "texte": "Orelsan", "points": 1 },
+      { "texte": "Nekfeu", "points": 2 },
+      { "texte": "Kaaris", "points": 2 },
+      { "texte": "Rohff", "points": 5 },
+      { "texte": "La Fouine", "points": 5 },
+      { "texte": "Jul", "points": 1 },
+      { "texte": "PNL", "points": 1 },
+      { "texte": "IAM", "points": 2 },
+      { "texte": "NTM", "points": 1 },
+      { "texte": "Sexion d'Assaut", "points": 2 }
+    ],
     "bombe": "Eminem",
     "difficulte": 3
   },
   {
     "theme": "musique",
     "question": "Cite 9 groupes de rock britanniques",
-    "reponses": ["The Beatles", "The Rolling Stones", "Queen", "Pink Floyd", "Led Zeppelin", "The Who", "Oasis", "Radiohead", "Coldplay", "Depeche Mode", "The Cure", "Muse"],
+    "reponses": [
+      { "texte": "The Beatles", "points": 1 },
+      { "texte": "The Rolling Stones", "points": 1 },
+      { "texte": "Queen", "points": 1 },
+      { "texte": "Pink Floyd", "points": 1 },
+      { "texte": "Led Zeppelin", "points": 2 },
+      { "texte": "The Who", "points": 2 },
+      { "texte": "Oasis", "points": 2 },
+      { "texte": "Radiohead", "points": 2 },
+      { "texte": "Coldplay", "points": 1 },
+      { "texte": "Depeche Mode", "points": 5 },
+      { "texte": "The Cure", "points": 5 },
+      { "texte": "Muse", "points": 2 }
+    ],
     "bombe": "Nirvana",
     "difficulte": 2
   },
   {
     "theme": "musique",
     "question": "Cite 9 chansons d'Édith Piaf",
-    "reponses": ["La Vie en rose", "Non, je ne regrette rien", "Milord", "Hymne à l'amour", "La Foule", "Padam Padam", "Mon Dieu", "L'Accordéoniste", "Les Trois Cloches", "Sous le ciel de Paris", "Les Feuilles mortes", "Tu es partout"],
+    "reponses": [
+      { "texte": "La Vie en rose", "points": 1 },
+      { "texte": "Non, je ne regrette rien", "points": 1 },
+      { "texte": "Milord", "points": 1 },
+      { "texte": "Hymne à l'amour", "points": 1 },
+      { "texte": "La Foule", "points": 2 },
+      { "texte": "Padam Padam", "points": 1 },
+      { "texte": "Mon Dieu", "points": 2 },
+      { "texte": "L'Accordéoniste", "points": 2 },
+      { "texte": "Les Trois Cloches", "points": 5 },
+      { "texte": "Sous le ciel de Paris", "points": 2 },
+      { "texte": "Les Feuilles mortes", "points": 5 },
+      { "texte": "Tu es partout", "points": 5 }
+    ],
     "bombe": "Ne me quitte pas",
     "difficulte": 3
   },
   {
     "theme": "musique",
     "question": "Cite 9 compositeurs classiques allemands ou autrichiens",
-    "reponses": ["Mozart", "Beethoven", "Bach", "Haydn", "Schubert", "Brahms", "Wagner", "Haendel", "Mendelssohn", "Schumann", "Mahler", "Bruckner"],
+    "reponses": [
+      { "texte": "Mozart", "points": 1 },
+      { "texte": "Beethoven", "points": 1 },
+      { "texte": "Bach", "points": 1 },
+      { "texte": "Haydn", "points": 2 },
+      { "texte": "Schubert", "points": 1 },
+      { "texte": "Brahms", "points": 2 },
+      { "texte": "Wagner", "points": 1 },
+      { "texte": "Haendel", "points": 2 },
+      { "texte": "Mendelssohn", "points": 2 },
+      { "texte": "Schumann", "points": 5 },
+      { "texte": "Mahler", "points": 2 },
+      { "texte": "Bruckner", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 3
   }

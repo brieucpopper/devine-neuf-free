@@ -2,70 +2,200 @@
   {
     "theme": "culture-generale",
     "question": "Cite 9 moyens de transport",
-    "reponses": ["Voiture", "Train", "Avion", "Vélo", "Bus", "Bateau", "Métro", "Scooter", "Tramway", "Trottinette", "Hélicoptère", "Camion"],
+    "reponses": [
+      { "texte": "Voiture", "points": 1 },
+      { "texte": "Train", "points": 1 },
+      { "texte": "Avion", "points": 1 },
+      { "texte": "Vélo", "points": 1 },
+      { "texte": "Bus", "points": 1 },
+      { "texte": "Bateau", "points": 2 },
+      { "texte": "Métro", "points": 2 },
+      { "texte": "Scooter", "points": 2 },
+      { "texte": "Tramway", "points": 2 },
+      { "texte": "Trottinette", "points": 5 },
+      { "texte": "Hélicoptère", "points": 5 },
+      { "texte": "Camion", "points": 2 }
+    ],
     "bombe": null,
     "difficulte": 1
   },
   {
     "theme": "culture-generale",
     "question": "Cite 9 oiseaux que l'on peut observer en France",
-    "reponses": ["Moineau", "Pigeon", "Merle", "Mésange", "Corneille", "Hirondelle", "Rouge-gorge", "Pic-vert", "Goéland", "Cygne", "Cigogne", "Héron"],
+    "reponses": [
+      { "texte": "Moineau", "points": 1 },
+      { "texte": "Pigeon", "points": 1 },
+      { "texte": "Merle", "points": 1 },
+      { "texte": "Mésange", "points": 1 },
+      { "texte": "Corneille", "points": 2 },
+      { "texte": "Hirondelle", "points": 1 },
+      { "texte": "Rouge-gorge", "points": 2 },
+      { "texte": "Pic-vert", "points": 2 },
+      { "texte": "Goéland", "points": 2 },
+      { "texte": "Cygne", "points": 2 },
+      { "texte": "Cigogne", "points": 5 },
+      { "texte": "Héron", "points": 5 }
+    ],
     "bombe": "Chauve-souris",
     "difficulte": 1
   },
   {
     "theme": "culture-generale",
     "question": "Cite 9 instruments de musique",
-    "reponses": ["Piano", "Guitare", "Violon", "Trompette", "Flûte", "Batterie", "Clarinette", "Saxophone", "Harpe", "Accordéon", "Tambour", "Violoncelle"],
+    "reponses": [
+      { "texte": "Piano", "points": 1 },
+      { "texte": "Guitare", "points": 1 },
+      { "texte": "Violon", "points": 1 },
+      { "texte": "Trompette", "points": 1 },
+      { "texte": "Flûte", "points": 2 },
+      { "texte": "Batterie", "points": 1 },
+      { "texte": "Clarinette", "points": 2 },
+      { "texte": "Saxophone", "points": 2 },
+      { "texte": "Harpe", "points": 2 },
+      { "texte": "Accordéon", "points": 2 },
+      { "texte": "Tambour", "points": 5 },
+      { "texte": "Violoncelle", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 1
   },
   {
     "theme": "culture-generale",
     "question": "Cite 9 langues parlées en Europe",
-    "reponses": ["Français", "Anglais", "Espagnol", "Allemand", "Italien", "Portugais", "Néerlandais", "Russe", "Polonais", "Grec", "Suédois", "Danois"],
+    "reponses": [
+      { "texte": "Français", "points": 1 },
+      { "texte": "Anglais", "points": 1 },
+      { "texte": "Espagnol", "points": 1 },
+      { "texte": "Allemand", "points": 1 },
+      { "texte": "Italien", "points": 1 },
+      { "texte": "Portugais", "points": 2 },
+      { "texte": "Néerlandais", "points": 2 },
+      { "texte": "Russe", "points": 2 },
+      { "texte": "Polonais", "points": 2 },
+      { "texte": "Grec", "points": 2 },
+      { "texte": "Suédois", "points": 5 },
+      { "texte": "Danois", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 2
   },
   {
     "theme": "culture-generale",
     "question": "Cite 9 professions de santé",
-    "reponses": ["Médecin", "Infirmier", "Pharmacien", "Dentiste", "Kinésithérapeute", "Sage-femme", "Opticien", "Orthophoniste", "Podologue", "Chirurgien", "Aide-soignant", "Psychologue"],
+    "reponses": [
+      { "texte": "Médecin", "points": 1 },
+      { "texte": "Infirmier", "points": 1 },
+      { "texte": "Pharmacien", "points": 1 },
+      { "texte": "Dentiste", "points": 1 },
+      { "texte": "Kinésithérapeute", "points": 2 },
+      { "texte": "Sage-femme", "points": 2 },
+      { "texte": "Opticien", "points": 2 },
+      { "texte": "Orthophoniste", "points": 5 },
+      { "texte": "Podologue", "points": 5 },
+      { "texte": "Chirurgien", "points": 1 },
+      { "texte": "Aide-soignant", "points": 2 },
+      { "texte": "Psychologue", "points": 2 }
+    ],
     "bombe": null,
     "difficulte": 2
   },
   {
     "theme": "culture-generale",
     "question": "Cite 9 sports olympiques d'été",
-    "reponses": ["Natation", "Athlétisme", "Cyclisme", "Judo", "Escrime", "Aviron", "Boxe", "Tennis", "Basketball", "Football", "Handball", "Gymnastique"],
+    "reponses": [
+      { "texte": "Natation", "points": 1 },
+      { "texte": "Athlétisme", "points": 1 },
+      { "texte": "Cyclisme", "points": 1 },
+      { "texte": "Judo", "points": 1 },
+      { "texte": "Escrime", "points": 5 },
+      { "texte": "Aviron", "points": 5 },
+      { "texte": "Boxe", "points": 2 },
+      { "texte": "Tennis", "points": 2 },
+      { "texte": "Basketball", "points": 2 },
+      { "texte": "Football", "points": 1 },
+      { "texte": "Handball", "points": 2 },
+      { "texte": "Gymnastique", "points": 2 }
+    ],
     "bombe": null,
     "difficulte": 2
   },
   {
     "theme": "culture-generale",
     "question": "Cite 9 dieux de la mythologie grecque",
-    "reponses": ["Zeus", "Héra", "Poséidon", "Déméter", "Athéna", "Apollon", "Artémis", "Arès", "Aphrodite", "Héphaïstos", "Hermès", "Dionysos"],
+    "reponses": [
+      { "texte": "Zeus", "points": 1 },
+      { "texte": "Héra", "points": 2 },
+      { "texte": "Poséidon", "points": 1 },
+      { "texte": "Déméter", "points": 5 },
+      { "texte": "Athéna", "points": 1 },
+      { "texte": "Apollon", "points": 1 },
+      { "texte": "Artémis", "points": 2 },
+      { "texte": "Arès", "points": 2 },
+      { "texte": "Aphrodite", "points": 1 },
+      { "texte": "Héphaïstos", "points": 5 },
+      { "texte": "Hermès", "points": 2 },
+      { "texte": "Dionysos", "points": 2 }
+    ],
     "bombe": "Hercule",
     "difficulte": 2
   },
   {
     "theme": "culture-generale",
     "question": "Cite 9 polygones",
-    "reponses": ["Triangle", "Carré", "Rectangle", "Losange", "Hexagone", "Pentagone", "Octogone", "Heptagone", "Décagone", "Ennéagone", "Trapèze", "Parallélogramme"],
+    "reponses": [
+      { "texte": "Triangle", "points": 1 },
+      { "texte": "Carré", "points": 1 },
+      { "texte": "Rectangle", "points": 1 },
+      { "texte": "Losange", "points": 1 },
+      { "texte": "Hexagone", "points": 2 },
+      { "texte": "Pentagone", "points": 2 },
+      { "texte": "Octogone", "points": 2 },
+      { "texte": "Heptagone", "points": 5 },
+      { "texte": "Décagone", "points": 5 },
+      { "texte": "Ennéagone", "points": 5 },
+      { "texte": "Trapèze", "points": 1 },
+      { "texte": "Parallélogramme", "points": 2 }
+    ],
     "bombe": "Cercle",
     "difficulte": 3
   },
   {
     "theme": "culture-generale",
     "question": "Cite 9 mois de l'année",
-    "reponses": ["Janvier", "Février", "Mars", "Avril", "Mai", "Juin", "Juillet", "Août", "Septembre", "Octobre", "Novembre", "Décembre"],
+    "reponses": [
+      { "texte": "Janvier", "points": 1 },
+      { "texte": "Février", "points": 1 },
+      { "texte": "Mars", "points": 1 },
+      { "texte": "Avril", "points": 1 },
+      { "texte": "Mai", "points": 1 },
+      { "texte": "Juin", "points": 2 },
+      { "texte": "Juillet", "points": 2 },
+      { "texte": "Août", "points": 2 },
+      { "texte": "Septembre", "points": 5 },
+      { "texte": "Octobre", "points": 2 },
+      { "texte": "Novembre", "points": 5 },
+      { "texte": "Décembre", "points": 5 }
+    ],
     "bombe": "Brumaire",
     "difficulte": 1
   },
   {
     "theme": "culture-generale",
     "question": "Cite 9 unités du système international",
-    "reponses": ["Mètre", "Kilogramme", "Seconde", "Ampère", "Kelvin", "Mole", "Joule", "Watt", "Newton", "Volt", "Hertz", "Pascal"],
+    "reponses": [
+      { "texte": "Mètre", "points": 1 },
+      { "texte": "Kilogramme", "points": 1 },
+      { "texte": "Seconde", "points": 1 },
+      { "texte": "Ampère", "points": 2 },
+      { "texte": "Kelvin", "points": 2 },
+      { "texte": "Mole", "points": 2 },
+      { "texte": "Joule", "points": 2 },
+      { "texte": "Watt", "points": 1 },
+      { "texte": "Newton", "points": 5 },
+      { "texte": "Volt", "points": 2 },
+      { "texte": "Hertz", "points": 5 },
+      { "texte": "Pascal", "points": 5 }
+    ],
     "bombe": "Litre",
     "difficulte": 3
   }

@@ -2,70 +2,200 @@
   {
     "theme": "marques",
     "question": "Cite 9 marques de boissons appartenant à la Coca-Cola Company",
-    "reponses": ["Coca-Cola", "Coca-Cola Zéro", "Coca-Cola Cherry", "Fanta", "Sprite", "Minute Maid", "Powerade", "Fresca", "Barq's", "Mello Yello", "Fuze Tea", "Aquarius"],
+    "reponses": [
+      { "texte": "Coca-Cola", "points": 1 },
+      { "texte": "Coca-Cola Zéro", "points": 1 },
+      { "texte": "Coca-Cola Cherry", "points": 1 },
+      { "texte": "Fanta", "points": 1 },
+      { "texte": "Sprite", "points": 1 },
+      { "texte": "Minute Maid", "points": 2 },
+      { "texte": "Powerade", "points": 2 },
+      { "texte": "Fresca", "points": 5 },
+      { "texte": "Barq's", "points": 5 },
+      { "texte": "Mello Yello", "points": 5 },
+      { "texte": "Fuze Tea", "points": 2 },
+      { "texte": "Aquarius", "points": 2 }
+    ],
     "bombe": "7 Up",
     "difficulte": 2
   },
   {
     "theme": "marques",
     "question": "Cite 9 marques de véhicules appartenant au groupe Volkswagen",
-    "reponses": ["Volkswagen", "Audi", "Porsche", "Škoda", "Seat", "Cupra", "Bentley", "Lamborghini", "Ducati", "MAN", "Scania", "Neoplan"],
+    "reponses": [
+      { "texte": "Volkswagen", "points": 1 },
+      { "texte": "Audi", "points": 1 },
+      { "texte": "Porsche", "points": 1 },
+      { "texte": "Škoda", "points": 1 },
+      { "texte": "Seat", "points": 1 },
+      { "texte": "Cupra", "points": 2 },
+      { "texte": "Bentley", "points": 2 },
+      { "texte": "Lamborghini", "points": 2 },
+      { "texte": "Ducati", "points": 2 },
+      { "texte": "MAN", "points": 5 },
+      { "texte": "Scania", "points": 5 },
+      { "texte": "Neoplan", "points": 5 }
+    ],
     "bombe": "Opel",
     "difficulte": 3
   },
   {
     "theme": "marques",
     "question": "Cite 9 parfums de la maison Chanel",
-    "reponses": ["N°5", "N°19", "N°22", "Coco Mademoiselle", "Coco Noir", "Chance", "Allure", "Cristalle", "Bleu de Chanel", "Pour Monsieur", "Antaeus", "Égoïste"],
+    "reponses": [
+      { "texte": "N°5", "points": 1 },
+      { "texte": "N°19", "points": 2 },
+      { "texte": "N°22", "points": 2 },
+      { "texte": "Coco Mademoiselle", "points": 1 },
+      { "texte": "Coco Noir", "points": 2 },
+      { "texte": "Chance", "points": 1 },
+      { "texte": "Allure", "points": 2 },
+      { "texte": "Cristalle", "points": 5 },
+      { "texte": "Bleu de Chanel", "points": 1 },
+      { "texte": "Pour Monsieur", "points": 5 },
+      { "texte": "Antaeus", "points": 5 },
+      { "texte": "Égoïste", "points": 2 }
+    ],
     "bombe": "J'adore",
     "difficulte": 2
   },
   {
     "theme": "marques",
     "question": "Cite 9 marques automobiles françaises, actuelles ou historiques",
-    "reponses": ["Renault", "Peugeot", "Citroën", "Alpine", "DS", "Matra", "Simca", "Panhard", "Delahaye", "Delage", "Facel Vega", "Aixam"],
+    "reponses": [
+      { "texte": "Renault", "points": 1 },
+      { "texte": "Peugeot", "points": 1 },
+      { "texte": "Citroën", "points": 1 },
+      { "texte": "Alpine", "points": 1 },
+      { "texte": "DS", "points": 2 },
+      { "texte": "Matra", "points": 2 },
+      { "texte": "Simca", "points": 2 },
+      { "texte": "Panhard", "points": 2 },
+      { "texte": "Delahaye", "points": 5 },
+      { "texte": "Delage", "points": 5 },
+      { "texte": "Facel Vega", "points": 5 },
+      { "texte": "Aixam", "points": 2 }
+    ],
     "bombe": "Dacia",
     "difficulte": 3
   },
   {
     "theme": "marques",
     "question": "Cite 9 marques de beauté appartenant au groupe L'Oréal",
-    "reponses": ["Lancôme", "Garnier", "Maybelline", "NYX Professional Makeup", "Urban Decay", "Kiehl's", "CeraVe", "Vichy", "La Roche-Posay", "SkinCeuticals", "Mugler", "Aesop"],
+    "reponses": [
+      { "texte": "Lancôme", "points": 1 },
+      { "texte": "Garnier", "points": 1 },
+      { "texte": "Maybelline", "points": 1 },
+      { "texte": "NYX Professional Makeup", "points": 2 },
+      { "texte": "Urban Decay", "points": 2 },
+      { "texte": "Kiehl's", "points": 2 },
+      { "texte": "CeraVe", "points": 2 },
+      { "texte": "Vichy", "points": 1 },
+      { "texte": "La Roche-Posay", "points": 1 },
+      { "texte": "SkinCeuticals", "points": 5 },
+      { "texte": "Mugler", "points": 5 },
+      { "texte": "Aesop", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 3
   },
   {
     "theme": "marques",
     "question": "Cite 9 marques de smartphones",
-    "reponses": ["iPhone", "Samsung", "Xiaomi", "Huawei", "Oppo", "Sony", "Google", "Motorola", "Honor", "Nokia", "OnePlus", "Asus"],
+    "reponses": [
+      { "texte": "iPhone", "points": 1 },
+      { "texte": "Samsung", "points": 1 },
+      { "texte": "Xiaomi", "points": 1 },
+      { "texte": "Huawei", "points": 1 },
+      { "texte": "Oppo", "points": 2 },
+      { "texte": "Sony", "points": 2 },
+      { "texte": "Google", "points": 2 },
+      { "texte": "Motorola", "points": 2 },
+      { "texte": "Honor", "points": 2 },
+      { "texte": "Nokia", "points": 1 },
+      { "texte": "OnePlus", "points": 5 },
+      { "texte": "Asus", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 1
   },
   {
     "theme": "marques",
     "question": "Cite 9 marques de chocolat",
-    "reponses": ["Lindt", "Milka", "Toblerone", "Ferrero Rocher", "Kinder", "Côte d'Or", "Valrhona", "Suchard", "Cadbury", "Hershey's", "Nestlé", "Godiva"],
+    "reponses": [
+      { "texte": "Lindt", "points": 1 },
+      { "texte": "Milka", "points": 1 },
+      { "texte": "Toblerone", "points": 1 },
+      { "texte": "Ferrero Rocher", "points": 1 },
+      { "texte": "Kinder", "points": 1 },
+      { "texte": "Côte d'Or", "points": 2 },
+      { "texte": "Valrhona", "points": 2 },
+      { "texte": "Suchard", "points": 2 },
+      { "texte": "Cadbury", "points": 2 },
+      { "texte": "Hershey's", "points": 5 },
+      { "texte": "Nestlé", "points": 5 },
+      { "texte": "Godiva", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 1
   },
   {
     "theme": "marques",
     "question": "Cite 9 marques de montres",
-    "reponses": ["Rolex", "Omega", "TAG Heuer", "Cartier", "Breitling", "Seiko", "Casio", "Swatch", "Patek Philippe", "Tissot", "Audemars Piguet", "Longines"],
+    "reponses": [
+      { "texte": "Rolex", "points": 1 },
+      { "texte": "Omega", "points": 1 },
+      { "texte": "TAG Heuer", "points": 1 },
+      { "texte": "Cartier", "points": 1 },
+      { "texte": "Breitling", "points": 2 },
+      { "texte": "Seiko", "points": 2 },
+      { "texte": "Casio", "points": 1 },
+      { "texte": "Swatch", "points": 2 },
+      { "texte": "Patek Philippe", "points": 5 },
+      { "texte": "Tissot", "points": 2 },
+      { "texte": "Audemars Piguet", "points": 5 },
+      { "texte": "Longines", "points": 2 }
+    ],
     "bombe": null,
     "difficulte": 2
   },
   {
     "theme": "marques",
     "question": "Cite 9 marques de voitures japonaises",
-    "reponses": ["Toyota", "Honda", "Nissan", "Mazda", "Subaru", "Mitsubishi", "Suzuki", "Lexus", "Infiniti", "Daihatsu", "Isuzu", "Acura"],
+    "reponses": [
+      { "texte": "Toyota", "points": 1 },
+      { "texte": "Honda", "points": 1 },
+      { "texte": "Nissan", "points": 1 },
+      { "texte": "Mazda", "points": 1 },
+      { "texte": "Subaru", "points": 2 },
+      { "texte": "Mitsubishi", "points": 1 },
+      { "texte": "Suzuki", "points": 2 },
+      { "texte": "Lexus", "points": 2 },
+      { "texte": "Infiniti", "points": 5 },
+      { "texte": "Daihatsu", "points": 5 },
+      { "texte": "Isuzu", "points": 5 },
+      { "texte": "Acura", "points": 2 }
+    ],
     "bombe": null,
     "difficulte": 1
   },
   {
     "theme": "marques",
     "question": "Cite 9 marques du groupe LVMH",
-    "reponses": ["Louis Vuitton", "Christian Dior", "Moët & Chandon", "Hennessy", "Veuve Clicquot", "Givenchy", "Fendi", "Céline", "Loewe", "Bulgari", "Sephora", "Guerlain"],
+    "reponses": [
+      { "texte": "Louis Vuitton", "points": 1 },
+      { "texte": "Christian Dior", "points": 1 },
+      { "texte": "Moët & Chandon", "points": 1 },
+      { "texte": "Hennessy", "points": 1 },
+      { "texte": "Veuve Clicquot", "points": 2 },
+      { "texte": "Givenchy", "points": 2 },
+      { "texte": "Fendi", "points": 2 },
+      { "texte": "Céline", "points": 5 },
+      { "texte": "Loewe", "points": 5 },
+      { "texte": "Bulgari", "points": 2 },
+      { "texte": "Sephora", "points": 1 },
+      { "texte": "Guerlain", "points": 5 }
+    ],
     "bombe": "Chanel",
     "difficulte": 2
   }

@@ -2,70 +2,200 @@
   {
     "theme": "france",
     "question": "Cite 9 monuments situés à Paris intra-muros",
-    "reponses": ["Tour Eiffel", "Arc de Triomphe", "Notre-Dame de Paris", "Sacré-Cœur", "Panthéon", "Louvre", "Opéra Garnier", "Invalides", "Grand Palais", "Sainte-Chapelle", "Centre Pompidou", "Moulin Rouge"],
+    "reponses": [
+      { "texte": "Tour Eiffel", "points": 1 },
+      { "texte": "Arc de Triomphe", "points": 1 },
+      { "texte": "Notre-Dame de Paris", "points": 1 },
+      { "texte": "Sacré-Cœur", "points": 1 },
+      { "texte": "Panthéon", "points": 2 },
+      { "texte": "Louvre", "points": 1 },
+      { "texte": "Opéra Garnier", "points": 2 },
+      { "texte": "Invalides", "points": 2 },
+      { "texte": "Grand Palais", "points": 2 },
+      { "texte": "Sainte-Chapelle", "points": 5 },
+      { "texte": "Centre Pompidou", "points": 5 },
+      { "texte": "Moulin Rouge", "points": 2 }
+    ],
     "bombe": "Château de Versailles",
     "difficulte": 1
   },
   {
     "theme": "france",
     "question": "Cite 9 régions françaises métropolitaines",
-    "reponses": ["Île-de-France", "Bretagne", "Normandie", "Pays de la Loire", "Centre-Val de Loire", "Hauts-de-France", "Grand Est", "Bourgogne-Franche-Comté", "Auvergne-Rhône-Alpes", "Provence-Alpes-Côte d'Azur", "Occitanie", "Nouvelle-Aquitaine"],
+    "reponses": [
+      { "texte": "Île-de-France", "points": 1 },
+      { "texte": "Bretagne", "points": 1 },
+      { "texte": "Normandie", "points": 1 },
+      { "texte": "Pays de la Loire", "points": 2 },
+      { "texte": "Centre-Val de Loire", "points": 2 },
+      { "texte": "Hauts-de-France", "points": 2 },
+      { "texte": "Grand Est", "points": 2 },
+      { "texte": "Bourgogne-Franche-Comté", "points": 5 },
+      { "texte": "Auvergne-Rhône-Alpes", "points": 2 },
+      { "texte": "Provence-Alpes-Côte d'Azur", "points": 1 },
+      { "texte": "Occitanie", "points": 5 },
+      { "texte": "Nouvelle-Aquitaine", "points": 5 }
+    ],
     "bombe": "Languedoc-Roussillon",
     "difficulte": 2
   },
   {
     "theme": "france",
     "question": "Cite 9 fleuves français",
-    "reponses": ["Loire", "Seine", "Rhône", "Garonne", "Meuse", "Rhin", "Escaut", "Dordogne", "Charente", "Adour", "Somme", "Vilaine"],
+    "reponses": [
+      { "texte": "Loire", "points": 1 },
+      { "texte": "Seine", "points": 1 },
+      { "texte": "Rhône", "points": 1 },
+      { "texte": "Garonne", "points": 1 },
+      { "texte": "Meuse", "points": 2 },
+      { "texte": "Rhin", "points": 2 },
+      { "texte": "Escaut", "points": 2 },
+      { "texte": "Dordogne", "points": 2 },
+      { "texte": "Charente", "points": 5 },
+      { "texte": "Adour", "points": 5 },
+      { "texte": "Somme", "points": 2 },
+      { "texte": "Vilaine", "points": 5 }
+    ],
     "bombe": "Saône",
     "difficulte": 3
   },
   {
     "theme": "france",
     "question": "Cite 9 îles françaises",
-    "reponses": ["Corse", "Réunion", "Guadeloupe", "Martinique", "Mayotte", "Oléron", "Noirmoutier", "Ouessant", "Belle-Île-en-Mer", "Porquerolles", "Tahiti", "Nouvelle-Calédonie"],
+    "reponses": [
+      { "texte": "Corse", "points": 1 },
+      { "texte": "Réunion", "points": 1 },
+      { "texte": "Guadeloupe", "points": 1 },
+      { "texte": "Martinique", "points": 1 },
+      { "texte": "Mayotte", "points": 2 },
+      { "texte": "Oléron", "points": 2 },
+      { "texte": "Noirmoutier", "points": 2 },
+      { "texte": "Ouessant", "points": 2 },
+      { "texte": "Belle-Île-en-Mer", "points": 5 },
+      { "texte": "Porquerolles", "points": 5 },
+      { "texte": "Tahiti", "points": 1 },
+      { "texte": "Nouvelle-Calédonie", "points": 2 }
+    ],
     "bombe": "Île-de-France",
     "difficulte": 3
   },
   {
     "theme": "france",
     "question": "Cite 9 fromages français",
-    "reponses": ["Camembert", "Brie", "Roquefort", "Comté", "Emmental", "Reblochon", "Munster", "Cantal", "Morbier", "Saint-Nectaire", "Maroilles", "Ossau-Iraty"],
+    "reponses": [
+      { "texte": "Camembert", "points": 1 },
+      { "texte": "Brie", "points": 1 },
+      { "texte": "Roquefort", "points": 1 },
+      { "texte": "Comté", "points": 1 },
+      { "texte": "Emmental", "points": 2 },
+      { "texte": "Reblochon", "points": 2 },
+      { "texte": "Munster", "points": 2 },
+      { "texte": "Cantal", "points": 2 },
+      { "texte": "Morbier", "points": 5 },
+      { "texte": "Saint-Nectaire", "points": 2 },
+      { "texte": "Maroilles", "points": 5 },
+      { "texte": "Ossau-Iraty", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 1
   },
   {
     "theme": "france",
     "question": "Cite 9 départements français",
-    "reponses": ["Paris", "Nord", "Gironde", "Hérault", "Alpes-Maritimes", "Isère", "Loire-Atlantique", "Finistère", "Vendée", "Bas-Rhin", "Haute-Garonne", "Côte-d'Or"],
+    "reponses": [
+      { "texte": "Paris", "points": 1 },
+      { "texte": "Nord", "points": 1 },
+      { "texte": "Gironde", "points": 1 },
+      { "texte": "Hérault", "points": 2 },
+      { "texte": "Alpes-Maritimes", "points": 2 },
+      { "texte": "Isère", "points": 2 },
+      { "texte": "Loire-Atlantique", "points": 2 },
+      { "texte": "Finistère", "points": 2 },
+      { "texte": "Vendée", "points": 1 },
+      { "texte": "Bas-Rhin", "points": 5 },
+      { "texte": "Haute-Garonne", "points": 5 },
+      { "texte": "Côte-d'Or", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 2
   },
   {
     "theme": "france",
     "question": "Cite 9 villes d'Île-de-France",
-    "reponses": ["Paris", "Versailles", "Saint-Denis", "Boulogne-Billancourt", "Nanterre", "Créteil", "Melun", "Fontainebleau", "Meaux", "Argenteuil", "Rueil-Malmaison", "Pontoise"],
+    "reponses": [
+      { "texte": "Paris", "points": 1 },
+      { "texte": "Versailles", "points": 1 },
+      { "texte": "Saint-Denis", "points": 1 },
+      { "texte": "Boulogne-Billancourt", "points": 1 },
+      { "texte": "Nanterre", "points": 1 },
+      { "texte": "Créteil", "points": 2 },
+      { "texte": "Melun", "points": 2 },
+      { "texte": "Fontainebleau", "points": 2 },
+      { "texte": "Meaux", "points": 5 },
+      { "texte": "Argenteuil", "points": 2 },
+      { "texte": "Rueil-Malmaison", "points": 5 },
+      { "texte": "Pontoise", "points": 5 }
+    ],
     "bombe": "Lyon",
     "difficulte": 2
   },
   {
     "theme": "france",
     "question": "Cite 9 stations de ski françaises",
-    "reponses": ["Val d'Isère", "Chamonix", "Courchevel", "Méribel", "Tignes", "Les Deux Alpes", "Alpe d'Huez", "Val Thorens", "La Plagne", "Megève", "Serre-Chevalier", "Avoriaz"],
+    "reponses": [
+      { "texte": "Val d'Isère", "points": 1 },
+      { "texte": "Chamonix", "points": 1 },
+      { "texte": "Courchevel", "points": 2 },
+      { "texte": "Méribel", "points": 2 },
+      { "texte": "Tignes", "points": 2 },
+      { "texte": "Les Deux Alpes", "points": 2 },
+      { "texte": "Alpe d'Huez", "points": 1 },
+      { "texte": "Val Thorens", "points": 5 },
+      { "texte": "La Plagne", "points": 5 },
+      { "texte": "Megève", "points": 1 },
+      { "texte": "Serre-Chevalier", "points": 5 },
+      { "texte": "Avoriaz", "points": 2 }
+    ],
     "bombe": null,
     "difficulte": 3
   },
   {
     "theme": "france",
     "question": "Cite 9 chaînes de télévision françaises",
-    "reponses": ["TF1", "France 2", "France 3", "France 5", "M6", "Canal+", "BFMTV", "LCI", "W9", "Gulli", "France Info", "RMC Découverte"],
+    "reponses": [
+      { "texte": "TF1", "points": 1 },
+      { "texte": "France 2", "points": 1 },
+      { "texte": "France 3", "points": 1 },
+      { "texte": "France 5", "points": 2 },
+      { "texte": "M6", "points": 1 },
+      { "texte": "Canal+", "points": 1 },
+      { "texte": "BFMTV", "points": 2 },
+      { "texte": "LCI", "points": 2 },
+      { "texte": "W9", "points": 2 },
+      { "texte": "Gulli", "points": 2 },
+      { "texte": "France Info", "points": 5 },
+      { "texte": "RMC Découverte", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 1
   },
   {
     "theme": "france",
     "question": "Cite 9 écrivains français",
-    "reponses": ["Victor Hugo", "Molière", "Balzac", "Zola", "Flaubert", "Proust", "Camus", "Sartre", "Voltaire", "Alexandre Dumas", "Baudelaire", "Maupassant"],
+    "reponses": [
+      { "texte": "Victor Hugo", "points": 1 },
+      { "texte": "Molière", "points": 1 },
+      { "texte": "Balzac", "points": 1 },
+      { "texte": "Zola", "points": 2 },
+      { "texte": "Flaubert", "points": 2 },
+      { "texte": "Proust", "points": 2 },
+      { "texte": "Camus", "points": 1 },
+      { "texte": "Sartre", "points": 2 },
+      { "texte": "Voltaire", "points": 2 },
+      { "texte": "Alexandre Dumas", "points": 1 },
+      { "texte": "Baudelaire", "points": 5 },
+      { "texte": "Maupassant", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 2
   }

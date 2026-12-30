@@ -2,70 +2,200 @@
   {
     "theme": "sciences",
     "question": "Cite 9 corps célestes du système solaire",
-    "reponses": ["Soleil", "Lune", "Mercure", "Vénus", "Terre", "Mars", "Jupiter", "Saturne", "Uranus", "Neptune", "Pluton", "Comète de Halley"],
+    "reponses": [
+      { "texte": "Soleil", "points": 1 },
+      { "texte": "Lune", "points": 1 },
+      { "texte": "Mercure", "points": 2 },
+      { "texte": "Vénus", "points": 2 },
+      { "texte": "Terre", "points": 1 },
+      { "texte": "Mars", "points": 1 },
+      { "texte": "Jupiter", "points": 1 },
+      { "texte": "Saturne", "points": 2 },
+      { "texte": "Uranus", "points": 2 },
+      { "texte": "Neptune", "points": 2 },
+      { "texte": "Pluton", "points": 5 },
+      { "texte": "Comète de Halley", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 1
   },
   {
     "theme": "sciences",
     "question": "Cite 9 mammifères marins",
-    "reponses": ["Baleine", "Dauphin", "Orque", "Cachalot", "Marsouin", "Phoque", "Otarie", "Lamantin", "Narval", "Béluga", "Rorqual", "Dugong"],
+    "reponses": [
+      { "texte": "Baleine", "points": 1 },
+      { "texte": "Dauphin", "points": 1 },
+      { "texte": "Orque", "points": 1 },
+      { "texte": "Cachalot", "points": 2 },
+      { "texte": "Marsouin", "points": 2 },
+      { "texte": "Phoque", "points": 1 },
+      { "texte": "Otarie", "points": 1 },
+      { "texte": "Lamantin", "points": 5 },
+      { "texte": "Narval", "points": 2 },
+      { "texte": "Béluga", "points": 2 },
+      { "texte": "Rorqual", "points": 5 },
+      { "texte": "Dugong", "points": 5 }
+    ],
     "bombe": "Requin",
     "difficulte": 1
   },
   {
     "theme": "sciences",
     "question": "Cite 9 reptiles",
-    "reponses": ["Serpent", "Lézard", "Crocodile", "Alligator", "Tortue", "Caméléon", "Iguane", "Gecko", "Varan", "Caïman", "Cobra", "Anaconda"],
+    "reponses": [
+      { "texte": "Serpent", "points": 1 },
+      { "texte": "Lézard", "points": 1 },
+      { "texte": "Crocodile", "points": 1 },
+      { "texte": "Alligator", "points": 2 },
+      { "texte": "Tortue", "points": 1 },
+      { "texte": "Caméléon", "points": 1 },
+      { "texte": "Iguane", "points": 2 },
+      { "texte": "Gecko", "points": 2 },
+      { "texte": "Varan", "points": 5 },
+      { "texte": "Caïman", "points": 5 },
+      { "texte": "Cobra", "points": 2 },
+      { "texte": "Anaconda", "points": 2 }
+    ],
     "bombe": null,
     "difficulte": 1
   },
   {
     "theme": "sciences",
     "question": "Cite 9 insectes",
-    "reponses": ["Abeille", "Fourmi", "Mouche", "Moustique", "Papillon", "Coccinelle", "Sauterelle", "Guêpe", "Libellule", "Scarabée", "Termite", "Criquet"],
+    "reponses": [
+      { "texte": "Abeille", "points": 1 },
+      { "texte": "Fourmi", "points": 1 },
+      { "texte": "Mouche", "points": 1 },
+      { "texte": "Moustique", "points": 1 },
+      { "texte": "Papillon", "points": 1 },
+      { "texte": "Coccinelle", "points": 2 },
+      { "texte": "Sauterelle", "points": 2 },
+      { "texte": "Guêpe", "points": 2 },
+      { "texte": "Libellule", "points": 2 },
+      { "texte": "Scarabée", "points": 2 },
+      { "texte": "Termite", "points": 5 },
+      { "texte": "Criquet", "points": 5 }
+    ],
     "bombe": "Araignée",
     "difficulte": 1
   },
   {
     "theme": "sciences",
     "question": "Cite 9 oiseaux",
-    "reponses": ["Aigle", "Moineau", "Pigeon", "Hibou", "Chouette", "Perroquet", "Canari", "Colibri", "Cygne", "Corbeau", "Autruche", "Pélican"],
+    "reponses": [
+      { "texte": "Aigle", "points": 1 },
+      { "texte": "Moineau", "points": 1 },
+      { "texte": "Pigeon", "points": 1 },
+      { "texte": "Hibou", "points": 2 },
+      { "texte": "Chouette", "points": 2 },
+      { "texte": "Perroquet", "points": 1 },
+      { "texte": "Canari", "points": 2 },
+      { "texte": "Colibri", "points": 5 },
+      { "texte": "Cygne", "points": 2 },
+      { "texte": "Corbeau", "points": 1 },
+      { "texte": "Autruche", "points": 2 },
+      { "texte": "Pélican", "points": 5 }
+    ],
     "bombe": "Chauve-souris",
     "difficulte": 2
   },
   {
     "theme": "sciences",
     "question": "Cite 9 éléments chimiques",
-    "reponses": ["Hydrogène", "Hélium", "Carbone", "Oxygène", "Azote", "Fer", "Cuivre", "Argent", "Or", "Plomb", "Uranium", "Sodium"],
+    "reponses": [
+      { "texte": "Hydrogène", "points": 1 },
+      { "texte": "Hélium", "points": 2 },
+      { "texte": "Carbone", "points": 1 },
+      { "texte": "Oxygène", "points": 1 },
+      { "texte": "Azote", "points": 2 },
+      { "texte": "Fer", "points": 1 },
+      { "texte": "Cuivre", "points": 2 },
+      { "texte": "Argent", "points": 2 },
+      { "texte": "Or", "points": 1 },
+      { "texte": "Plomb", "points": 2 },
+      { "texte": "Uranium", "points": 5 },
+      { "texte": "Sodium", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 2
   },
   {
     "theme": "sciences",
     "question": "Cite 9 animaux de la savane africaine",
-    "reponses": ["Lion", "Éléphant", "Girafe", "Zèbre", "Guépard", "Rhinocéros", "Hippopotame", "Gnou", "Gazelle", "Hyène", "Babouin", "Suricate"],
+    "reponses": [
+      { "texte": "Lion", "points": 1 },
+      { "texte": "Éléphant", "points": 1 },
+      { "texte": "Girafe", "points": 1 },
+      { "texte": "Zèbre", "points": 1 },
+      { "texte": "Guépard", "points": 1 },
+      { "texte": "Rhinocéros", "points": 2 },
+      { "texte": "Hippopotame", "points": 2 },
+      { "texte": "Gnou", "points": 2 },
+      { "texte": "Gazelle", "points": 2 },
+      { "texte": "Hyène", "points": 2 },
+      { "texte": "Babouin", "points": 5 },
+      { "texte": "Suricate", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 2
   },
   {
     "theme": "sciences",
     "question": "Cite 9 os du corps humain",
-    "reponses": ["Fémur", "Tibia", "Humérus", "Radius", "Cubitus", "Clavicule", "Omoplate", "Sternum", "Rotule", "Phalange", "Côte", "Vertèbre"],
+    "reponses": [
+      { "texte": "Fémur", "points": 1 },
+      { "texte": "Tibia", "points": 1 },
+      { "texte": "Humérus", "points": 1 },
+      { "texte": "Radius", "points": 5 },
+      { "texte": "Cubitus", "points": 5 },
+      { "texte": "Clavicule", "points": 1 },
+      { "texte": "Omoplate", "points": 2 },
+      { "texte": "Sternum", "points": 2 },
+      { "texte": "Rotule", "points": 2 },
+      { "texte": "Phalange", "points": 2 },
+      { "texte": "Côte", "points": 1 },
+      { "texte": "Vertèbre", "points": 2 }
+    ],
     "bombe": null,
     "difficulte": 3
   },
   {
     "theme": "sciences",
     "question": "Cite 9 dinosaures",
-    "reponses": ["Tyrannosaure", "Tricératops", "Vélociraptor", "Stégosaure", "Brachiosaure", "Diplodocus", "Spinosaure", "Ankylosaure", "Allosaure", "Iguanodon", "Brontosaure", "Carnotaure"],
+    "reponses": [
+      { "texte": "Tyrannosaure", "points": 1 },
+      { "texte": "Tricératops", "points": 1 },
+      { "texte": "Vélociraptor", "points": 1 },
+      { "texte": "Stégosaure", "points": 2 },
+      { "texte": "Brachiosaure", "points": 1 },
+      { "texte": "Diplodocus", "points": 1 },
+      { "texte": "Spinosaure", "points": 2 },
+      { "texte": "Ankylosaure", "points": 2 },
+      { "texte": "Allosaure", "points": 5 },
+      { "texte": "Iguanodon", "points": 2 },
+      { "texte": "Brontosaure", "points": 2 },
+      { "texte": "Carnotaure", "points": 5 }
+    ],
     "bombe": "Ptéranodon",
     "difficulte": 3
   },
   {
     "theme": "sciences",
     "question": "Cite 9 volcans célèbres",
-    "reponses": ["Vésuve", "Etna", "Fuji", "Krakatoa", "Sainte-Hélène", "Mont Pélée", "Kilauea", "Mauna Loa", "Pinatubo", "Stromboli", "Cotopaxi", "Popocatépetl"],
+    "reponses": [
+      { "texte": "Vésuve", "points": 1 },
+      { "texte": "Etna", "points": 1 },
+      { "texte": "Fuji", "points": 1 },
+      { "texte": "Krakatoa", "points": 1 },
+      { "texte": "Sainte-Hélène", "points": 2 },
+      { "texte": "Mont Pélée", "points": 2 },
+      { "texte": "Kilauea", "points": 2 },
+      { "texte": "Mauna Loa", "points": 2 },
+      { "texte": "Pinatubo", "points": 2 },
+      { "texte": "Stromboli", "points": 1 },
+      { "texte": "Cotopaxi", "points": 5 },
+      { "texte": "Popocatépetl", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 3
   }

@@ -2,70 +2,200 @@
   {
     "theme": "histoire",
     "question": "Cite 9 rois de France",
-    "reponses": ["Philippe Auguste", "Saint Louis", "Louis XI", "François Ier", "Henri IV", "Louis XIV", "Louis XV", "Louis XVI", "Charles VII", "Philippe le Bel", "Henri II", "Charles IX"],
+    "reponses": [
+      { "texte": "Philippe Auguste", "points": 2 },
+      { "texte": "Saint Louis", "points": 1 },
+      { "texte": "Louis XI", "points": 5 },
+      { "texte": "François Ier", "points": 1 },
+      { "texte": "Henri IV", "points": 1 },
+      { "texte": "Louis XIV", "points": 1 },
+      { "texte": "Louis XV", "points": 2 },
+      { "texte": "Louis XVI", "points": 1 },
+      { "texte": "Charles VII", "points": 2 },
+      { "texte": "Philippe le Bel", "points": 2 },
+      { "texte": "Henri II", "points": 5 },
+      { "texte": "Charles IX", "points": 5 }
+    ],
     "bombe": "Napoléon",
     "difficulte": 1
   },
   {
     "theme": "histoire",
     "question": "Cite 9 personnages de la Révolution française",
-    "reponses": ["Robespierre", "Danton", "Marat", "Mirabeau", "La Fayette", "Sieyès", "Camille Desmoulins", "Saint-Just", "Charlotte Corday", "Brissot", "Talleyrand", "Marie-Antoinette"],
+    "reponses": [
+      { "texte": "Robespierre", "points": 1 },
+      { "texte": "Danton", "points": 1 },
+      { "texte": "Marat", "points": 1 },
+      { "texte": "Mirabeau", "points": 2 },
+      { "texte": "La Fayette", "points": 1 },
+      { "texte": "Sieyès", "points": 5 },
+      { "texte": "Camille Desmoulins", "points": 5 },
+      { "texte": "Saint-Just", "points": 2 },
+      { "texte": "Charlotte Corday", "points": 2 },
+      { "texte": "Brissot", "points": 5 },
+      { "texte": "Talleyrand", "points": 2 },
+      { "texte": "Marie-Antoinette", "points": 1 }
+    ],
     "bombe": null,
     "difficulte": 2
   },
   {
     "theme": "histoire",
     "question": "Cite 9 civilisations antiques",
-    "reponses": ["Égypte antique", "Grèce antique", "Rome antique", "Perse", "Phénicie", "Sumer", "Assyrie", "Babylone", "Carthage", "Hittites", "Minoens", "Scythes"],
+    "reponses": [
+      { "texte": "Égypte antique", "points": 1 },
+      { "texte": "Grèce antique", "points": 1 },
+      { "texte": "Rome antique", "points": 1 },
+      { "texte": "Perse", "points": 1 },
+      { "texte": "Phénicie", "points": 2 },
+      { "texte": "Sumer", "points": 2 },
+      { "texte": "Assyrie", "points": 2 },
+      { "texte": "Babylone", "points": 2 },
+      { "texte": "Carthage", "points": 1 },
+      { "texte": "Hittites", "points": 5 },
+      { "texte": "Minoens", "points": 5 },
+      { "texte": "Scythes", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 3
   },
   {
     "theme": "histoire",
     "question": "Cite 9 batailles napoléoniennes",
-    "reponses": ["Austerlitz", "Iéna", "Wagram", "Waterloo", "Marengo", "Friedland", "Borodino", "Eylau", "Leipzig", "Rivoli", "Arcole", "Trafalgar"],
+    "reponses": [
+      { "texte": "Austerlitz", "points": 1 },
+      { "texte": "Iéna", "points": 1 },
+      { "texte": "Wagram", "points": 2 },
+      { "texte": "Waterloo", "points": 1 },
+      { "texte": "Marengo", "points": 1 },
+      { "texte": "Friedland", "points": 2 },
+      { "texte": "Borodino", "points": 2 },
+      { "texte": "Eylau", "points": 5 },
+      { "texte": "Leipzig", "points": 2 },
+      { "texte": "Rivoli", "points": 5 },
+      { "texte": "Arcole", "points": 5 },
+      { "texte": "Trafalgar", "points": 1 }
+    ],
     "bombe": "Verdun",
     "difficulte": 2
   },
   {
     "theme": "histoire",
     "question": "Cite 9 présidents de la République française",
-    "reponses": ["Pompidou", "Giscard d'Estaing", "Mitterrand", "Chirac", "Sarkozy", "Hollande", "Macron", "Vincent Auriol", "René Coty", "Mac Mahon", "Adolphe Thiers", "Émile Loubet"],
+    "reponses": [
+      { "texte": "Pompidou", "points": 2 },
+      { "texte": "Giscard d'Estaing", "points": 2 },
+      { "texte": "Mitterrand", "points": 1 },
+      { "texte": "Chirac", "points": 1 },
+      { "texte": "Sarkozy", "points": 1 },
+      { "texte": "Hollande", "points": 1 },
+      { "texte": "Macron", "points": 1 },
+      { "texte": "Vincent Auriol", "points": 2 },
+      { "texte": "René Coty", "points": 2 },
+      { "texte": "Mac Mahon", "points": 5 },
+      { "texte": "Adolphe Thiers", "points": 5 },
+      { "texte": "Émile Loubet", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 2
   },
   {
     "theme": "histoire",
     "question": "Cite 9 dieux de l'Olympe",
-    "reponses": ["Zeus", "Héra", "Poséidon", "Déméter", "Athéna", "Apollon", "Artémis", "Arès", "Aphrodite", "Héphaïstos", "Hermès", "Dionysos"],
+    "reponses": [
+      { "texte": "Zeus", "points": 1 },
+      { "texte": "Héra", "points": 2 },
+      { "texte": "Poséidon", "points": 1 },
+      { "texte": "Déméter", "points": 5 },
+      { "texte": "Athéna", "points": 1 },
+      { "texte": "Apollon", "points": 1 },
+      { "texte": "Artémis", "points": 2 },
+      { "texte": "Arès", "points": 2 },
+      { "texte": "Aphrodite", "points": 1 },
+      { "texte": "Héphaïstos", "points": 5 },
+      { "texte": "Hermès", "points": 2 },
+      { "texte": "Dionysos", "points": 2 }
+    ],
     "bombe": "Hadès",
     "difficulte": 1
   },
   {
     "theme": "histoire",
     "question": "Cite 9 savants célèbres du XXe siècle",
-    "reponses": ["Einstein", "Marie Curie", "Alan Turing", "Stephen Hawking", "Alexander Fleming", "Niels Bohr", "Max Planck", "Werner Heisenberg", "Enrico Fermi", "Richard Feynman", "James Watson", "Francis Crick"],
+    "reponses": [
+      { "texte": "Einstein", "points": 1 },
+      { "texte": "Marie Curie", "points": 1 },
+      { "texte": "Alan Turing", "points": 1 },
+      { "texte": "Stephen Hawking", "points": 1 },
+      { "texte": "Alexander Fleming", "points": 1 },
+      { "texte": "Niels Bohr", "points": 2 },
+      { "texte": "Max Planck", "points": 2 },
+      { "texte": "Werner Heisenberg", "points": 2 },
+      { "texte": "Enrico Fermi", "points": 2 },
+      { "texte": "Richard Feynman", "points": 5 },
+      { "texte": "James Watson", "points": 5 },
+      { "texte": "Francis Crick", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 2
   },
   {
     "theme": "histoire",
     "question": "Cite 9 pharaons d'Égypte antique",
-    "reponses": ["Toutankhamon", "Ramsès II", "Khéops", "Khéphren", "Mykérinos", "Thoutmosis III", "Hatchepsout", "Akhenaton", "Cléopâtre", "Séthi Ier", "Aménophis III", "Djoser"],
+    "reponses": [
+      { "texte": "Toutankhamon", "points": 1 },
+      { "texte": "Ramsès II", "points": 1 },
+      { "texte": "Khéops", "points": 1 },
+      { "texte": "Khéphren", "points": 2 },
+      { "texte": "Mykérinos", "points": 2 },
+      { "texte": "Thoutmosis III", "points": 2 },
+      { "texte": "Hatchepsout", "points": 2 },
+      { "texte": "Akhenaton", "points": 1 },
+      { "texte": "Cléopâtre", "points": 1 },
+      { "texte": "Séthi Ier", "points": 5 },
+      { "texte": "Aménophis III", "points": 5 },
+      { "texte": "Djoser", "points": 5 }
+    ],
     "bombe": "Néfertiti",
     "difficulte": 3
   },
   {
     "theme": "histoire",
     "question": "Cite 9 personnages de la Seconde Guerre mondiale",
-    "reponses": ["De Gaulle", "Churchill", "Roosevelt", "Staline", "Hitler", "Mussolini", "Eisenhower", "Montgomery", "Rommel", "Patton", "MacArthur", "Tito"],
+    "reponses": [
+      { "texte": "De Gaulle", "points": 1 },
+      { "texte": "Churchill", "points": 1 },
+      { "texte": "Roosevelt", "points": 1 },
+      { "texte": "Staline", "points": 1 },
+      { "texte": "Hitler", "points": 1 },
+      { "texte": "Mussolini", "points": 2 },
+      { "texte": "Eisenhower", "points": 2 },
+      { "texte": "Montgomery", "points": 2 },
+      { "texte": "Rommel", "points": 2 },
+      { "texte": "Patton", "points": 5 },
+      { "texte": "MacArthur", "points": 5 },
+      { "texte": "Tito", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 1
   },
   {
     "theme": "histoire",
     "question": "Cite 9 châteaux de la Loire",
-    "reponses": ["Chambord", "Chenonceau", "Amboise", "Blois", "Cheverny", "Azay-le-Rideau", "Langeais", "Villandry", "Ussé", "Chaumont-sur-Loire", "Saumur", "Clos Lucé"],
+    "reponses": [
+      { "texte": "Chambord", "points": 1 },
+      { "texte": "Chenonceau", "points": 1 },
+      { "texte": "Amboise", "points": 1 },
+      { "texte": "Blois", "points": 1 },
+      { "texte": "Cheverny", "points": 1 },
+      { "texte": "Azay-le-Rideau", "points": 2 },
+      { "texte": "Langeais", "points": 5 },
+      { "texte": "Villandry", "points": 2 },
+      { "texte": "Ussé", "points": 5 },
+      { "texte": "Chaumont-sur-Loire", "points": 5 },
+      { "texte": "Saumur", "points": 2 },
+      { "texte": "Clos Lucé", "points": 2 }
+    ],
     "bombe": "Versailles",
     "difficulte": 3
   }

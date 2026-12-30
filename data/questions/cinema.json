@@ -2,70 +2,200 @@
   {
     "theme": "cinema",
     "question": "Cite 9 films de Pixar",
-    "reponses": ["Toy Story", "Cars", "Là-haut", "Ratatouille", "Vice-Versa", "Coco", "WALL-E", "Le Monde de Nemo", "Rebelle", "Volt", "Soul", "Luca"],
+    "reponses": [
+      { "texte": "Toy Story", "points": 1 },
+      { "texte": "Cars", "points": 1 },
+      { "texte": "Là-haut", "points": 1 },
+      { "texte": "Ratatouille", "points": 1 },
+      { "texte": "Vice-Versa", "points": 2 },
+      { "texte": "Coco", "points": 2 },
+      { "texte": "WALL-E", "points": 2 },
+      { "texte": "Le Monde de Nemo", "points": 1 },
+      { "texte": "Rebelle", "points": 5 },
+      { "texte": "Volt", "points": 5 },
+      { "texte": "Soul", "points": 2 },
+      { "texte": "Luca", "points": 5 }
+    ],
     "bombe": "Shrek",
     "difficulte": 1
   },
   {
     "theme": "cinema",
     "question": "Cite 9 personnages Avengers des films Marvel",
-    "reponses": ["Iron Man", "Captain America", "Thor", "Hulk", "Hawkeye", "Veuve noire", "Spider-Man", "Docteur Strange", "Falcon", "War Machine", "Sorcière rouge", "Ant-Man"],
+    "reponses": [
+      { "texte": "Iron Man", "points": 1 },
+      { "texte": "Captain America", "points": 1 },
+      { "texte": "Thor", "points": 1 },
+      { "texte": "Hulk", "points": 1 },
+      { "texte": "Hawkeye", "points": 2 },
+      { "texte": "Veuve noire", "points": 2 },
+      { "texte": "Spider-Man", "points": 1 },
+      { "texte": "Docteur Strange", "points": 2 },
+      { "texte": "Falcon", "points": 5 },
+      { "texte": "War Machine", "points": 5 },
+      { "texte": "Sorcière rouge", "points": 5 },
+      { "texte": "Ant-Man", "points": 2 }
+    ],
     "bombe": null,
     "difficulte": 1
   },
   {
     "theme": "cinema",
     "question": "Cite 9 dessins animés de Disney",
-    "reponses": ["Blanche-Neige", "Cendrillon", "La Belle au bois dormant", "La Petite Sirène", "Aladdin", "Le Roi Lion", "Mulan", "Raiponce", "La Reine des Neiges", "Bambi", "Peter Pan", "Hercule"],
+    "reponses": [
+      { "texte": "Blanche-Neige", "points": 2 },
+      { "texte": "Cendrillon", "points": 2 },
+      { "texte": "La Belle au bois dormant", "points": 5 },
+      { "texte": "La Petite Sirène", "points": 1 },
+      { "texte": "Aladdin", "points": 1 },
+      { "texte": "Le Roi Lion", "points": 1 },
+      { "texte": "Mulan", "points": 2 },
+      { "texte": "Raiponce", "points": 1 },
+      { "texte": "La Reine des Neiges", "points": 1 },
+      { "texte": "Bambi", "points": 2 },
+      { "texte": "Peter Pan", "points": 2 },
+      { "texte": "Hercule", "points": 5 }
+    ],
     "bombe": "Anastasia",
     "difficulte": 1
   },
   {
     "theme": "cinema",
     "question": "Cite 9 films dans lesquels joue Leonardo DiCaprio",
-    "reponses": ["Titanic", "Shutter Island", "Aviator", "Arrête-moi si tu peux", "Roméo + Juliette", "La Plage", "The Revenant", "Blood Diamond", "Gangs of New York", "Les Infiltrés", "Gatsby le Magnifique", "L'Homme au masque de fer"],
+    "reponses": [
+      { "texte": "Titanic", "points": 1 },
+      { "texte": "Shutter Island", "points": 1 },
+      { "texte": "Aviator", "points": 1 },
+      { "texte": "Arrête-moi si tu peux", "points": 2 },
+      { "texte": "Roméo + Juliette", "points": 2 },
+      { "texte": "La Plage", "points": 5 },
+      { "texte": "The Revenant", "points": 1 },
+      { "texte": "Blood Diamond", "points": 5 },
+      { "texte": "Gangs of New York", "points": 2 },
+      { "texte": "Les Infiltrés", "points": 1 },
+      { "texte": "Gatsby le Magnifique", "points": 2 },
+      { "texte": "L'Homme au masque de fer", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 2
   },
   {
     "theme": "cinema",
     "question": "Cite 9 personnages de Harry Potter",
-    "reponses": ["Harry Potter", "Hermione Granger", "Ron Weasley", "Dumbledore", "Voldemort", "Rogue", "Hagrid", "Draco Malfoy", "Sirius Black", "Dobby", "Neville Londubat", "Luna Lovegood"],
+    "reponses": [
+      { "texte": "Harry Potter", "points": 1 },
+      { "texte": "Hermione Granger", "points": 1 },
+      { "texte": "Ron Weasley", "points": 1 },
+      { "texte": "Dumbledore", "points": 1 },
+      { "texte": "Voldemort", "points": 1 },
+      { "texte": "Rogue", "points": 2 },
+      { "texte": "Hagrid", "points": 2 },
+      { "texte": "Draco Malfoy", "points": 2 },
+      { "texte": "Sirius Black", "points": 5 },
+      { "texte": "Dobby", "points": 2 },
+      { "texte": "Neville Londubat", "points": 5 },
+      { "texte": "Luna Lovegood", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 2
   },
   {
     "theme": "cinema",
     "question": "Cite 9 films de la saga Star Wars",
-    "reponses": ["Un nouvel espoir", "L'Empire contre-attaque", "Le Retour du Jedi", "La Menace fantôme", "L'Attaque des clones", "La Revanche des Sith", "Le Réveil de la Force", "Les Derniers Jedi", "L'Ascension de Skywalker", "Rogue One", "Solo", "Star Wars : The Clone Wars"],
+    "reponses": [
+      { "texte": "Un nouvel espoir", "points": 1 },
+      { "texte": "L'Empire contre-attaque", "points": 1 },
+      { "texte": "Le Retour du Jedi", "points": 1 },
+      { "texte": "La Menace fantôme", "points": 1 },
+      { "texte": "L'Attaque des clones", "points": 2 },
+      { "texte": "La Revanche des Sith", "points": 2 },
+      { "texte": "Le Réveil de la Force", "points": 1 },
+      { "texte": "Les Derniers Jedi", "points": 2 },
+      { "texte": "L'Ascension de Skywalker", "points": 5 },
+      { "texte": "Rogue One", "points": 2 },
+      { "texte": "Solo", "points": 5 },
+      { "texte": "Star Wars : The Clone Wars", "points": 5 }
+    ],
     "bombe": "Star Trek",
     "difficulte": 2
   },
   {
     "theme": "cinema",
     "question": "Cite 9 films de James Bond",
-    "reponses": ["Goldfinger", "Skyfall", "Casino Royale", "GoldenEye", "Moonraker", "L'espion qui m'aimait", "Meurs un autre jour", "Le Monde ne suffit pas", "Spectre", "Mourir peut attendre", "Octopussy", "Dr. No"],
+    "reponses": [
+      { "texte": "Goldfinger", "points": 1 },
+      { "texte": "Skyfall", "points": 1 },
+      { "texte": "Casino Royale", "points": 1 },
+      { "texte": "GoldenEye", "points": 1 },
+      { "texte": "Moonraker", "points": 2 },
+      { "texte": "L'espion qui m'aimait", "points": 5 },
+      { "texte": "Meurs un autre jour", "points": 2 },
+      { "texte": "Le Monde ne suffit pas", "points": 2 },
+      { "texte": "Spectre", "points": 1 },
+      { "texte": "Mourir peut attendre", "points": 2 },
+      { "texte": "Octopussy", "points": 5 },
+      { "texte": "Dr. No", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 2
   },
   {
     "theme": "cinema",
     "question": "Cite 9 films ayant remporté l'Oscar du meilleur film",
-    "reponses": ["Gladiator", "Forrest Gump", "Braveheart", "Le Silence des agneaux", "Rain Man", "La Liste de Schindler", "Danse avec les loups", "Le Retour du Roi", "Un homme d'exception", "Million Dollar Baby", "Slumdog Millionaire", "Autant en emporte le vent"],
+    "reponses": [
+      { "texte": "Gladiator", "points": 1 },
+      { "texte": "Forrest Gump", "points": 1 },
+      { "texte": "Braveheart", "points": 1 },
+      { "texte": "Le Silence des agneaux", "points": 1 },
+      { "texte": "Rain Man", "points": 2 },
+      { "texte": "La Liste de Schindler", "points": 2 },
+      { "texte": "Danse avec les loups", "points": 5 },
+      { "texte": "Le Retour du Roi", "points": 1 },
+      { "texte": "Un homme d'exception", "points": 5 },
+      { "texte": "Million Dollar Baby", "points": 5 },
+      { "texte": "Slumdog Millionaire", "points": 2 },
+      { "texte": "Autant en emporte le vent", "points": 2 }
+    ],
     "bombe": "Citizen Kane",
     "difficulte": 3
   },
   {
     "theme": "cinema",
     "question": "Cite 9 films de Christopher Nolan",
-    "reponses": ["Memento", "Inception", "Interstellar", "Dunkerque", "Tenet", "Oppenheimer", "The Dark Knight", "Batman Begins", "The Dark Knight Rises", "The Prestige", "Insomnia", "Following"],
+    "reponses": [
+      { "texte": "Memento", "points": 5 },
+      { "texte": "Inception", "points": 1 },
+      { "texte": "Interstellar", "points": 1 },
+      { "texte": "Dunkerque", "points": 1 },
+      { "texte": "Tenet", "points": 2 },
+      { "texte": "Oppenheimer", "points": 1 },
+      { "texte": "The Dark Knight", "points": 1 },
+      { "texte": "Batman Begins", "points": 2 },
+      { "texte": "The Dark Knight Rises", "points": 2 },
+      { "texte": "The Prestige", "points": 2 },
+      { "texte": "Insomnia", "points": 5 },
+      { "texte": "Following", "points": 5 }
+    ],
     "bombe": null,
     "difficulte": 3
   },
   {
     "theme": "cinema",
     "question": "Cite 9 films des frères Coen",
-    "reponses": ["No Country for Old Men", "Fargo", "The Big Lebowski", "O'Brother", "True Grit", "Burn After Reading", "Barton Fink", "Miller's Crossing", "Arizona Junior", "A Serious Man", "Inside Llewyn Davis", "Ave César !"],
+    "reponses": [
+      { "texte": "No Country for Old Men", "points": 1 },
+      { "texte": "Fargo", "points": 1 },
+      { "texte": "The Big Lebowski", "points": 1 },
+      { "texte": "O'Brother", "points": 1 },
+      { "texte": "True Grit", "points": 2 },
+      { "texte": "Burn After Reading", "points": 1 },
+      { "texte": "Barton Fink", "points": 5 },
+      { "texte": "Miller's Crossing", "points": 5 },
+      { "texte": "Arizona Junior", "points": 2 },
+      { "texte": "A Serious Man", "points": 5 },
+      { "texte": "Inside Llewyn Davis", "points": 2 },
+      { "texte": "Ave César !", "points": 2 }
+    ],
     "bombe": null,
     "difficulte": 3
   }
