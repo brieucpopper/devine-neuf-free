@@ -1,0 +1,72 @@
+[
+  {
+    "theme": "histoire",
+    "question": "Cite 9 rois de France",
+    "reponses": ["Philippe Auguste", "Saint Louis", "Louis XI", "François Ier", "Henri IV", "Louis XIV", "Louis XV", "Louis XVI", "Charles VII", "Philippe le Bel", "Henri II", "Charles IX"],
+    "bombe": "Napoléon",
+    "difficulte": 1
+  },
+  {
+    "theme": "histoire",
+    "question": "Cite 9 personnages de la Révolution française",
+    "reponses": ["Robespierre", "Danton", "Marat", "Mirabeau", "La Fayette", "Sieyès", "Camille Desmoulins", "Saint-Just", "Charlotte Corday", "Brissot", "Talleyrand", "Marie-Antoinette"],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "histoire",
+    "question": "Cite 9 civilisations antiques",
+    "reponses": ["Égypte antique", "Grèce antique", "Rome antique", "Perse", "Phénicie", "Sumer", "Assyrie", "Babylone", "Carthage", "Hittites", "Minoens", "Scythes"],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "histoire",
+    "question": "Cite 9 batailles napoléoniennes",
+    "reponses": ["Austerlitz", "Iéna", "Wagram", "Waterloo", "Marengo", "Friedland", "Borodino", "Eylau", "Leipzig", "Rivoli", "Arcole", "Trafalgar"],
+    "bombe": "Verdun",
+    "difficulte": 2
+  },
+  {
+    "theme": "histoire",
+    "question": "Cite 9 présidents de la République française",
+    "reponses": ["Pompidou", "Giscard d'Estaing", "Mitterrand", "Chirac", "Sarkozy", "Hollande", "Macron", "Vincent Auriol", "René Coty", "Mac Mahon", "Adolphe Thiers", "Émile Loubet"],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "histoire",
+    "question": "Cite 9 dieux de l'Olympe",
+    "reponses": ["Zeus", "Héra", "Poséidon", "Déméter", "Athéna", "Apollon", "Artémis", "Arès", "Aphrodite", "Héphaïstos", "Hermès", "Dionysos"],
+    "bombe": "Hadès",
+    "difficulte": 1
+  },
+  {
+    "theme": "histoire",
+    "question": "Cite 9 savants célèbres du XXe siècle",
+    "reponses": ["Einstein", "Marie Curie", "Alan Turing", "Stephen Hawking", "Alexander Fleming", "Niels Bohr", "Max Planck", "Werner Heisenberg", "Enrico Fermi", "Richard Feynman", "James Watson", "Francis Crick"],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "histoire",
+    "question": "Cite 9 pharaons d'Égypte antique",
+    "reponses": ["Toutankhamon", "Ramsès II", "Khéops", "Khéphren", "Mykérinos", "Thoutmosis III", "Hatchepsout", "Akhenaton", "Cléopâtre", "Séthi Ier", "Aménophis III", "Djoser"],
+    "bombe": "Néfertiti",
+    "difficulte": 3
+  },
+  {
+    "theme": "histoire",
+    "question": "Cite 9 personnages de la Seconde Guerre mondiale",
+    "reponses": ["De Gaulle", "Churchill", "Roosevelt", "Staline", "Hitler", "Mussolini", "Eisenhower", "Montgomery", "Rommel", "Patton", "MacArthur", "Tito"],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "histoire",
+    "question": "Cite 9 châteaux de la Loire",
+    "reponses": ["Chambord", "Chenonceau", "Amboise", "Blois", "Cheverny", "Azay-le-Rideau", "Langeais", "Villandry", "Ussé", "Chaumont-sur-Loire", "Saumur", "Clos Lucé"],
+    "bombe": "Versailles",
+    "difficulte": 3
+  }
+]

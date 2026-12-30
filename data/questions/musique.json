@@ -1,0 +1,72 @@
+[
+  {
+    "theme": "musique",
+    "question": "Cite 9 instruments de musique à cordes",
+    "reponses": ["Violon", "Alto", "Violoncelle", "Contrebasse", "Guitare", "Harpe", "Mandoline", "Banjo", "Luth", "Cithare", "Lyre", "Clavecin"],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "musique",
+    "question": "Cite 9 instruments de musique à vent",
+    "reponses": ["Flûte traversière", "Clarinette", "Hautbois", "Basson", "Saxophone", "Trompette", "Trombone", "Tuba", "Cor d'harmonie", "Piccolo", "Flûte de bec", "Bugle"],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "musique",
+    "question": "Cite 9 genres musicaux",
+    "reponses": ["Rock", "Jazz", "Blues", "Reggae", "Rap", "Classique", "Funk", "Soul", "Disco", "Techno", "Metal", "Country"],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "musique",
+    "question": "Cite 9 chanteurs français célèbres",
+    "reponses": ["Édith Piaf", "Charles Aznavour", "Serge Gainsbourg", "Johnny Hallyday", "Dalida", "Claude François", "Georges Brassens", "Barbara", "Juliette Gréco", "Yves Montand", "Françoise Hardy", "Michel Sardou"],
+    "bombe": "Céline Dion",
+    "difficulte": 1
+  },
+  {
+    "theme": "musique",
+    "question": "Cite 9 comédies musicales célèbres",
+    "reponses": ["Grease", "Chicago", "Cats", "Les Misérables", "Mamma Mia", "West Side Story", "Notre-Dame de Paris", "Le Roi Lion", "Rent", "Hairspray", "Roméo et Juliette", "The Rocky Horror Show"],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "musique",
+    "question": "Cite 9 chanteurs internationaux célèbres",
+    "reponses": ["Michael Jackson", "Madonna", "Beyoncé", "Freddie Mercury", "Elvis Presley", "Rihanna", "Lady Gaga", "Prince", "Whitney Houston", "Bob Marley", "Adele", "Taylor Swift"],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "musique",
+    "question": "Cite 9 rappeurs ou groupes de rap français",
+    "reponses": ["MC Solaar", "Booba", "Orelsan", "Nekfeu", "Kaaris", "Rohff", "La Fouine", "Jul", "PNL", "IAM", "NTM", "Sexion d'Assaut"],
+    "bombe": "Eminem",
+    "difficulte": 3
+  },
+  {
+    "theme": "musique",
+    "question": "Cite 9 groupes de rock britanniques",
+    "reponses": ["The Beatles", "The Rolling Stones", "Queen", "Pink Floyd", "Led Zeppelin", "The Who", "Oasis", "Radiohead", "Coldplay", "Depeche Mode", "The Cure", "Muse"],
+    "bombe": "Nirvana",
+    "difficulte": 2
+  },
+  {
+    "theme": "musique",
+    "question": "Cite 9 chansons d'Édith Piaf",
+    "reponses": ["La Vie en rose", "Non, je ne regrette rien", "Milord", "Hymne à l'amour", "La Foule", "Padam Padam", "Mon Dieu", "L'Accordéoniste", "Les Trois Cloches", "Sous le ciel de Paris", "Les Feuilles mortes", "Tu es partout"],
+    "bombe": "Ne me quitte pas",
+    "difficulte": 3
+  },
+  {
+    "theme": "musique",
+    "question": "Cite 9 compositeurs classiques allemands ou autrichiens",
+    "reponses": ["Mozart", "Beethoven", "Bach", "Haydn", "Schubert", "Brahms", "Wagner", "Haendel", "Mendelssohn", "Schumann", "Mahler", "Bruckner"],
+    "bombe": null,
+    "difficulte": 3
+  }
+]

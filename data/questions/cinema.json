@@ -1,0 +1,72 @@
+[
+  {
+    "theme": "cinema",
+    "question": "Cite 9 films de Pixar",
+    "reponses": ["Toy Story", "Cars", "Là-haut", "Ratatouille", "Vice-Versa", "Coco", "WALL-E", "Le Monde de Nemo", "Rebelle", "Volt", "Soul", "Luca"],
+    "bombe": "Shrek",
+    "difficulte": 1
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 personnages Avengers des films Marvel",
+    "reponses": ["Iron Man", "Captain America", "Thor", "Hulk", "Hawkeye", "Veuve noire", "Spider-Man", "Docteur Strange", "Falcon", "War Machine", "Sorcière rouge", "Ant-Man"],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 dessins animés de Disney",
+    "reponses": ["Blanche-Neige", "Cendrillon", "La Belle au bois dormant", "La Petite Sirène", "Aladdin", "Le Roi Lion", "Mulan", "Raiponce", "La Reine des Neiges", "Bambi", "Peter Pan", "Hercule"],
+    "bombe": "Anastasia",
+    "difficulte": 1
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 films dans lesquels joue Leonardo DiCaprio",
+    "reponses": ["Titanic", "Shutter Island", "Aviator", "Arrête-moi si tu peux", "Roméo + Juliette", "La Plage", "The Revenant", "Blood Diamond", "Gangs of New York", "Les Infiltrés", "Gatsby le Magnifique", "L'Homme au masque de fer"],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 personnages de Harry Potter",
+    "reponses": ["Harry Potter", "Hermione Granger", "Ron Weasley", "Dumbledore", "Voldemort", "Rogue", "Hagrid", "Draco Malfoy", "Sirius Black", "Dobby", "Neville Londubat", "Luna Lovegood"],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 films de la saga Star Wars",
+    "reponses": ["Un nouvel espoir", "L'Empire contre-attaque", "Le Retour du Jedi", "La Menace fantôme", "L'Attaque des clones", "La Revanche des Sith", "Le Réveil de la Force", "Les Derniers Jedi", "L'Ascension de Skywalker", "Rogue One", "Solo", "Star Wars : The Clone Wars"],
+    "bombe": "Star Trek",
+    "difficulte": 2
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 films de James Bond",
+    "reponses": ["Goldfinger", "Skyfall", "Casino Royale", "GoldenEye", "Moonraker", "L'espion qui m'aimait", "Meurs un autre jour", "Le Monde ne suffit pas", "Spectre", "Mourir peut attendre", "Octopussy", "Dr. No"],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 films ayant remporté l'Oscar du meilleur film",
+    "reponses": ["Gladiator", "Forrest Gump", "Braveheart", "Le Silence des agneaux", "Rain Man", "La Liste de Schindler", "Danse avec les loups", "Le Retour du Roi", "Un homme d'exception", "Million Dollar Baby", "Slumdog Millionaire", "Autant en emporte le vent"],
+    "bombe": "Citizen Kane",
+    "difficulte": 3
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 films de Christopher Nolan",
+    "reponses": ["Memento", "Inception", "Interstellar", "Dunkerque", "Tenet", "Oppenheimer", "The Dark Knight", "Batman Begins", "The Dark Knight Rises", "The Prestige", "Insomnia", "Following"],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 films des frères Coen",
+    "reponses": ["No Country for Old Men", "Fargo", "The Big Lebowski", "O'Brother", "True Grit", "Burn After Reading", "Barton Fink", "Miller's Crossing", "Arizona Junior", "A Serious Man", "Inside Llewyn Davis", "Ave César !"],
+    "bombe": null,
+    "difficulte": 3
+  }
+]

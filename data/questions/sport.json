@@ -1,0 +1,72 @@
+[
+  {
+    "theme": "sport",
+    "question": "Cite 9 pays ayant accueilli la Coupe du monde de football",
+    "reponses": ["Uruguay", "Italie", "France", "Brésil", "Angleterre", "Allemagne", "Argentine", "Espagne", "Mexique", "Japon", "Afrique du Sud", "Russie"],
+    "bombe": "Portugal",
+    "difficulte": 1
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 membres de l'équipe de France championne du monde 1998",
+    "reponses": ["Barthez", "Thuram", "Desailly", "Blanc", "Lizarazu", "Karembeu", "Deschamps", "Vieira", "Petit", "Zidane", "Djorkaeff", "Henry"],
+    "bombe": "Ginola",
+    "difficulte": 1
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 équipes ayant remporté le titre NBA",
+    "reponses": ["Lakers", "Celtics", "Bulls", "Warriors", "Spurs", "Heat", "Pistons", "Rockets", "Knicks", "76ers", "Bucks", "Cavaliers"],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 vainqueurs du Ballon d'or masculin",
+    "reponses": ["Messi", "Cristiano Ronaldo", "Ronaldo", "Platini", "Cruyff", "Beckenbauer", "Kaká", "Ronaldinho", "Modrić", "Benzema", "Papin", "Cannavaro"],
+    "bombe": "Neymar",
+    "difficulte": 2
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 clubs ayant gagné la Ligue des champions (ou Coupe d'Europe)",
+    "reponses": ["Real Madrid", "Barcelone", "Liverpool", "Milan", "Bayern Munich", "Manchester United", "Juventus", "Porto", "Chelsea", "Inter Milan", "Ajax Amsterdam", "Borussia Dortmund"],
+    "bombe": "Arsenal",
+    "difficulte": 2
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 pays ayant accueilli les Jeux olympiques d'été",
+    "reponses": ["Grèce", "France", "États-Unis", "Allemagne", "Australie", "Chine", "Brésil", "Japon", "Mexique", "Canada", "Espagne", "Corée du Sud"],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 joueurs ayant été désignés MVP de la saison régulière NBA",
+    "reponses": ["Michael Jordan", "LeBron James", "Kareem Abdul-Jabbar", "Wilt Chamberlain", "Magic Johnson", "Larry Bird", "Shaquille O'Neal", "Tim Duncan", "Steve Nash", "Dirk Nowitzki", "Kevin Durant", "Giannis Antetokounmpo"],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 joueurs ayant remporté Roland-Garros dans l'ère open",
+    "reponses": ["Nadal", "Djokovic", "Federer", "Borg", "Wilander", "Lendl", "Agassi", "Kuerten", "Muster", "Kafelnikov", "Wawrinka", "Murray"],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 pilotes champions du monde de Formule 1",
+    "reponses": ["Michael Schumacher", "Hamilton", "Senna", "Prost", "Fangio", "Vettel", "Lauda", "Clark", "Stewart", "Piquet", "Häkkinen", "Alonso"],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 joueuses ayant remporté le tournoi de Wimbledon",
+    "reponses": ["Navratilova", "Evert", "Graf", "Venus Williams", "Serena Williams", "Sharapova", "Kvitova", "Muguruza", "Bartoli", "Kerber", "Rybakina", "Mauresmo"],
+    "bombe": null,
+    "difficulte": 3
+  }
+]

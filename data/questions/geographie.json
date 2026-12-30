@@ -1,0 +1,72 @@
+[
+  {
+    "theme": "geographie",
+    "question": "Cite 9 pays d'Amérique du Sud",
+    "reponses": ["Argentine", "Bolivie", "Brésil", "Chili", "Colombie", "Équateur", "Guyana", "Paraguay", "Pérou", "Suriname", "Uruguay", "Venezuela"],
+    "bombe": "Mexique",
+    "difficulte": 1
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 pays d'Europe",
+    "reponses": ["France", "Allemagne", "Italie", "Espagne", "Portugal", "Belgique", "Pays-Bas", "Danemark", "Irlande", "Suède", "Norvège", "Pologne"],
+    "bombe": "Groenland",
+    "difficulte": 1
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 capitales de pays d'Europe",
+    "reponses": ["Paris", "Londres", "Berlin", "Madrid", "Rome", "Lisbonne", "Bruxelles", "Amsterdam", "Vienne", "Berne", "Stockholm", "Oslo"],
+    "bombe": "Barcelone",
+    "difficulte": 2
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 pays d'Afrique",
+    "reponses": ["Algérie", "Maroc", "Tunisie", "Égypte", "Sénégal", "Mali", "Ghana", "Nigeria", "Kenya", "Éthiopie", "Cameroun", "Afrique du Sud"],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 fleuves d'Europe",
+    "reponses": ["Rhin", "Danube", "Seine", "Loire", "Rhône", "Pô", "Elbe", "Oder", "Vistule", "Tage", "Volga", "Dniepr"],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 mers d'Europe",
+    "reponses": ["Méditerranée", "Mer du Nord", "Mer Baltique", "Mer Noire", "Mer Adriatique", "Mer Égée", "Mer Ionienne", "Mer Tyrrhénienne", "Mer de Barents", "Mer d'Irlande", "Mer Blanche", "Mer Ligurienne"],
+    "bombe": "Mer Morte",
+    "difficulte": 3
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 volcans actifs",
+    "reponses": ["Etna", "Stromboli", "Vésuve", "Santorin", "Eyjafjallajökull", "Piton de la Fournaise", "Mont Pelée", "Kilauea", "Mauna Loa", "Fujiyama", "Popocatépetl", "Cotopaxi"],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 pays d'Asie",
+    "reponses": ["Chine", "Japon", "Inde", "Corée du Sud", "Thaïlande", "Vietnam", "Indonésie", "Pakistan", "Arabie saoudite", "Iran", "Népal", "Mongolie"],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 pays d'Europe sans accès à la mer",
+    "reponses": ["Suisse", "Autriche", "Hongrie", "Tchéquie", "Slovaquie", "Serbie", "Macédoine du Nord", "Biélorussie", "Moldavie", "Luxembourg", "Andorre", "Liechtenstein"],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 capitales d'Amérique du Sud",
+    "reponses": ["Buenos Aires", "La Paz", "Brasilia", "Santiago", "Bogota", "Quito", "Lima", "Montevideo", "Asunción", "Caracas", "Georgetown", "Paramaribo"],
+    "bombe": "Rio de Janeiro",
+    "difficulte": 3
+  }
+]

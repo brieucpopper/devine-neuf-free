@@ -1,0 +1,72 @@
+[
+  {
+    "theme": "france",
+    "question": "Cite 9 monuments situés à Paris intra-muros",
+    "reponses": ["Tour Eiffel", "Arc de Triomphe", "Notre-Dame de Paris", "Sacré-Cœur", "Panthéon", "Louvre", "Opéra Garnier", "Invalides", "Grand Palais", "Sainte-Chapelle", "Centre Pompidou", "Moulin Rouge"],
+    "bombe": "Château de Versailles",
+    "difficulte": 1
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 régions françaises métropolitaines",
+    "reponses": ["Île-de-France", "Bretagne", "Normandie", "Pays de la Loire", "Centre-Val de Loire", "Hauts-de-France", "Grand Est", "Bourgogne-Franche-Comté", "Auvergne-Rhône-Alpes", "Provence-Alpes-Côte d'Azur", "Occitanie", "Nouvelle-Aquitaine"],
+    "bombe": "Languedoc-Roussillon",
+    "difficulte": 2
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 fleuves français",
+    "reponses": ["Loire", "Seine", "Rhône", "Garonne", "Meuse", "Rhin", "Escaut", "Dordogne", "Charente", "Adour", "Somme", "Vilaine"],
+    "bombe": "Saône",
+    "difficulte": 3
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 îles françaises",
+    "reponses": ["Corse", "Réunion", "Guadeloupe", "Martinique", "Mayotte", "Oléron", "Noirmoutier", "Ouessant", "Belle-Île-en-Mer", "Porquerolles", "Tahiti", "Nouvelle-Calédonie"],
+    "bombe": "Île-de-France",
+    "difficulte": 3
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 fromages français",
+    "reponses": ["Camembert", "Brie", "Roquefort", "Comté", "Emmental", "Reblochon", "Munster", "Cantal", "Morbier", "Saint-Nectaire", "Maroilles", "Ossau-Iraty"],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 départements français",
+    "reponses": ["Paris", "Nord", "Gironde", "Hérault", "Alpes-Maritimes", "Isère", "Loire-Atlantique", "Finistère", "Vendée", "Bas-Rhin", "Haute-Garonne", "Côte-d'Or"],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 villes d'Île-de-France",
+    "reponses": ["Paris", "Versailles", "Saint-Denis", "Boulogne-Billancourt", "Nanterre", "Créteil", "Melun", "Fontainebleau", "Meaux", "Argenteuil", "Rueil-Malmaison", "Pontoise"],
+    "bombe": "Lyon",
+    "difficulte": 2
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 stations de ski françaises",
+    "reponses": ["Val d'Isère", "Chamonix", "Courchevel", "Méribel", "Tignes", "Les Deux Alpes", "Alpe d'Huez", "Val Thorens", "La Plagne", "Megève", "Serre-Chevalier", "Avoriaz"],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 chaînes de télévision françaises",
+    "reponses": ["TF1", "France 2", "France 3", "France 5", "M6", "Canal+", "BFMTV", "LCI", "W9", "Gulli", "France Info", "RMC Découverte"],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 écrivains français",
+    "reponses": ["Victor Hugo", "Molière", "Balzac", "Zola", "Flaubert", "Proust", "Camus", "Sartre", "Voltaire", "Alexandre Dumas", "Baudelaire", "Maupassant"],
+    "bombe": null,
+    "difficulte": 2
+  }
+]

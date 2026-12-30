@@ -1,0 +1,72 @@
+[
+  {
+    "theme": "marques",
+    "question": "Cite 9 marques de boissons appartenant à la Coca-Cola Company",
+    "reponses": ["Coca-Cola", "Coca-Cola Zéro", "Coca-Cola Cherry", "Fanta", "Sprite", "Minute Maid", "Powerade", "Fresca", "Barq's", "Mello Yello", "Fuze Tea", "Aquarius"],
+    "bombe": "7 Up",
+    "difficulte": 2
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 marques de véhicules appartenant au groupe Volkswagen",
+    "reponses": ["Volkswagen", "Audi", "Porsche", "Škoda", "Seat", "Cupra", "Bentley", "Lamborghini", "Ducati", "MAN", "Scania", "Neoplan"],
+    "bombe": "Opel",
+    "difficulte": 3
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 parfums de la maison Chanel",
+    "reponses": ["N°5", "N°19", "N°22", "Coco Mademoiselle", "Coco Noir", "Chance", "Allure", "Cristalle", "Bleu de Chanel", "Pour Monsieur", "Antaeus", "Égoïste"],
+    "bombe": "J'adore",
+    "difficulte": 2
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 marques automobiles françaises, actuelles ou historiques",
+    "reponses": ["Renault", "Peugeot", "Citroën", "Alpine", "DS", "Matra", "Simca", "Panhard", "Delahaye", "Delage", "Facel Vega", "Aixam"],
+    "bombe": "Dacia",
+    "difficulte": 3
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 marques de beauté appartenant au groupe L'Oréal",
+    "reponses": ["Lancôme", "Garnier", "Maybelline", "NYX Professional Makeup", "Urban Decay", "Kiehl's", "CeraVe", "Vichy", "La Roche-Posay", "SkinCeuticals", "Mugler", "Aesop"],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 marques de smartphones",
+    "reponses": ["iPhone", "Samsung", "Xiaomi", "Huawei", "Oppo", "Sony", "Google", "Motorola", "Honor", "Nokia", "OnePlus", "Asus"],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 marques de chocolat",
+    "reponses": ["Lindt", "Milka", "Toblerone", "Ferrero Rocher", "Kinder", "Côte d'Or", "Valrhona", "Suchard", "Cadbury", "Hershey's", "Nestlé", "Godiva"],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 marques de montres",
+    "reponses": ["Rolex", "Omega", "TAG Heuer", "Cartier", "Breitling", "Seiko", "Casio", "Swatch", "Patek Philippe", "Tissot", "Audemars Piguet", "Longines"],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 marques de voitures japonaises",
+    "reponses": ["Toyota", "Honda", "Nissan", "Mazda", "Subaru", "Mitsubishi", "Suzuki", "Lexus", "Infiniti", "Daihatsu", "Isuzu", "Acura"],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 marques du groupe LVMH",
+    "reponses": ["Louis Vuitton", "Christian Dior", "Moët & Chandon", "Hennessy", "Veuve Clicquot", "Givenchy", "Fendi", "Céline", "Loewe", "Bulgari", "Sephora", "Guerlain"],
+    "bombe": "Chanel",
+    "difficulte": 2
+  }
+]

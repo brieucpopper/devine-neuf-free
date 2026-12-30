@@ -1,0 +1,72 @@
+[
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 moyens de transport",
+    "reponses": ["Voiture", "Train", "Avion", "Vélo", "Bus", "Bateau", "Métro", "Scooter", "Tramway", "Trottinette", "Hélicoptère", "Camion"],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 oiseaux que l'on peut observer en France",
+    "reponses": ["Moineau", "Pigeon", "Merle", "Mésange", "Corneille", "Hirondelle", "Rouge-gorge", "Pic-vert", "Goéland", "Cygne", "Cigogne", "Héron"],
+    "bombe": "Chauve-souris",
+    "difficulte": 1
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 instruments de musique",
+    "reponses": ["Piano", "Guitare", "Violon", "Trompette", "Flûte", "Batterie", "Clarinette", "Saxophone", "Harpe", "Accordéon", "Tambour", "Violoncelle"],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 langues parlées en Europe",
+    "reponses": ["Français", "Anglais", "Espagnol", "Allemand", "Italien", "Portugais", "Néerlandais", "Russe", "Polonais", "Grec", "Suédois", "Danois"],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 professions de santé",
+    "reponses": ["Médecin", "Infirmier", "Pharmacien", "Dentiste", "Kinésithérapeute", "Sage-femme", "Opticien", "Orthophoniste", "Podologue", "Chirurgien", "Aide-soignant", "Psychologue"],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 sports olympiques d'été",
+    "reponses": ["Natation", "Athlétisme", "Cyclisme", "Judo", "Escrime", "Aviron", "Boxe", "Tennis", "Basketball", "Football", "Handball", "Gymnastique"],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 dieux de la mythologie grecque",
+    "reponses": ["Zeus", "Héra", "Poséidon", "Déméter", "Athéna", "Apollon", "Artémis", "Arès", "Aphrodite", "Héphaïstos", "Hermès", "Dionysos"],
+    "bombe": "Hercule",
+    "difficulte": 2
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 polygones",
+    "reponses": ["Triangle", "Carré", "Rectangle", "Losange", "Hexagone", "Pentagone", "Octogone", "Heptagone", "Décagone", "Ennéagone", "Trapèze", "Parallélogramme"],
+    "bombe": "Cercle",
+    "difficulte": 3
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 mois de l'année",
+    "reponses": ["Janvier", "Février", "Mars", "Avril", "Mai", "Juin", "Juillet", "Août", "Septembre", "Octobre", "Novembre", "Décembre"],
+    "bombe": "Brumaire",
+    "difficulte": 1
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 unités du système international",
+    "reponses": ["Mètre", "Kilogramme", "Seconde", "Ampère", "Kelvin", "Mole", "Joule", "Watt", "Newton", "Volt", "Hertz", "Pascal"],
+    "bombe": "Litre",
+    "difficulte": 3
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "theme": "gastronomie",
+    "question": "Cite 9 fromages français à pâte molle",
+    "reponses": ["Camembert", "Brie de Meaux", "Munster", "Maroilles", "Livarot", "Pont-l'Évêque", "Chaource", "Neufchâtel", "Coulommiers", "Époisses", "Vacherin Mont-d'Or", "Saint-Marcellin"],
+    "bombe": "Comté",
+    "difficulte": 2
+  },
+  {
+    "theme": "gastronomie",
+    "question": "Cite 9 cocktails à base de rhum",
+    "reponses": ["Mojito", "Piña colada", "Daiquiri", "Ti'punch", "Cuba libre", "Hurricane", "Maï Taï", "Dark 'n' Stormy", "Planteur", "Zombie", "Bahama Mama", "El Presidente"],
+    "bombe": "Caipirinha",
+    "difficulte": 3
+  },
+  {
+    "theme": "gastronomie",
+    "question": "Cite 9 fromages italiens",
+    "reponses": ["Mozzarella", "Parmesan", "Gorgonzola", "Burrata", "Ricotta", "Pecorino", "Taleggio", "Provolone", "Asiago", "Mascarpone", "Fontina", "Scamorza"],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "gastronomie",
+    "question": "Cite 9 pâtisseries ou viennoiseries à base de pâte feuilletée",
+    "reponses": ["Croissant", "Pain au chocolat", "Mille-feuille", "Galette des rois", "Pithiviers", "Palmier", "Chausson aux pommes", "Vol-au-vent", "Bouchée à la reine", "Allumette", "Sacristain", "Pain aux raisins"],
+    "bombe": "Éclair au chocolat",
+    "difficulte": 2
+  },
+  {
+    "theme": "gastronomie",
+    "question": "Cite 9 plats de pâtes de la cuisine italienne",
+    "reponses": ["Spaghetti bolognaise", "Pâtes carbonara", "Lasagnes", "Penne all'arrabbiata", "Pâtes à l'amatriciana", "Fettuccine alfredo", "Pâtes à la putanesca", "Cacio e pepe", "Spaghetti alle vongole", "Cannellonis", "Pâtes à la Norma", "Pâtes au pesto"],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "gastronomie",
+    "question": "Cite 9 fromages français au lait de chèvre",
+    "reponses": ["Sainte-Maure de Touraine", "Crottin de Chavignol", "Valençay", "Pouligny-Saint-Pierre", "Selles-sur-Cher", "Chabichou du Poitou", "Picodon", "Rocamadour", "Banon", "Mâconnais", "Charolais", "Chevrotin"],
+    "bombe": "Ossau-Iraty",
+    "difficulte": 3
+  },
+  {
+    "theme": "gastronomie",
+    "question": "Cite 9 vins AOP de la vallée du Rhône",
+    "reponses": ["Châteauneuf-du-Pape", "Côte-Rôtie", "Hermitage", "Crozes-Hermitage", "Gigondas", "Vacqueyras", "Cornas", "Condrieu", "Saint-Joseph", "Lirac", "Tavel", "Rasteau"],
+    "bombe": "Sancerre",
+    "difficulte": 3
+  },
+  {
+    "theme": "gastronomie",
+    "question": "Cite 9 légumes courants du potager",
+    "reponses": ["Carotte", "Tomate", "Courgette", "Poireau", "Oignon", "Radis", "Aubergine", "Chou-fleur", "Épinards", "Haricots verts", "Concombre", "Poivron"],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "gastronomie",
+    "question": "Cite 9 plats de la cuisine japonaise (hors sushi)",
+    "reponses": ["Ramen", "Udon", "Soba", "Tempura", "Yakitori", "Tonkatsu", "Karaage", "Gyoza", "Onigiri", "Okonomiyaki", "Soupe miso", "Donburi"],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "gastronomie",
+    "question": "Cite 9 plats emblématiques de la cuisine française",
+    "reponses": ["Blanquette de veau", "Bœuf bourguignon", "Pot-au-feu", "Coq au vin", "Cassoulet", "Choucroute garnie", "Ratatouille", "Bouillabaisse", "Quiche lorraine", "Soupe à l'oignon", "Fondue savoyarde", "Confit de canard"],
+    "bombe": null,
+    "difficulte": 1
+  }
+]

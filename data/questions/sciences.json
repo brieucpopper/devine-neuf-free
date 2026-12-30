@@ -1,0 +1,72 @@
+[
+  {
+    "theme": "sciences",
+    "question": "Cite 9 corps célestes du système solaire",
+    "reponses": ["Soleil", "Lune", "Mercure", "Vénus", "Terre", "Mars", "Jupiter", "Saturne", "Uranus", "Neptune", "Pluton", "Comète de Halley"],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "sciences",
+    "question": "Cite 9 mammifères marins",
+    "reponses": ["Baleine", "Dauphin", "Orque", "Cachalot", "Marsouin", "Phoque", "Otarie", "Lamantin", "Narval", "Béluga", "Rorqual", "Dugong"],
+    "bombe": "Requin",
+    "difficulte": 1
+  },
+  {
+    "theme": "sciences",
+    "question": "Cite 9 reptiles",
+    "reponses": ["Serpent", "Lézard", "Crocodile", "Alligator", "Tortue", "Caméléon", "Iguane", "Gecko", "Varan", "Caïman", "Cobra", "Anaconda"],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "sciences",
+    "question": "Cite 9 insectes",
+    "reponses": ["Abeille", "Fourmi", "Mouche", "Moustique", "Papillon", "Coccinelle", "Sauterelle", "Guêpe", "Libellule", "Scarabée", "Termite", "Criquet"],
+    "bombe": "Araignée",
+    "difficulte": 1
+  },
+  {
+    "theme": "sciences",
+    "question": "Cite 9 oiseaux",
+    "reponses": ["Aigle", "Moineau", "Pigeon", "Hibou", "Chouette", "Perroquet", "Canari", "Colibri", "Cygne", "Corbeau", "Autruche", "Pélican"],
+    "bombe": "Chauve-souris",
+    "difficulte": 2
+  },
+  {
+    "theme": "sciences",
+    "question": "Cite 9 éléments chimiques",
+    "reponses": ["Hydrogène", "Hélium", "Carbone", "Oxygène", "Azote", "Fer", "Cuivre", "Argent", "Or", "Plomb", "Uranium", "Sodium"],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "sciences",
+    "question": "Cite 9 animaux de la savane africaine",
+    "reponses": ["Lion", "Éléphant", "Girafe", "Zèbre", "Guépard", "Rhinocéros", "Hippopotame", "Gnou", "Gazelle", "Hyène", "Babouin", "Suricate"],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "sciences",
+    "question": "Cite 9 os du corps humain",
+    "reponses": ["Fémur", "Tibia", "Humérus", "Radius", "Cubitus", "Clavicule", "Omoplate", "Sternum", "Rotule", "Phalange", "Côte", "Vertèbre"],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "sciences",
+    "question": "Cite 9 dinosaures",
+    "reponses": ["Tyrannosaure", "Tricératops", "Vélociraptor", "Stégosaure", "Brachiosaure", "Diplodocus", "Spinosaure", "Ankylosaure", "Allosaure", "Iguanodon", "Brontosaure", "Carnotaure"],
+    "bombe": "Ptéranodon",
+    "difficulte": 3
+  },
+  {
+    "theme": "sciences",
+    "question": "Cite 9 volcans célèbres",
+    "reponses": ["Vésuve", "Etna", "Fuji", "Krakatoa", "Sainte-Hélène", "Mont Pélée", "Kilauea", "Mauna Loa", "Pinatubo", "Stromboli", "Cotopaxi", "Popocatépetl"],
+    "bombe": null,
+    "difficulte": 3
+  }
+]

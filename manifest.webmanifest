@@ -1,0 +1,15 @@
+{
+  "name": "Devine Neuf",
+  "short_name": "Devine Neuf",
+  "description": "Jeu de soirée trivia : trouve les 9 réponses en 60 secondes, évite la bombe ! 100 % hors-ligne.",
+  "lang": "fr",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#12122a",
+  "theme_color": "#12122a",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
