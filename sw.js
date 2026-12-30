@@ -1,5 +1,5 @@
 /* Devine Neuf — service worker minimal : met tout en cache pour un usage 100 % hors-ligne. */
-const CACHE = "devine-neuf-v2";
+const CACHE = "devine-neuf-v3";
 const ASSETS = ["./", "./index.html", "./css/style.css", "./js/app.js", "./js/questions.js", "./manifest.webmanifest", "./icons/icon.svg"];
 
 self.addEventListener("install", (e) => {

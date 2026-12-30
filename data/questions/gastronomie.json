@@ -198,5 +198,205 @@
     ],
     "bombe": null,
     "difficulte": 1
+  },
+  {
+    "theme": "gastronomie",
+    "question": "Cite 9 épices utilisées dans la cuisine",
+    "reponses": [
+      { "texte": "Poivre", "points": 1 },
+      { "texte": "Paprika", "points": 1 },
+      { "texte": "Cumin", "points": 1 },
+      { "texte": "Curcuma", "points": 1 },
+      { "texte": "Cannelle", "points": 1 },
+      { "texte": "Muscade", "points": 2 },
+      { "texte": "Gingembre", "points": 2 },
+      { "texte": "Safran", "points": 2 },
+      { "texte": "Clou de girofle", "points": 2 },
+      { "texte": "Piment", "points": 2 },
+      { "texte": "Anis étoilé", "points": 5 },
+      { "texte": "Cardamome", "points": 5 }
+    ],
+    "bombe": "Basilic",
+    "difficulte": 1
+  },
+  {
+    "theme": "gastronomie",
+    "question": "Cite 9 fruits rouges",
+    "reponses": [
+      { "texte": "Fraise", "points": 1 },
+      { "texte": "Framboise", "points": 1 },
+      { "texte": "Cerise", "points": 1 },
+      { "texte": "Myrtille", "points": 1 },
+      { "texte": "Mûre", "points": 1 },
+      { "texte": "Groseille", "points": 2 },
+      { "texte": "Cassis", "points": 2 },
+      { "texte": "Canneberge", "points": 2 },
+      { "texte": "Baie de goji", "points": 2 },
+      { "texte": "Baie de sureau", "points": 5 },
+      { "texte": "Açaï", "points": 5 },
+      { "texte": "Amélanche", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "gastronomie",
+    "question": "Cite 9 plats à base de pomme de terre",
+    "reponses": [
+      { "texte": "Frites", "points": 1 },
+      { "texte": "Purée", "points": 1 },
+      { "texte": "Gratin dauphinois", "points": 1 },
+      { "texte": "Pommes de terre sautées", "points": 1 },
+      { "texte": "Hachis parmentier", "points": 1 },
+      { "texte": "Tartiflette", "points": 2 },
+      { "texte": "Aligot", "points": 2 },
+      { "texte": "Rösti", "points": 2 },
+      { "texte": "Pommes dauphine", "points": 2 },
+      { "texte": "Patatas bravas", "points": 5 },
+      { "texte": "Croquettes", "points": 5 },
+      { "texte": "Pommes noisettes", "points": 5 }
+    ],
+    "bombe": "Risotto",
+    "difficulte": 1
+  },
+  {
+    "theme": "gastronomie",
+    "question": "Cite 9 marques de bières belges",
+    "reponses": [
+      { "texte": "Jupiler", "points": 1 },
+      { "texte": "Stella Artois", "points": 1 },
+      { "texte": "Leffe", "points": 1 },
+      { "texte": "Duvel", "points": 1 },
+      { "texte": "Hoegaarden", "points": 1 },
+      { "texte": "Chimay", "points": 2 },
+      { "texte": "Orval", "points": 2 },
+      { "texte": "Grimbergen", "points": 2 },
+      { "texte": "Westmalle", "points": 2 },
+      { "texte": "Rochefort", "points": 5 },
+      { "texte": "Westvleteren", "points": 5 },
+      { "texte": "La Chouffe", "points": 5 }
+    ],
+    "bombe": "Corona",
+    "difficulte": 2
+  },
+  {
+    "theme": "gastronomie",
+    "question": "Cite 9 fromages au lait de brebis",
+    "reponses": [
+      { "texte": "Roquefort", "points": 1 },
+      { "texte": "Feta", "points": 1 },
+      { "texte": "Ossau-Iraty", "points": 1 },
+      { "texte": "Manchego", "points": 1 },
+      { "texte": "Pecorino", "points": 1 },
+      { "texte": "Brocciu", "points": 2 },
+      { "texte": "Etorki", "points": 2 },
+      { "texte": "Idiazabal", "points": 2 },
+      { "texte": "Roncal", "points": 2 },
+      { "texte": "Pérail", "points": 5 },
+      { "texte": "Serra da Estrela", "points": 5 },
+      { "texte": "Niolo", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "gastronomie",
+    "question": "Cite 9 plats ou spécialités de la cuisine chinoise",
+    "reponses": [
+      { "texte": "Riz cantonais", "points": 1 },
+      { "texte": "Canard laqué", "points": 1 },
+      { "texte": "Porc au caramel", "points": 1 },
+      { "texte": "Poulet à l'aigre-douce", "points": 1 },
+      { "texte": "Nouilles sautées", "points": 1 },
+      { "texte": "Dim sum", "points": 2 },
+      { "texte": "Bœuf aux oignons", "points": 2 },
+      { "texte": "Fondue chinoise", "points": 2 },
+      { "texte": "Raviolis chinois", "points": 2 },
+      { "texte": "Mapo tofu", "points": 5 },
+      { "texte": "Travers de porc laqués", "points": 5 },
+      { "texte": "Baozi", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "gastronomie",
+    "question": "Cite 9 variétés de pommes",
+    "reponses": [
+      { "texte": "Golden", "points": 1 },
+      { "texte": "Granny Smith", "points": 1 },
+      { "texte": "Gala", "points": 1 },
+      { "texte": "Fuji", "points": 1 },
+      { "texte": "Pink Lady", "points": 1 },
+      { "texte": "Red Delicious", "points": 2 },
+      { "texte": "Reinette", "points": 2 },
+      { "texte": "Braeburn", "points": 2 },
+      { "texte": "Jonagold", "points": 2 },
+      { "texte": "Honeycrisp", "points": 5 },
+      { "texte": "Boskoop", "points": 5 },
+      { "texte": "Elstar", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "gastronomie",
+    "question": "Cite 9 appellations viticoles de la région de Bordeaux",
+    "reponses": [
+      { "texte": "Médoc", "points": 1 },
+      { "texte": "Margaux", "points": 1 },
+      { "texte": "Saint-Émilion", "points": 1 },
+      { "texte": "Pauillac", "points": 1 },
+      { "texte": "Sauternes", "points": 1 },
+      { "texte": "Pomerol", "points": 2 },
+      { "texte": "Graves", "points": 2 },
+      { "texte": "Saint-Julien", "points": 2 },
+      { "texte": "Pessac-Léognan", "points": 2 },
+      { "texte": "Haut-Médoc", "points": 2 },
+      { "texte": "Entre-deux-Mers", "points": 5 },
+      { "texte": "Barsac", "points": 5 }
+    ],
+    "bombe": "Chablis",
+    "difficulte": 3
+  },
+  {
+    "theme": "gastronomie",
+    "question": "Cite 9 cocktails à base de gin",
+    "reponses": [
+      { "texte": "Gin tonic", "points": 1 },
+      { "texte": "Negroni", "points": 1 },
+      { "texte": "Tom Collins", "points": 1 },
+      { "texte": "French 75", "points": 1 },
+      { "texte": "Gin fizz", "points": 1 },
+      { "texte": "Gimlet", "points": 2 },
+      { "texte": "Singapore Sling", "points": 2 },
+      { "texte": "White Lady", "points": 2 },
+      { "texte": "Bramble", "points": 2 },
+      { "texte": "Aviation", "points": 5 },
+      { "texte": "Last Word", "points": 5 },
+      { "texte": "Clover Club", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "gastronomie",
+    "question": "Cite 9 grandes maisons de champagne",
+    "reponses": [
+      { "texte": "Moët & Chandon", "points": 1 },
+      { "texte": "Veuve Clicquot", "points": 1 },
+      { "texte": "Dom Pérignon", "points": 1 },
+      { "texte": "Bollinger", "points": 1 },
+      { "texte": "Mumm", "points": 1 },
+      { "texte": "Taittinger", "points": 2 },
+      { "texte": "Ruinart", "points": 2 },
+      { "texte": "Laurent-Perrier", "points": 2 },
+      { "texte": "Pommery", "points": 2 },
+      { "texte": "Krug", "points": 5 },
+      { "texte": "Pol Roger", "points": 5 },
+      { "texte": "Billecart-Salmon", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
   }
 ]

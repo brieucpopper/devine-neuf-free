@@ -199,4 +199,205 @@
     "bombe": null,
     "difficulte": 3
   }
+,
+  {
+    "theme": "cinema",
+    "question": "Cite 9 films réalisés par Steven Spielberg",
+    "reponses": [
+      { "texte": "Les Dents de la mer", "points": 1 },
+      { "texte": "E.T.", "points": 1 },
+      { "texte": "Jurassic Park", "points": 1 },
+      { "texte": "La Liste de Schindler", "points": 1 },
+      { "texte": "La Guerre des mondes", "points": 1 },
+      { "texte": "Minority Report", "points": 2 },
+      { "texte": "Le Terminal", "points": 2 },
+      { "texte": "Les Aventures de Tintin", "points": 2 },
+      { "texte": "Ready Player One", "points": 2 },
+      { "texte": "La Couleur pourpre", "points": 2 },
+      { "texte": "Cheval de guerre", "points": 5 },
+      { "texte": "Le Pont des espions", "points": 5 }
+    ],
+    "bombe": "Le Parrain",
+    "difficulte": 1
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 films du studio Ghibli",
+    "reponses": [
+      { "texte": "Le Voyage de Chihiro", "points": 1 },
+      { "texte": "Mon voisin Totoro", "points": 1 },
+      { "texte": "Princesse Mononoké", "points": 1 },
+      { "texte": "Le Château ambulant", "points": 1 },
+      { "texte": "Kiki la petite sorcière", "points": 1 },
+      { "texte": "Porco Rosso", "points": 2 },
+      { "texte": "Le Château dans le ciel", "points": 2 },
+      { "texte": "Le Tombeau des lucioles", "points": 2 },
+      { "texte": "Le Royaume des chats", "points": 2 },
+      { "texte": "Arrietty", "points": 2 },
+      { "texte": "Les Contes de Terremer", "points": 5 },
+      { "texte": "Le Vent se lève", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 films DC Comics",
+    "reponses": [
+      { "texte": "Superman", "points": 1 },
+      { "texte": "Batman", "points": 1 },
+      { "texte": "The Dark Knight", "points": 1 },
+      { "texte": "Joker", "points": 1 },
+      { "texte": "Wonder Woman", "points": 1 },
+      { "texte": "Batman Begins", "points": 2 },
+      { "texte": "The Dark Knight Rises", "points": 2 },
+      { "texte": "Man of Steel", "points": 2 },
+      { "texte": "Suicide Squad", "points": 2 },
+      { "texte": "Aquaman", "points": 2 },
+      { "texte": "Justice League", "points": 5 },
+      { "texte": "Shazam", "points": 5 }
+    ],
+    "bombe": "Spider-Man",
+    "difficulte": 1
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 actrices ayant remporté l'Oscar de la meilleure actrice",
+    "reponses": [
+      { "texte": "Meryl Streep", "points": 1 },
+      { "texte": "Audrey Hepburn", "points": 1 },
+      { "texte": "Julia Roberts", "points": 1 },
+      { "texte": "Kate Winslet", "points": 1 },
+      { "texte": "Nicole Kidman", "points": 1 },
+      { "texte": "Marion Cotillard", "points": 2 },
+      { "texte": "Jodie Foster", "points": 2 },
+      { "texte": "Cate Blanchett", "points": 2 },
+      { "texte": "Charlize Theron", "points": 2 },
+      { "texte": "Emma Stone", "points": 2 },
+      { "texte": "Halle Berry", "points": 5 },
+      { "texte": "Sophia Loren", "points": 5 }
+    ],
+    "bombe": "Scarlett Johansson",
+    "difficulte": 3
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 films du studio DreamWorks",
+    "reponses": [
+      { "texte": "Shrek", "points": 1 },
+      { "texte": "Kung Fu Panda", "points": 1 },
+      { "texte": "Madagascar", "points": 1 },
+      { "texte": "Dragons", "points": 1 },
+      { "texte": "Gang de requins", "points": 1 },
+      { "texte": "Le Prince d'Égypte", "points": 2 },
+      { "texte": "Fourmiz", "points": 2 },
+      { "texte": "Megamind", "points": 2 },
+      { "texte": "Les Croods", "points": 2 },
+      { "texte": "Trolls", "points": 2 },
+      { "texte": "La Route d'Eldorado", "points": 5 },
+      { "texte": "Chicken Run", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 personnages de la saga Le Seigneur des anneaux",
+    "reponses": [
+      { "texte": "Frodon", "points": 1 },
+      { "texte": "Sam", "points": 1 },
+      { "texte": "Gandalf", "points": 1 },
+      { "texte": "Aragorn", "points": 1 },
+      { "texte": "Gollum", "points": 1 },
+      { "texte": "Legolas", "points": 2 },
+      { "texte": "Gimli", "points": 2 },
+      { "texte": "Boromir", "points": 2 },
+      { "texte": "Saruman", "points": 2 },
+      { "texte": "Galadriel", "points": 2 },
+      { "texte": "Éowyn", "points": 5 },
+      { "texte": "Théoden", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 films réalisés par Alfred Hitchcock",
+    "reponses": [
+      { "texte": "Psychose", "points": 1 },
+      { "texte": "Sueurs froides", "points": 1 },
+      { "texte": "La Mort aux trousses", "points": 1 },
+      { "texte": "Fenêtre sur cour", "points": 1 },
+      { "texte": "Les Oiseaux", "points": 1 },
+      { "texte": "La Loi du silence", "points": 2 },
+      { "texte": "L'Inconnu du Nord-Express", "points": 2 },
+      { "texte": "La Corde", "points": 2 },
+      { "texte": "Rebecca", "points": 2 },
+      { "texte": "La Main au collet", "points": 2 },
+      { "texte": "L'Auberge rouge", "points": 5 },
+      { "texte": "Le Rideau déchiré", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 acteurs ayant remporté l'Oscar du meilleur acteur",
+    "reponses": [
+      { "texte": "Leonardo DiCaprio", "points": 1 },
+      { "texte": "Tom Hanks", "points": 1 },
+      { "texte": "Jack Nicholson", "points": 1 },
+      { "texte": "Robert De Niro", "points": 1 },
+      { "texte": "Al Pacino", "points": 1 },
+      { "texte": "Anthony Hopkins", "points": 2 },
+      { "texte": "Dustin Hoffman", "points": 2 },
+      { "texte": "Marlon Brando", "points": 2 },
+      { "texte": "Jean Dujardin", "points": 2 },
+      { "texte": "Joaquin Phoenix", "points": 2 },
+      { "texte": "Adrien Brody", "points": 5 },
+      { "texte": "Cillian Murphy", "points": 5 }
+    ],
+    "bombe": "Brad Pitt",
+    "difficulte": 2
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 séries télévisées françaises",
+    "reponses": [
+      { "texte": "Kaamelott", "points": 1 },
+      { "texte": "Lupin", "points": 1 },
+      { "texte": "Plus belle la vie", "points": 1 },
+      { "texte": "Un gars une fille", "points": 1 },
+      { "texte": "Caméra café", "points": 1 },
+      { "texte": "Le Bureau des légendes", "points": 2 },
+      { "texte": "Dix pour cent", "points": 2 },
+      { "texte": "Engrenages", "points": 2 },
+      { "texte": "Scènes de ménages", "points": 2 },
+      { "texte": "Clem", "points": 2 },
+      { "texte": "Baron noir", "points": 5 },
+      { "texte": "Braquo", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 films réalisés par Martin Scorsese",
+    "reponses": [
+      { "texte": "Taxi Driver", "points": 1 },
+      { "texte": "Raging Bull", "points": 1 },
+      { "texte": "Les Affranchis", "points": 1 },
+      { "texte": "Casino", "points": 1 },
+      { "texte": "Le Loup de Wall Street", "points": 1 },
+      { "texte": "Gangs of New York", "points": 2 },
+      { "texte": "Aviator", "points": 2 },
+      { "texte": "Les Infiltrés", "points": 2 },
+      { "texte": "Shutter Island", "points": 2 },
+      { "texte": "Hugo Cabret", "points": 2 },
+      { "texte": "Mean Streets", "points": 5 },
+      { "texte": "Silence", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  }
 ]

@@ -198,5 +198,205 @@
     ],
     "bombe": null,
     "difficulte": 2
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 jours fériés en France",
+    "reponses": [
+      { "texte": "1er janvier", "points": 1 },
+      { "texte": "1er mai", "points": 1 },
+      { "texte": "8 mai", "points": 1 },
+      { "texte": "14 juillet", "points": 1 },
+      { "texte": "25 décembre", "points": 1 },
+      { "texte": "11 novembre", "points": 2 },
+      { "texte": "1er novembre", "points": 2 },
+      { "texte": "15 août", "points": 2 },
+      { "texte": "Lundi de Pâques", "points": 2 },
+      { "texte": "Ascension", "points": 5 },
+      { "texte": "Lundi de Pentecôte", "points": 5 },
+      { "texte": "Vendredi saint", "points": 5 }
+    ],
+    "bombe": "Halloween",
+    "difficulte": 1
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 produits du terroir français",
+    "reponses": [
+      { "texte": "Champagne", "points": 1 },
+      { "texte": "Cognac", "points": 1 },
+      { "texte": "Moutarde de Dijon", "points": 1 },
+      { "texte": "Cidre de Normandie", "points": 1 },
+      { "texte": "Sel de Guérande", "points": 1 },
+      { "texte": "Calvados", "points": 2 },
+      { "texte": "Noix de Grenoble", "points": 2 },
+      { "texte": "Lentille verte du Puy", "points": 2 },
+      { "texte": "Piment d'Espelette", "points": 2 },
+      { "texte": "Huile d'olive de Nyons", "points": 5 },
+      { "texte": "Pruneau d'Agen", "points": 5 },
+      { "texte": "Volaille de Bresse", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 peintres français",
+    "reponses": [
+      { "texte": "Monet", "points": 1 },
+      { "texte": "Renoir", "points": 1 },
+      { "texte": "Cézanne", "points": 1 },
+      { "texte": "Degas", "points": 1 },
+      { "texte": "Manet", "points": 1 },
+      { "texte": "Gauguin", "points": 2 },
+      { "texte": "Toulouse-Lautrec", "points": 2 },
+      { "texte": "Matisse", "points": 2 },
+      { "texte": "Delacroix", "points": 2 },
+      { "texte": "Braque", "points": 5 },
+      { "texte": "Courbet", "points": 5 },
+      { "texte": "Poussin", "points": 5 }
+    ],
+    "bombe": "Van Gogh",
+    "difficulte": 2
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 villes françaises traversées par la Loire",
+    "reponses": [
+      { "texte": "Nantes", "points": 1 },
+      { "texte": "Tours", "points": 1 },
+      { "texte": "Orléans", "points": 1 },
+      { "texte": "Angers", "points": 1 },
+      { "texte": "Blois", "points": 1 },
+      { "texte": "Nevers", "points": 2 },
+      { "texte": "Roanne", "points": 2 },
+      { "texte": "Saumur", "points": 2 },
+      { "texte": "Amboise", "points": 2 },
+      { "texte": "Saint-Nazaire", "points": 5 },
+      { "texte": "Gien", "points": 5 },
+      { "texte": "Beaugency", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 cathédrales françaises",
+    "reponses": [
+      { "texte": "Notre-Dame de Paris", "points": 1 },
+      { "texte": "Cathédrale de Reims", "points": 1 },
+      { "texte": "Cathédrale de Strasbourg", "points": 1 },
+      { "texte": "Cathédrale de Chartres", "points": 1 },
+      { "texte": "Cathédrale de Rouen", "points": 1 },
+      { "texte": "Cathédrale d'Amiens", "points": 2 },
+      { "texte": "Cathédrale de Bourges", "points": 2 },
+      { "texte": "Cathédrale de Lyon", "points": 2 },
+      { "texte": "Cathédrale de Nantes", "points": 2 },
+      { "texte": "Cathédrale de Beauvais", "points": 5 },
+      { "texte": "Cathédrale d'Albi", "points": 5 },
+      { "texte": "Cathédrale de Metz", "points": 5 }
+    ],
+    "bombe": "Sacré-Cœur",
+    "difficulte": 3
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 montagnes françaises",
+    "reponses": [
+      { "texte": "Mont Blanc", "points": 1 },
+      { "texte": "Mont Ventoux", "points": 1 },
+      { "texte": "Puy de Dôme", "points": 1 },
+      { "texte": "Pic du Midi de Bigorre", "points": 1 },
+      { "texte": "Canigou", "points": 1 },
+      { "texte": "Mont Lozère", "points": 2 },
+      { "texte": "Grand Ballon", "points": 2 },
+      { "texte": "Barre des Écrins", "points": 2 },
+      { "texte": "Aiguille du Midi", "points": 2 },
+      { "texte": "Mont Mézenc", "points": 5 },
+      { "texte": "Mont Aiguille", "points": 5 },
+      { "texte": "La Meije", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 acteurs français célèbres",
+    "reponses": [
+      { "texte": "Louis de Funès", "points": 1 },
+      { "texte": "Jean Gabin", "points": 1 },
+      { "texte": "Jean-Paul Belmondo", "points": 1 },
+      { "texte": "Alain Delon", "points": 1 },
+      { "texte": "Bourvil", "points": 1 },
+      { "texte": "Jean Reno", "points": 2 },
+      { "texte": "Omar Sy", "points": 2 },
+      { "texte": "Pierre Richard", "points": 2 },
+      { "texte": "Vincent Cassel", "points": 2 },
+      { "texte": "Jean-Louis Trintignant", "points": 5 },
+      { "texte": "Fabrice Luchini", "points": 5 },
+      { "texte": "Michel Piccoli", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 villes de la région Bretagne",
+    "reponses": [
+      { "texte": "Rennes", "points": 1 },
+      { "texte": "Brest", "points": 1 },
+      { "texte": "Quimper", "points": 1 },
+      { "texte": "Lorient", "points": 1 },
+      { "texte": "Vannes", "points": 1 },
+      { "texte": "Saint-Malo", "points": 2 },
+      { "texte": "Saint-Brieuc", "points": 2 },
+      { "texte": "Morlaix", "points": 2 },
+      { "texte": "Concarneau", "points": 2 },
+      { "texte": "Dinan", "points": 5 },
+      { "texte": "Fougères", "points": 5 },
+      { "texte": "Douarnenez", "points": 5 }
+    ],
+    "bombe": "Nantes",
+    "difficulte": 1
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 régions viticoles françaises",
+    "reponses": [
+      { "texte": "Bordeaux", "points": 1 },
+      { "texte": "Bourgogne", "points": 1 },
+      { "texte": "Champagne", "points": 1 },
+      { "texte": "Alsace", "points": 1 },
+      { "texte": "Beaujolais", "points": 1 },
+      { "texte": "Vallée du Rhône", "points": 2 },
+      { "texte": "Val de Loire", "points": 2 },
+      { "texte": "Provence", "points": 2 },
+      { "texte": "Languedoc", "points": 2 },
+      { "texte": "Sud-Ouest", "points": 5 },
+      { "texte": "Jura", "points": 5 },
+      { "texte": "Savoie", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 monuments français célèbres situés hors de Paris",
+    "reponses": [
+      { "texte": "Mont-Saint-Michel", "points": 1 },
+      { "texte": "Château de Versailles", "points": 1 },
+      { "texte": "Pont du Gard", "points": 1 },
+      { "texte": "Cité de Carcassonne", "points": 1 },
+      { "texte": "Palais des Papes", "points": 1 },
+      { "texte": "Arènes de Nîmes", "points": 2 },
+      { "texte": "Cathédrale de Strasbourg", "points": 2 },
+      { "texte": "Notre-Dame de la Garde", "points": 2 },
+      { "texte": "Château de Chambord", "points": 2 },
+      { "texte": "Fort Boyard", "points": 5 },
+      { "texte": "Hospices de Beaune", "points": 5 },
+      { "texte": "Basilique de Vézelay", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
   }
 ]

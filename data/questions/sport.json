@@ -199,4 +199,205 @@
     "bombe": null,
     "difficulte": 3
   }
+,
+  {
+    "theme": "sport",
+    "question": "Cite 9 vainqueurs du Tour de France",
+    "reponses": [
+      { "texte": "Anquetil", "points": 1 },
+      { "texte": "Merckx", "points": 1 },
+      { "texte": "Hinault", "points": 1 },
+      { "texte": "Indurain", "points": 1 },
+      { "texte": "Pogačar", "points": 1 },
+      { "texte": "Fignon", "points": 2 },
+      { "texte": "LeMond", "points": 2 },
+      { "texte": "Bobet", "points": 2 },
+      { "texte": "Contador", "points": 2 },
+      { "texte": "Vingegaard", "points": 2 },
+      { "texte": "Coppi", "points": 5 },
+      { "texte": "Sastre", "points": 5 }
+    ],
+    "bombe": "Lance Armstrong",
+    "difficulte": 2
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 disciplines des Jeux olympiques d'hiver",
+    "reponses": [
+      { "texte": "Ski alpin", "points": 1 },
+      { "texte": "Biathlon", "points": 1 },
+      { "texte": "Patinage artistique", "points": 1 },
+      { "texte": "Hockey sur glace", "points": 1 },
+      { "texte": "Ski de fond", "points": 1 },
+      { "texte": "Saut à ski", "points": 2 },
+      { "texte": "Bobsleigh", "points": 2 },
+      { "texte": "Luge", "points": 2 },
+      { "texte": "Snowboard", "points": 2 },
+      { "texte": "Curling", "points": 2 },
+      { "texte": "Skeleton", "points": 5 },
+      { "texte": "Combiné nordique", "points": 5 }
+    ],
+    "bombe": "Natation",
+    "difficulte": 1
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 sports collectifs",
+    "reponses": [
+      { "texte": "Football", "points": 1 },
+      { "texte": "Basketball", "points": 1 },
+      { "texte": "Rugby", "points": 1 },
+      { "texte": "Handball", "points": 1 },
+      { "texte": "Volley-ball", "points": 1 },
+      { "texte": "Hockey sur glace", "points": 2 },
+      { "texte": "Baseball", "points": 2 },
+      { "texte": "Water-polo", "points": 2 },
+      { "texte": "Hockey sur gazon", "points": 2 },
+      { "texte": "Cricket", "points": 2 },
+      { "texte": "Ultimate", "points": 5 },
+      { "texte": "Polo", "points": 5 }
+    ],
+    "bombe": "Tennis",
+    "difficulte": 1
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 écuries ayant remporté le championnat du monde des constructeurs de F1",
+    "reponses": [
+      { "texte": "Ferrari", "points": 1 },
+      { "texte": "McLaren", "points": 1 },
+      { "texte": "Williams", "points": 1 },
+      { "texte": "Mercedes", "points": 1 },
+      { "texte": "Red Bull", "points": 1 },
+      { "texte": "Lotus", "points": 2 },
+      { "texte": "Renault", "points": 2 },
+      { "texte": "Benetton", "points": 2 },
+      { "texte": "Brabham", "points": 2 },
+      { "texte": "Tyrrell", "points": 2 },
+      { "texte": "Cooper", "points": 5 },
+      { "texte": "Matra", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 clubs ayant remporté la Ligue Europa (ou la Coupe UEFA)",
+    "reponses": [
+      { "texte": "Séville", "points": 1 },
+      { "texte": "Liverpool", "points": 1 },
+      { "texte": "Manchester United", "points": 1 },
+      { "texte": "Chelsea", "points": 1 },
+      { "texte": "Inter Milan", "points": 1 },
+      { "texte": "Juventus", "points": 2 },
+      { "texte": "Ajax", "points": 2 },
+      { "texte": "Porto", "points": 2 },
+      { "texte": "Atlético Madrid", "points": 2 },
+      { "texte": "Tottenham", "points": 2 },
+      { "texte": "Parme", "points": 5 },
+      { "texte": "Galatasaray", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 pays ayant remporté au moins une médaille d'or aux Jeux olympiques d'hiver",
+    "reponses": [
+      { "texte": "Norvège", "points": 1 },
+      { "texte": "États-Unis", "points": 1 },
+      { "texte": "Allemagne", "points": 1 },
+      { "texte": "Canada", "points": 1 },
+      { "texte": "Autriche", "points": 1 },
+      { "texte": "France", "points": 2 },
+      { "texte": "Suède", "points": 2 },
+      { "texte": "Suisse", "points": 2 },
+      { "texte": "Pays-Bas", "points": 2 },
+      { "texte": "Italie", "points": 2 },
+      { "texte": "Finlande", "points": 5 },
+      { "texte": "Japon", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 franchises ayant remporté le Super Bowl",
+    "reponses": [
+      { "texte": "Patriots", "points": 1 },
+      { "texte": "Cowboys", "points": 1 },
+      { "texte": "49ers", "points": 1 },
+      { "texte": "Steelers", "points": 1 },
+      { "texte": "Packers", "points": 1 },
+      { "texte": "Giants", "points": 2 },
+      { "texte": "Chiefs", "points": 2 },
+      { "texte": "Broncos", "points": 2 },
+      { "texte": "Raiders", "points": 2 },
+      { "texte": "Dolphins", "points": 2 },
+      { "texte": "Jets", "points": 5 },
+      { "texte": "Ravens", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 joueurs ayant remporté l'US Open de tennis (messieurs)",
+    "reponses": [
+      { "texte": "Federer", "points": 1 },
+      { "texte": "Nadal", "points": 1 },
+      { "texte": "Djokovic", "points": 1 },
+      { "texte": "Sampras", "points": 1 },
+      { "texte": "Agassi", "points": 1 },
+      { "texte": "McEnroe", "points": 2 },
+      { "texte": "Connors", "points": 2 },
+      { "texte": "Lendl", "points": 2 },
+      { "texte": "Becker", "points": 2 },
+      { "texte": "Murray", "points": 2 },
+      { "texte": "Edberg", "points": 5 },
+      { "texte": "Del Potro", "points": 5 }
+    ],
+    "bombe": "Björn Borg",
+    "difficulte": 2
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 champions du monde de MotoGP (ou 500 cm³)",
+    "reponses": [
+      { "texte": "Rossi", "points": 1 },
+      { "texte": "Márquez", "points": 1 },
+      { "texte": "Doohan", "points": 1 },
+      { "texte": "Agostini", "points": 1 },
+      { "texte": "Lorenzo", "points": 1 },
+      { "texte": "Stoner", "points": 2 },
+      { "texte": "Hayden", "points": 2 },
+      { "texte": "Roberts", "points": 2 },
+      { "texte": "Lawson", "points": 2 },
+      { "texte": "Quartararo", "points": 2 },
+      { "texte": "Schwantz", "points": 5 },
+      { "texte": "Gardner", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 sports de combat",
+    "reponses": [
+      { "texte": "Boxe", "points": 1 },
+      { "texte": "Lutte", "points": 1 },
+      { "texte": "Judo", "points": 1 },
+      { "texte": "Karaté", "points": 1 },
+      { "texte": "Taekwondo", "points": 1 },
+      { "texte": "MMA", "points": 2 },
+      { "texte": "Kickboxing", "points": 2 },
+      { "texte": "Muay-thaï", "points": 2 },
+      { "texte": "Savate", "points": 2 },
+      { "texte": "Sumo", "points": 2 },
+      { "texte": "Sambo", "points": 5 },
+      { "texte": "Jiu-jitsu brésilien", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  }
 ]

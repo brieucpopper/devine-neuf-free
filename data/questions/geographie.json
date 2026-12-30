@@ -198,5 +198,205 @@
     ],
     "bombe": "Rio de Janeiro",
     "difficulte": 3
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 pays d'Amérique du Nord",
+    "reponses": [
+      { "texte": "Canada", "points": 1 },
+      { "texte": "États-Unis", "points": 1 },
+      { "texte": "Mexique", "points": 1 },
+      { "texte": "Cuba", "points": 1 },
+      { "texte": "Jamaïque", "points": 1 },
+      { "texte": "Guatemala", "points": 2 },
+      { "texte": "Honduras", "points": 2 },
+      { "texte": "Panama", "points": 2 },
+      { "texte": "Costa Rica", "points": 2 },
+      { "texte": "Salvador", "points": 5 },
+      { "texte": "Nicaragua", "points": 5 },
+      { "texte": "Haïti", "points": 5 }
+    ],
+    "bombe": "Brésil",
+    "difficulte": 1
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 capitales de pays d'Afrique",
+    "reponses": [
+      { "texte": "Alger", "points": 1 },
+      { "texte": "Le Caire", "points": 1 },
+      { "texte": "Rabat", "points": 1 },
+      { "texte": "Tunis", "points": 1 },
+      { "texte": "Dakar", "points": 1 },
+      { "texte": "Abuja", "points": 2 },
+      { "texte": "Nairobi", "points": 2 },
+      { "texte": "Accra", "points": 2 },
+      { "texte": "Kinshasa", "points": 2 },
+      { "texte": "Addis-Abeba", "points": 5 },
+      { "texte": "Windhoek", "points": 5 },
+      { "texte": "Gaborone", "points": 5 }
+    ],
+    "bombe": "Casablanca",
+    "difficulte": 1
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 chaînes de montagnes",
+    "reponses": [
+      { "texte": "Alpes", "points": 1 },
+      { "texte": "Andes", "points": 1 },
+      { "texte": "Himalaya", "points": 1 },
+      { "texte": "Pyrénées", "points": 1 },
+      { "texte": "Rocheuses", "points": 1 },
+      { "texte": "Atlas", "points": 2 },
+      { "texte": "Caucase", "points": 2 },
+      { "texte": "Oural", "points": 2 },
+      { "texte": "Carpates", "points": 2 },
+      { "texte": "Apennins", "points": 5 },
+      { "texte": "Karakoram", "points": 5 },
+      { "texte": "Tian Shan", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 capitales de pays d'Asie",
+    "reponses": [
+      { "texte": "Tokyo", "points": 1 },
+      { "texte": "Pékin", "points": 1 },
+      { "texte": "New Delhi", "points": 1 },
+      { "texte": "Bangkok", "points": 1 },
+      { "texte": "Séoul", "points": 1 },
+      { "texte": "Hanoï", "points": 2 },
+      { "texte": "Manille", "points": 2 },
+      { "texte": "Téhéran", "points": 2 },
+      { "texte": "Kuala Lumpur", "points": 2 },
+      { "texte": "Kaboul", "points": 5 },
+      { "texte": "Islamabad", "points": 5 },
+      { "texte": "Riyad", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 grands déserts",
+    "reponses": [
+      { "texte": "Sahara", "points": 1 },
+      { "texte": "Gobi", "points": 1 },
+      { "texte": "Kalahari", "points": 1 },
+      { "texte": "Mojave", "points": 1 },
+      { "texte": "Désert d'Arabie", "points": 1 },
+      { "texte": "Atacama", "points": 2 },
+      { "texte": "Namib", "points": 2 },
+      { "texte": "Sonora", "points": 2 },
+      { "texte": "Thar", "points": 2 },
+      { "texte": "Karakoum", "points": 5 },
+      { "texte": "Taklamakan", "points": 5 },
+      { "texte": "Désert de Syrie", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 sommets de plus de 8 000 mètres",
+    "reponses": [
+      { "texte": "Everest", "points": 1 },
+      { "texte": "K2", "points": 1 },
+      { "texte": "Annapurna", "points": 1 },
+      { "texte": "Kangchenjunga", "points": 1 },
+      { "texte": "Lhotse", "points": 2 },
+      { "texte": "Makalu", "points": 2 },
+      { "texte": "Cho Oyu", "points": 2 },
+      { "texte": "Dhaulagiri", "points": 2 },
+      { "texte": "Nanga Parbat", "points": 2 },
+      { "texte": "Manaslu", "points": 5 },
+      { "texte": "Gasherbrum I", "points": 5 },
+      { "texte": "Broad Peak", "points": 5 }
+    ],
+    "bombe": "Kilimandjaro",
+    "difficulte": 3
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 îles grecques",
+    "reponses": [
+      { "texte": "Crète", "points": 1 },
+      { "texte": "Mykonos", "points": 1 },
+      { "texte": "Santorin", "points": 1 },
+      { "texte": "Corfou", "points": 1 },
+      { "texte": "Rhodes", "points": 1 },
+      { "texte": "Lesbos", "points": 2 },
+      { "texte": "Eubée", "points": 2 },
+      { "texte": "Naxos", "points": 2 },
+      { "texte": "Zakynthos", "points": 2 },
+      { "texte": "Chios", "points": 5 },
+      { "texte": "Céphalonie", "points": 5 },
+      { "texte": "Ithaque", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 pays du Moyen-Orient",
+    "reponses": [
+      { "texte": "Turquie", "points": 1 },
+      { "texte": "Iran", "points": 1 },
+      { "texte": "Irak", "points": 1 },
+      { "texte": "Syrie", "points": 1 },
+      { "texte": "Arabie saoudite", "points": 1 },
+      { "texte": "Israël", "points": 2 },
+      { "texte": "Jordanie", "points": 2 },
+      { "texte": "Liban", "points": 2 },
+      { "texte": "Émirats arabes unis", "points": 2 },
+      { "texte": "Yémen", "points": 5 },
+      { "texte": "Oman", "points": 5 },
+      { "texte": "Qatar", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 fleuves d'Afrique",
+    "reponses": [
+      { "texte": "Nil", "points": 1 },
+      { "texte": "Congo", "points": 1 },
+      { "texte": "Niger", "points": 1 },
+      { "texte": "Sénégal", "points": 1 },
+      { "texte": "Zambèze", "points": 1 },
+      { "texte": "Orange", "points": 2 },
+      { "texte": "Limpopo", "points": 2 },
+      { "texte": "Gambie", "points": 2 },
+      { "texte": "Oubangui", "points": 2 },
+      { "texte": "Okavango", "points": 5 },
+      { "texte": "Chari", "points": 5 },
+      { "texte": "Kasaï", "points": 5 }
+    ],
+    "bombe": "Amazone",
+    "difficulte": 2
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 mers d'Asie",
+    "reponses": [
+      { "texte": "Mer du Japon", "points": 1 },
+      { "texte": "Mer de Chine méridionale", "points": 1 },
+      { "texte": "Mer Rouge", "points": 1 },
+      { "texte": "Mer d'Arabie", "points": 1 },
+      { "texte": "Mer de Bering", "points": 1 },
+      { "texte": "Mer de Chine orientale", "points": 2 },
+      { "texte": "Mer d'Okhotsk", "points": 2 },
+      { "texte": "Mer des Philippines", "points": 2 },
+      { "texte": "Mer de Java", "points": 2 },
+      { "texte": "Mer de Célèbes", "points": 5 },
+      { "texte": "Mer de Sulu", "points": 5 },
+      { "texte": "Mer d'Andaman", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
   }
 ]

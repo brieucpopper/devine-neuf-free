@@ -97,7 +97,27 @@ button.ans:active { filter: brightness(.95); }
 .ans.bomb.selected { background: var(--red); color: #fff; }
 .ans.off { color: #b3abd0; }
 
+/* ---------- panneau de bonus (à l'apparition de la question) ---------- */
+.tag { display: inline-block; background: rgba(255, 255, 255, .2); color: var(--gold); border-radius: 999px; padding: 3px 12px; font-size: 12px; font-weight: 800; letter-spacing: .5px; text-transform: uppercase; }
+.tag.self-center { align-self: center; }
+.q-block .tag { margin-top: 8px; background: #dff8f5; color: #0b8f83; }
+.bonus-panel { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: 8px; padding: 8px 14px 16px; border-top: 3px solid var(--sep); background: #fff; }
+.bonus-title { text-align: center; font-weight: 800; font-size: 16px; color: var(--ink); }
+.bonus-title b { color: #0b8f83; }
+.bonus-note { text-align: center; font-size: 12px; font-weight: 600; color: #6d6290; }
+.bonus-list { display: flex; gap: 8px; margin-top: 6px; }
+.bonus-btn { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; padding: 14px 5px 12px; border-radius: 16px; background: #f1ecfb; border: 2.5px solid transparent; color: var(--ink); text-align: center; transition: transform .08s, border-color .12s, background .12s, box-shadow .12s; }
+.bonus-btn:active { transform: scale(.96); }
+.bonus-btn .bonus-big { font-size: 23px; font-weight: 900; line-height: 1.05; letter-spacing: -.3px; color: var(--teal); }
+.bonus-btn .bonus-name { font-size: 12.5px; font-weight: 800; line-height: 1.15; }
+.bonus-btn .bonus-sub { font-size: 10.5px; font-weight: 600; color: #6d6290; line-height: 1.2; }
+.bonus-btn.sel { border-color: var(--teal); background: #dff8f5; box-shadow: 0 4px 0 rgba(22, 201, 185, .35); }
+.bonus-btn:disabled { opacity: .45; cursor: default; }
+.bonus-btn:disabled .bonus-big { color: #6d6290; }
+
 .play-foot { flex: none; display: flex; justify-content: flex-end; align-items: center; }
+.play-foot.stretch { justify-content: stretch; }
+.play-foot .menu-btn { flex: 1; padding: 15px 10px; font-size: 17px; }
 .next-btn { width: 122px; height: 54px; border-radius: 999px; background: var(--teal); box-shadow: 0 5px 0 rgba(30, 8, 70, .22); display: flex; align-items: center; justify-content: center; }
 .next-btn svg { width: 44px; height: 24px; }
 .next-btn.ready { animation: pulse 1s infinite; }
@@ -111,16 +131,37 @@ button.ans:active { filter: brightness(.95); }
 .result-total.neg { color: #ffb3c1; }
 .result .ans { pointer-events: none; }
 
-/* ---------- scores & fin ---------- */
-.score-table { width: 100%; border-collapse: collapse; }
-.score-table td { padding: 11px 6px; border-bottom: 2px solid #efe9fb; font-weight: 700; vertical-align: middle; }
-.score-table tr:last-child td { border-bottom: 0; }
-.score-table .pts { text-align: right; font-weight: 900; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.score-table .medal { width: 30px; font-size: 19px; }
-.podium { text-align: center; margin: 5vh 0 1vh; }
-.podium .cup { font-size: 56px; line-height: 1.1; }
-.podium .winner { font-size: 32px; font-weight: 900; line-height: 1.15; text-shadow: 0 3px 0 rgba(30, 8, 70, .25); }
-.podium .score { color: rgba(255, 255, 255, .92); font-weight: 700; margin-top: 4px; }
+/* ---------- tableau des scores (classement) ---------- */
+.card.rank-card { padding: 6px 14px; }
+.rank-row { display: flex; align-items: center; gap: 11px; padding: 12px 6px; border-bottom: 2px solid #efe9fb; }
+.rank-row:last-child { border-bottom: 0; }
+.rank-row.leader { background: linear-gradient(90deg, rgba(255, 203, 71, .22), rgba(255, 203, 71, 0) 75%); border-radius: 14px; border-bottom-color: transparent; }
+.rank-badge { flex: none; width: 32px; height: 32px; border-radius: 50%; background: #efe9fb; color: #6d6290; display: inline-flex; align-items: center; justify-content: center; font-weight: 900; font-size: 15px; }
+.rank-row.leader .rank-badge { background: var(--gold); color: var(--ink); font-size: 17px; box-shadow: 0 2px 0 rgba(30, 8, 70, .15); }
+.rank-main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.rank-line { display: flex; align-items: center; gap: 8px; }
+.rank-name { font-weight: 800; font-size: 16px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rank-line .team-dot { margin: 0; }
+.crown { font-size: 15px; line-height: 1; }
+.rank-bar { height: 7px; background: #efe9fb; border-radius: 999px; overflow: hidden; }
+.rank-bar i { display: block; height: 100%; border-radius: 999px; transition: width .35s ease; }
+.rank-pts { flex: none; font-size: 25px; font-weight: 900; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.rank-pts small { font-size: 12px; font-weight: 800; color: #6d6290; margin-left: 2px; }
+
+/* ---------- podium final ---------- */
+.champ { text-align: center; margin-top: 2vh; }
+.champ .cup { font-size: 46px; line-height: 1; }
+.champ-name { font-size: 21px; font-weight: 900; margin-top: 6px; text-shadow: 0 3px 0 rgba(30, 8, 70, .25); }
+.podium-stage { display: flex; align-items: flex-end; justify-content: center; gap: 10px; margin-top: 2vh; }
+.pcol { flex: 1; max-width: 132px; min-width: 0; display: flex; flex-direction: column; align-items: center; }
+.pmedal { font-size: 27px; line-height: 1; margin-bottom: 4px; }
+.pname { color: #fff; font-weight: 800; font-size: 14.5px; line-height: 1.15; text-align: center; min-height: 2.4em; display: flex; align-items: flex-end; justify-content: center; margin-bottom: 8px; word-break: break-word; }
+.pblock { width: 100%; background: #fff; color: var(--ink); border-radius: 16px 16px 8px 8px; border-top: 8px solid var(--c, var(--teal)); box-shadow: 0 5px 0 rgba(30, 8, 70, .2); display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.pcol.p1 .pblock { height: 132px; }
+.pcol.p2 .pblock { height: 100px; }
+.pcol.p3 .pblock { height: 78px; }
+.pblock .n { font-size: 28px; font-weight: 900; line-height: 1; font-variant-numeric: tabular-nums; }
+.pblock .u { font-size: 11px; font-weight: 800; letter-spacing: .8px; text-transform: uppercase; color: #6d6290; margin-top: 3px; }
 
 /* ---------- règles ---------- */
 .rules { font-size: 15px; }

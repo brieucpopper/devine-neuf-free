@@ -198,5 +198,205 @@
     ],
     "bombe": "Chanel",
     "difficulte": 2
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 marques du groupe Kering",
+    "reponses": [
+      { "texte": "Gucci", "points": 1 },
+      { "texte": "Saint Laurent", "points": 1 },
+      { "texte": "Bottega Veneta", "points": 1 },
+      { "texte": "Balenciaga", "points": 1 },
+      { "texte": "Alexander McQueen", "points": 2 },
+      { "texte": "Boucheron", "points": 2 },
+      { "texte": "Brioni", "points": 2 },
+      { "texte": "Pomellato", "points": 2 },
+      { "texte": "Qeelin", "points": 2 },
+      { "texte": "Dodo", "points": 5 },
+      { "texte": "Ginori 1735", "points": 5 },
+      { "texte": "Lindberg", "points": 5 }
+    ],
+    "bombe": "Puma",
+    "difficulte": 3
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 enseignes françaises de grande distribution alimentaire (actuelles ou historiques)",
+    "reponses": [
+      { "texte": "Carrefour", "points": 1 },
+      { "texte": "E.Leclerc", "points": 1 },
+      { "texte": "Auchan", "points": 1 },
+      { "texte": "Intermarché", "points": 1 },
+      { "texte": "Super U", "points": 1 },
+      { "texte": "Casino", "points": 2 },
+      { "texte": "Monoprix", "points": 2 },
+      { "texte": "Franprix", "points": 2 },
+      { "texte": "Champion", "points": 2 },
+      { "texte": "Coccinelle", "points": 5 },
+      { "texte": "G20", "points": 5 },
+      { "texte": "Euromarché", "points": 5 }
+    ],
+    "bombe": "Lidl",
+    "difficulte": 1
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 marques d'eau minérale",
+    "reponses": [
+      { "texte": "Evian", "points": 1 },
+      { "texte": "Volvic", "points": 1 },
+      { "texte": "Perrier", "points": 1 },
+      { "texte": "Vittel", "points": 1 },
+      { "texte": "Contrex", "points": 1 },
+      { "texte": "Badoit", "points": 2 },
+      { "texte": "San Pellegrino", "points": 2 },
+      { "texte": "Hépar", "points": 2 },
+      { "texte": "Cristaline", "points": 2 },
+      { "texte": "Vichy Célestins", "points": 5 },
+      { "texte": "Mont Roucous", "points": 5 },
+      { "texte": "Wattwiller", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 grandes marques de jouets",
+    "reponses": [
+      { "texte": "LEGO", "points": 1 },
+      { "texte": "Playmobil", "points": 1 },
+      { "texte": "Barbie", "points": 1 },
+      { "texte": "Hot Wheels", "points": 1 },
+      { "texte": "Play-Doh", "points": 1 },
+      { "texte": "Nerf", "points": 2 },
+      { "texte": "Fisher-Price", "points": 2 },
+      { "texte": "Meccano", "points": 2 },
+      { "texte": "Ravensburger", "points": 2 },
+      { "texte": "Majorette", "points": 5 },
+      { "texte": "Corolle", "points": 5 },
+      { "texte": "Brio", "points": 5 }
+    ],
+    "bombe": "PlayStation",
+    "difficulte": 1
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 marques de café",
+    "reponses": [
+      { "texte": "Nescafé", "points": 1 },
+      { "texte": "Nespresso", "points": 1 },
+      { "texte": "Lavazza", "points": 1 },
+      { "texte": "Carte Noire", "points": 1 },
+      { "texte": "Illy", "points": 1 },
+      { "texte": "Jacobs", "points": 2 },
+      { "texte": "Jacques Vabre", "points": 2 },
+      { "texte": "L'Or", "points": 2 },
+      { "texte": "Maison du Café", "points": 2 },
+      { "texte": "Segafredo", "points": 5 },
+      { "texte": "Malongo", "points": 5 },
+      { "texte": "Tchibo", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 marques de pneus",
+    "reponses": [
+      { "texte": "Michelin", "points": 1 },
+      { "texte": "Goodyear", "points": 1 },
+      { "texte": "Bridgestone", "points": 1 },
+      { "texte": "Pirelli", "points": 1 },
+      { "texte": "Continental", "points": 1 },
+      { "texte": "Dunlop", "points": 2 },
+      { "texte": "Firestone", "points": 2 },
+      { "texte": "Hankook", "points": 2 },
+      { "texte": "BFGoodrich", "points": 2 },
+      { "texte": "Kleber", "points": 5 },
+      { "texte": "Nokian", "points": 5 },
+      { "texte": "Toyo", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 marques de lunettes de soleil",
+    "reponses": [
+      { "texte": "Ray-Ban", "points": 1 },
+      { "texte": "Oakley", "points": 1 },
+      { "texte": "Gucci", "points": 1 },
+      { "texte": "Prada", "points": 1 },
+      { "texte": "Chanel", "points": 1 },
+      { "texte": "Persol", "points": 2 },
+      { "texte": "Versace", "points": 2 },
+      { "texte": "Dior", "points": 2 },
+      { "texte": "Police", "points": 2 },
+      { "texte": "Julbo", "points": 5 },
+      { "texte": "Bollé", "points": 5 },
+      { "texte": "Maui Jim", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 marques de biscuits",
+    "reponses": [
+      { "texte": "LU", "points": 1 },
+      { "texte": "Oreo", "points": 1 },
+      { "texte": "Prince", "points": 1 },
+      { "texte": "Pépito", "points": 1 },
+      { "texte": "St Michel", "points": 1 },
+      { "texte": "BN", "points": 2 },
+      { "texte": "Petit Écolier", "points": 2 },
+      { "texte": "Pims", "points": 2 },
+      { "texte": "Chamonix", "points": 2 },
+      { "texte": "Gavottes", "points": 5 },
+      { "texte": "McVitie's", "points": 5 },
+      { "texte": "Bahlsen", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 grandes marques de parfum",
+    "reponses": [
+      { "texte": "Dior", "points": 1 },
+      { "texte": "Chanel", "points": 1 },
+      { "texte": "Guerlain", "points": 1 },
+      { "texte": "Yves Saint Laurent", "points": 1 },
+      { "texte": "Lancôme", "points": 1 },
+      { "texte": "Jean Paul Gaultier", "points": 2 },
+      { "texte": "Paco Rabanne", "points": 2 },
+      { "texte": "Mugler", "points": 2 },
+      { "texte": "Giorgio Armani", "points": 2 },
+      { "texte": "Diptyque", "points": 5 },
+      { "texte": "Byredo", "points": 5 },
+      { "texte": "Jo Malone", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 marques de whisky",
+    "reponses": [
+      { "texte": "Jack Daniel's", "points": 1 },
+      { "texte": "Johnnie Walker", "points": 1 },
+      { "texte": "Jameson", "points": 1 },
+      { "texte": "J&B", "points": 1 },
+      { "texte": "William Peel", "points": 1 },
+      { "texte": "Ballantine's", "points": 2 },
+      { "texte": "Chivas Regal", "points": 2 },
+      { "texte": "Glenfiddich", "points": 2 },
+      { "texte": "Jim Beam", "points": 2 },
+      { "texte": "Laphroaig", "points": 5 },
+      { "texte": "Lagavulin", "points": 5 },
+      { "texte": "Talisker", "points": 5 }
+    ],
+    "bombe": "Bacardi",
+    "difficulte": 3
   }
 ]

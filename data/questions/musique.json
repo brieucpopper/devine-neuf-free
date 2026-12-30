@@ -198,5 +198,205 @@
     ],
     "bombe": null,
     "difficulte": 3
+  },
+  {
+    "theme": "musique",
+    "question": "Cite 9 instruments de musique à percussion",
+    "reponses": [
+      { "texte": "Tambour", "points": 1 },
+      { "texte": "Batterie", "points": 1 },
+      { "texte": "Cymbales", "points": 1 },
+      { "texte": "Triangle", "points": 1 },
+      { "texte": "Xylophone", "points": 1 },
+      { "texte": "Maracas", "points": 2 },
+      { "texte": "Timbales", "points": 2 },
+      { "texte": "Djembé", "points": 2 },
+      { "texte": "Gong", "points": 2 },
+      { "texte": "Castagnettes", "points": 5 },
+      { "texte": "Caisse claire", "points": 5 },
+      { "texte": "Vibraphone", "points": 5 }
+    ],
+    "bombe": "Flûte traversière",
+    "difficulte": 1
+  },
+  {
+    "theme": "musique",
+    "question": "Cite 9 groupes de musique français",
+    "reponses": [
+      { "texte": "Téléphone", "points": 1 },
+      { "texte": "Indochine", "points": 1 },
+      { "texte": "Daft Punk", "points": 1 },
+      { "texte": "Louise Attaque", "points": 1 },
+      { "texte": "NTM", "points": 1 },
+      { "texte": "Noir Désir", "points": 2 },
+      { "texte": "Tryo", "points": 2 },
+      { "texte": "Matmatah", "points": 2 },
+      { "texte": "Les Rita Mitsouko", "points": 2 },
+      { "texte": "Trust", "points": 5 },
+      { "texte": "Air", "points": 5 },
+      { "texte": "Justice", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "musique",
+    "question": "Cite 9 chansons des Beatles",
+    "reponses": [
+      { "texte": "Hey Jude", "points": 1 },
+      { "texte": "Let It Be", "points": 1 },
+      { "texte": "Yesterday", "points": 1 },
+      { "texte": "Yellow Submarine", "points": 1 },
+      { "texte": "Help", "points": 1 },
+      { "texte": "Come Together", "points": 2 },
+      { "texte": "Here Comes the Sun", "points": 2 },
+      { "texte": "A Hard Day's Night", "points": 2 },
+      { "texte": "Penny Lane", "points": 2 },
+      { "texte": "Eleanor Rigby", "points": 5 },
+      { "texte": "Strawberry Fields Forever", "points": 5 },
+      { "texte": "Blackbird", "points": 5 }
+    ],
+    "bombe": "Satisfaction",
+    "difficulte": 2
+  },
+  {
+    "theme": "musique",
+    "question": "Cite 9 groupes de rock américains",
+    "reponses": [
+      { "texte": "Nirvana", "points": 1 },
+      { "texte": "Metallica", "points": 1 },
+      { "texte": "Guns N' Roses", "points": 1 },
+      { "texte": "Red Hot Chili Peppers", "points": 1 },
+      { "texte": "The Doors", "points": 1 },
+      { "texte": "Green Day", "points": 2 },
+      { "texte": "Foo Fighters", "points": 2 },
+      { "texte": "Aerosmith", "points": 2 },
+      { "texte": "Linkin Park", "points": 2 },
+      { "texte": "Pearl Jam", "points": 5 },
+      { "texte": "The Eagles", "points": 5 },
+      { "texte": "R.E.M.", "points": 5 }
+    ],
+    "bombe": "Oasis",
+    "difficulte": 1
+  },
+  {
+    "theme": "musique",
+    "question": "Cite 9 artistes de jazz célèbres",
+    "reponses": [
+      { "texte": "Louis Armstrong", "points": 1 },
+      { "texte": "Miles Davis", "points": 1 },
+      { "texte": "Ray Charles", "points": 1 },
+      { "texte": "Ella Fitzgerald", "points": 1 },
+      { "texte": "Nina Simone", "points": 1 },
+      { "texte": "Duke Ellington", "points": 2 },
+      { "texte": "John Coltrane", "points": 2 },
+      { "texte": "Billie Holiday", "points": 2 },
+      { "texte": "Django Reinhardt", "points": 2 },
+      { "texte": "Charlie Parker", "points": 5 },
+      { "texte": "Dizzy Gillespie", "points": 5 },
+      { "texte": "Thelonious Monk", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "musique",
+    "question": "Cite 9 compositeurs classiques français",
+    "reponses": [
+      { "texte": "Claude Debussy", "points": 1 },
+      { "texte": "Maurice Ravel", "points": 1 },
+      { "texte": "Hector Berlioz", "points": 1 },
+      { "texte": "Georges Bizet", "points": 1 },
+      { "texte": "Camille Saint-Saëns", "points": 1 },
+      { "texte": "Charles Gounod", "points": 2 },
+      { "texte": "Jules Massenet", "points": 2 },
+      { "texte": "Gabriel Fauré", "points": 2 },
+      { "texte": "Erik Satie", "points": 2 },
+      { "texte": "Jean-Philippe Rameau", "points": 5 },
+      { "texte": "Francis Poulenc", "points": 5 },
+      { "texte": "Paul Dukas", "points": 5 }
+    ],
+    "bombe": "Frédéric Chopin",
+    "difficulte": 3
+  },
+  {
+    "theme": "musique",
+    "question": "Cite 9 compositeurs de musique de film célèbres",
+    "reponses": [
+      { "texte": "Hans Zimmer", "points": 1 },
+      { "texte": "John Williams", "points": 1 },
+      { "texte": "Ennio Morricone", "points": 1 },
+      { "texte": "Danny Elfman", "points": 1 },
+      { "texte": "Vladimir Cosma", "points": 1 },
+      { "texte": "Howard Shore", "points": 2 },
+      { "texte": "James Horner", "points": 2 },
+      { "texte": "Michel Legrand", "points": 2 },
+      { "texte": "Maurice Jarre", "points": 2 },
+      { "texte": "Alexandre Desplat", "points": 5 },
+      { "texte": "Bernard Herrmann", "points": 5 },
+      { "texte": "Joe Hisaishi", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "musique",
+    "question": "Cite 9 opéras célèbres",
+    "reponses": [
+      { "texte": "Carmen", "points": 1 },
+      { "texte": "La Traviata", "points": 1 },
+      { "texte": "La Flûte enchantée", "points": 1 },
+      { "texte": "Les Noces de Figaro", "points": 1 },
+      { "texte": "Don Giovanni", "points": 1 },
+      { "texte": "Aida", "points": 2 },
+      { "texte": "La Bohème", "points": 2 },
+      { "texte": "Madame Butterfly", "points": 2 },
+      { "texte": "Le Barbier de Séville", "points": 2 },
+      { "texte": "Rigoletto", "points": 5 },
+      { "texte": "Tosca", "points": 5 },
+      { "texte": "Turandot", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "musique",
+    "question": "Cite 9 rappeurs ou groupes de rap américains",
+    "reponses": [
+      { "texte": "Eminem", "points": 1 },
+      { "texte": "Tupac", "points": 1 },
+      { "texte": "Snoop Dogg", "points": 1 },
+      { "texte": "50 Cent", "points": 1 },
+      { "texte": "Kanye West", "points": 1 },
+      { "texte": "Jay-Z", "points": 2 },
+      { "texte": "Dr. Dre", "points": 2 },
+      { "texte": "Kendrick Lamar", "points": 2 },
+      { "texte": "Lil Wayne", "points": 2 },
+      { "texte": "Nas", "points": 5 },
+      { "texte": "Wu-Tang Clan", "points": 5 },
+      { "texte": "N.W.A", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "musique",
+    "question": "Cite 9 chansons de Queen",
+    "reponses": [
+      { "texte": "Bohemian Rhapsody", "points": 1 },
+      { "texte": "We Will Rock You", "points": 1 },
+      { "texte": "We Are the Champions", "points": 1 },
+      { "texte": "Don't Stop Me Now", "points": 1 },
+      { "texte": "Somebody to Love", "points": 1 },
+      { "texte": "Radio Ga Ga", "points": 2 },
+      { "texte": "Under Pressure", "points": 2 },
+      { "texte": "I Want It All", "points": 2 },
+      { "texte": "A Kind of Magic", "points": 2 },
+      { "texte": "Love of My Life", "points": 5 },
+      { "texte": "Killer Queen", "points": 5 },
+      { "texte": "Bicycle Race", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
   }
 ]

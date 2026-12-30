@@ -1,6 +1,7 @@
 /* Devine Neuf — jeu de soirée trivia, 100 % hors-ligne, sans dépendance.
    Principe : une équipe devine à voix haute, l'équipe adverse coche les réponses citées
-   sur l'écran (liste de 9 réponses + bombe éventuelle) pendant 60 secondes. */
+   sur l'écran (liste de 9 réponses + bombe éventuelle) pendant 60 secondes.
+   Bonus par équipe, une fois chacun par partie : x2, +2, change. */
 "use strict";
 
 /* ---------------- données ---------------- */
@@ -21,6 +22,12 @@ const TURN_SECONDS = 60;
 const BOMB_POINTS = -5;
 const HOME_SVG = `<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg>`;
 const NEXT_SVG = `<svg viewBox="0 0 44 24" fill="#fff"><path d="M4 3l14 9-14 9z"/><path d="M20 3l14 9-14 9z"/><rect x="36" y="3" width="4" height="18" rx="1.5"/></svg>`;
+const BONUS_DEFS = [
+  { id: "x2",     label: "x2",     name: "Points doublés",      sub: "bombe incluse" },
+  { id: "plus2",  label: "+2",     name: "+2 par réponse",      sub: "bombe inchangée" },
+  { id: "change", label: "change", name: "Changer de question", sub: "chrono à 60 s" },
+];
+const newBonuses = () => ({ x2: true, plus2: true, change: true });
 
 const QUESTIONS = (window.DEVINE_NEUF_QUESTIONS || []).filter((q) =>
   q && q.question && Array.isArray(q.reponses) &&
@@ -31,7 +38,6 @@ const $ = (sel) => document.querySelector(sel);
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const shuffle = (arr) => { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const displayQuestion = (q) => String(q).replace(/^Cite\b/i, "Citez");
-const plural = (n, s) => `${n} ${s}${n > 1 ? "s" : ""}`;
 
 const save = {
   get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
@@ -43,11 +49,11 @@ const S = {
   screen: "home",
   teamCount: 2,
   rounds: 5,
-  teams: [],        // {name, color, score}
+  teams: [],        // {name, color, score, bonuses:{x2, plus2, change}}
   round: 0,
   turnIndex: 0,
   deck: [],         // questions mélangées
-  turn: null,       // {teamIdx, q, items:[{texte, points, selected}], bomb:{texte, points, selected}|null, timeLeft, timeUp, over}
+  turn: null,       // voir nextTurn()
   lastTurn: null,
   timerId: null,
 };
@@ -116,12 +122,13 @@ function screenRules() {
         <li>De <b>2 à 4 équipes</b> jouent à tour de rôle sur le même appareil.</li>
         <li><b>Une équipe devine à voix haute</b> ; l'équipe adverse tient l'appareil, lit la question et <b>coche les réponses</b> citées pendant <b>60 secondes</b>.</li>
         <li>Chaque réponse a une valeur selon sa rareté : <b>1 pt</b> (commune), <b>2 pts</b> (moyenne), <b>5 pts</b> (rare).</li>
-        <li>💣 Parfois, une <b>bombe</b> se cache en bas de la liste : si l'équipe qui devine cite la réponse piège et que l'adversaire la coche, c'est <b>${BOMB_POINTS} pts</b> !</li>
-        <li>Quand le temps est écoulé, on reste sur l'écran : on peut encore <b>cocher ou décocher</b>, puis valider avec <b>⏭</b>.</li>
-        <li>Le bouton <b>⏭</b> permet aussi de valider avant la fin du chrono.</li>
-        <li>Après chaque manche (toutes les équipes ont joué), un <b>tableau des scores</b> récapitule les points ; après ${"<span id=\"r-n\"></span>"} manches, l'équipe en tête gagne 🏆.</li>
+        <li>💣 Parfois, une <b>bombe</b> se cache en bas de la liste : si l'adversaire la coche, c'est <b>${BOMB_POINTS} pts</b>.</li>
+        <li>🎁 Chaque équipe dispose de <b>3 bonus</b>, chacun utilisable <b>une seule fois par partie</b>, proposés à l'apparition de chaque question : <b>x2</b> (toutes les cartes doublées, bombe incluse), <b>+2</b> (chaque réponse gagne 2 pts, la bombe reste à ${BOMB_POINTS}), <b>change</b> (nouvelle question, chrono remis à 60 s).</li>
+        <li>On sélectionne un bonus puis on <b>confirme</b> : x2, +2 ou aucun bonus lancent le chrono ; avec change, la question change et on peut encore choisir x2, +2 (ou rien). <b>Jamais x2 et +2 sur la même question.</b></li>
+        <li>Quand le temps est écoulé, on reste sur l'écran : on peut encore <b>cocher ou décocher</b>, puis valider avec <b>⏭</b>. Le bouton <b>⏭</b> permet aussi de valider avant la fin du chrono.</li>
+        <li>Après chaque manche, <b>tableau des scores</b> ; après ${"<span id=\"r-n\"></span>"} manches, l'équipe en tête gagne 🏆.</li>
       </ol>
-      <div class="legend"><span>⭐ commune : 1 pt</span><span>⭐⭐ moyenne : 2 pts</span><span>⭐⭐⭐ rare : 5 pts</span><span>💣 bombe : ${BOMB_POINTS} pts</span></div>
+      <div class="legend"><span>commune : 1 pt</span><span>moyenne : 2 pts</span><span>rare : 5 pts</span><span>💣 bombe : ${BOMB_POINTS} pts</span></div>
     </div>
     <button class="primary menu-btn" id="btn-back">Retour</button>`;
   el.querySelector("#r-n").textContent = S.rounds;
@@ -134,7 +141,7 @@ function screenSetup() {
   const el = document.createElement("div");
   el.className = "screen";
   if (!S.teams.length) {
-    S.teams = [1, 2, 3, 4].map((i) => ({ name: "Équipe " + i, color: TEAM_COLORS[i - 1], score: 0 }));
+    S.teams = [1, 2, 3, 4].map((i) => ({ name: "Équipe " + i, color: TEAM_COLORS[i - 1], score: 0, bonuses: newBonuses() }));
   }
   el.innerHTML = `
     ${banner("Nouvelle partie")}
@@ -182,7 +189,7 @@ function screenSetup() {
 
 /* ---------------- tirage & tours ---------------- */
 function startGame() {
-  S.teams.slice(0, S.teamCount).forEach((t) => { t.score = 0; });
+  S.teams.slice(0, S.teamCount).forEach((t) => { t.score = 0; t.bonuses = newBonuses(); });
   S.round = 0; S.turnIndex = 0;
   buildDeck();
   nextTurn();
@@ -208,22 +215,30 @@ function buildDeck() {
   S.deck = shuffle(deck);
 }
 
-function nextTurn() {
-  const q = S.deck.shift() || shuffle(QUESTIONS)[0];
-  // 9 réponses tirées parmi les 12, affichées par ordre alphabétique (comme dans le jeu).
+// Prépare la question d'un tour : 9 réponses tirées parmi les 12, en ordre alphabétique,
+// + la bombe éventuelle. Remet le chrono à 60 s.
+function setupTurnQuestion(t, q) {
   const picked = shuffle(q.reponses).slice(0, 9);
-  const items = picked
+  t.q = q;
+  t.items = picked
     .map((r) => ({ texte: r.texte, points: r.points, selected: false }))
     .sort((a, b) => a.texte.localeCompare(b.texte, "fr", { sensitivity: "base" }));
+  t.bomb = q.bombe ? { texte: q.bombe, points: BOMB_POINTS, selected: false } : null;
+  t.timeLeft = TURN_SECONDS;
+  t.timeUp = false;
+}
+
+function nextTurn() {
+  const q = S.deck.shift() || shuffle(QUESTIONS)[0];
   S.turn = {
     teamIdx: S.turnIndex,
-    q,
-    items,
-    bomb: q.bombe ? { texte: q.bombe, points: BOMB_POINTS, selected: false } : null,
-    timeLeft: TURN_SECONDS,
-    timeUp: false,
-    over: false,
+    q: null, items: [], bomb: null,
+    phase: "bonus",          // "bonus" : la question est révélée, on choisit un bonus ; "play" : chrono lancé
+    selectedBonus: null,
+    bonus: null,             // "x2" | "plus2" | null
+    timeLeft: TURN_SECONDS, timeUp: false, over: false,
   };
+  setupTurnQuestion(S.turn, q);
   S.screen = "handoff";
   render();
 }
@@ -232,6 +247,37 @@ function computeTurnPoints(t) {
   let pts = t.items.reduce((s, it) => s + (it.selected ? it.points : 0), 0);
   if (t.bomb && t.bomb.selected) pts += t.bomb.points;
   return pts;
+}
+
+/* ---------------- bonus ---------------- */
+// Appelé quand l'équipe adverse confirme son choix dans le panneau de bonus.
+function confirmBonus() {
+  const t = S.turn, team = S.teams[t.teamIdx];
+  if (!t || t.phase !== "bonus") return;
+  const sel = t.selectedBonus;
+
+  if (sel === "change") {
+    team.bonuses.change = false;
+    t.selectedBonus = null;
+    const q = S.deck.shift() || shuffle(QUESTIONS)[0];
+    setupTurnQuestion(t, q);      // nouvelle question, chrono à 60 s, phase bonus conservée
+    beep(440, 70, 0.07);
+    render();
+    return;
+  }
+  if (sel === "x2") {
+    team.bonuses.x2 = false;
+    t.items.forEach((it) => { it.points *= 2; });
+    if (t.bomb) t.bomb.points *= 2;   // x2 s'applique aussi à la bombe (-5 → -10)
+    t.bonus = "x2";
+  } else if (sel === "plus2") {
+    team.bonuses.plus2 = false;
+    t.items.forEach((it) => { it.points += 2; });   // +2 sur chaque carte réponse, pas sur la bombe
+    t.bonus = "plus2";
+  }
+  t.phase = "play";           // lance le chrono (render → screenPlay démarre le timer)
+  t.selectedBonus = null;
+  render();
 }
 
 /* ---------------- passation ---------------- */
@@ -255,8 +301,11 @@ function screenHandoff() {
 /* ---------------- écran de jeu ---------------- */
 function screenPlay() {
   const t = S.turn, team = S.teams[t.teamIdx];
+  const isBonus = t.phase === "bonus";
   const el = document.createElement("div");
-  el.className = "screen play";
+  el.className = "screen play" + (isBonus ? " bonus-phase" : "");
+
+  const bonusTag = t.bonus ? `<span class="tag">Bonus ${t.bonus === "x2" ? "x2" : "+2"}</span>` : "";
 
   const rowsHtml = t.items.map((it, i) =>
     `<button type="button" class="ans" data-i="${i}" aria-pressed="false"><span class="txt">${esc(it.texte)}</span><span class="pts">${it.points}</span></button>`
@@ -265,6 +314,36 @@ function screenPlay() {
     ? `<button type="button" class="ans bomb" data-i="b" aria-pressed="false"><span class="bomb-ico" aria-hidden="true">💣</span><span class="txt">${esc(t.bomb.texte)}</span><span class="pts">${t.bomb.points}</span></button>`
     : "";
 
+  // Phase bonus : les 3 boutons remplacent la liste des réponses sous la question.
+  const bonusPanel = isBonus ? `
+      <div class="bonus-panel" id="bonus-panel">
+        <p class="bonus-title">Choisis un bonus pour <b>${esc(team.name)}</b></p>
+        <p class="bonus-note">un seul par question · chaque bonus une seule fois par partie</p>
+        <div class="bonus-list" role="group" aria-label="Bonus">
+          ${BONUS_DEFS.map((b) => {
+            const ok = team.bonuses[b.id];
+            const sel = t.selectedBonus === b.id;
+            return `<button type="button" class="bonus-btn${sel ? " sel" : ""}" data-b="${b.id}" aria-pressed="${sel}" ${ok ? "" : "disabled"}>
+              <span class="bonus-big">${b.label}</span>
+              <span class="bonus-name">${b.name}</span>
+              <span class="bonus-sub">${ok ? b.sub : "déjà utilisé"}</span>
+            </button>`;
+          }).join("")}
+        </div>
+      </div>` : `<div class="answers" id="answers">${rowsHtml}${bombHtml}</div>`;
+
+  let footHtml;
+  if (isBonus) {
+    const sel = t.selectedBonus;
+    const label = sel === "x2" ? "Valider x2 — lancer le chrono ▶"
+      : sel === "plus2" ? "Valider +2 — lancer le chrono ▶"
+      : sel === "change" ? "Valider change — nouvelle question ▶"
+      : "Sans bonus — lancer le chrono ▶";
+    footHtml = `<div class="play-foot stretch"><button class="primary menu-btn" id="confirm">${label}</button></div>`;
+  } else {
+    footHtml = `<div class="play-foot"><button class="next-btn" id="next" aria-label="Valider le tour" title="Valider le tour">${NEXT_SVG}</button></div>`;
+  }
+
   el.innerHTML = `
     <div class="topbar">
       <button class="home-btn" id="btn-home" aria-label="Quitter la partie">${HOME_SVG}</button>
@@ -272,18 +351,38 @@ function screenPlay() {
       <span></span>
     </div>
     <div class="board" id="board">
-      <div class="q-block"><h2 class="question">${esc(displayQuestion(t.q.question))}</h2></div>
+      <div class="q-block">
+        <h2 class="question" id="qtext">${esc(displayQuestion(t.q.question))}</h2>
+        ${bonusTag}
+      </div>
       <div class="timer-row">
         <span class="timer-num" id="timer">${Math.ceil(t.timeLeft)}</span>
         <div class="timerbar" id="timerbar"><i id="timerfill"></i></div>
       </div>
       <div class="timeup-note">⏰ Temps écoulé ! Cochez ou décochez encore, puis validez avec ⏭</div>
-      <div class="answers" id="answers">${rowsHtml}${bombHtml}</div>
+      ${bonusPanel}
     </div>
-    <div class="play-foot">
-      <button class="next-btn" id="next" aria-label="Valider le tour" title="Valider le tour">${NEXT_SVG}</button>
-    </div>`;
+    ${footHtml}`;
 
+  el.querySelector("#btn-home").onclick = () => {
+    if (window.confirm("Quitter la partie en cours ?")) { stopTimer(); S.screen = "home"; render(); }
+  };
+
+  /* ----- phase bonus : sélection d'un bonus puis confirmation ----- */
+  if (isBonus) {
+    el.querySelectorAll(".bonus-btn").forEach((b) => {
+      b.onclick = () => {
+        if (b.disabled) return;
+        t.selectedBonus = t.selectedBonus === b.dataset.b ? null : b.dataset.b;
+        beep(520, 40, 0.05);
+        render();
+      };
+    });
+    el.querySelector("#confirm").onclick = confirmBonus;
+    return el;
+  }
+
+  /* ----- phase de jeu : liste cliquable + chrono ----- */
   const answers = el.querySelector("#answers");
   const nextBtn = el.querySelector("#next");
   const timerEl = el.querySelector("#timer");
@@ -305,10 +404,6 @@ function screenPlay() {
     syncRow(btn, item);
     beep(item.selected ? 520 : 392, 45, 0.05);
   });
-
-  el.querySelector("#btn-home").onclick = () => {
-    if (window.confirm("Quitter la partie en cours ?")) { stopTimer(); S.screen = "home"; render(); }
-  };
   nextBtn.onclick = endTurn;
 
   const timeUpUi = () => {
@@ -348,7 +443,7 @@ function screenPlay() {
 /* ---------------- fin de tour ---------------- */
 function endTurn() {
   const t = S.turn;
-  if (!t || t.over) return;
+  if (!t || t.over || t.phase !== "play") return;
   t.over = true;
   stopTimer();
   t.pts = computeTurnPoints(t);
@@ -371,11 +466,13 @@ function screenResult() {
   const roundOver = nextIdx === 0;
   const last = S.round === S.rounds - 1;
   const label = !roundOver ? "Équipe suivante ▶" : last ? "Résultats finaux 🏆" : "Tableau des scores ▶";
+  const bonusTag = t.bonus ? `<span class="tag self-center">Bonus ${t.bonus === "x2" ? "x2 — bombe incluse" : "+2 — réponses seulement"}</span>` : "";
 
   const el = document.createElement("div");
   el.className = "screen";
   el.innerHTML = `
     ${banner(team.name)}
+    ${bonusTag}
     <div class="result-total ${t.pts < 0 ? "neg" : ""}">${t.pts > 0 ? "+" : ""}${t.pts} pts</div>
     <div class="board result" id="board">
       <div class="answers">${rows}</div>
@@ -396,29 +493,65 @@ function screenResult() {
 }
 
 /* ---------------- scores & fin ---------------- */
+function sortedTeams() { return S.teams.slice(0, S.teamCount).sort((a, b) => b.score - a.score); }
+
+function rankRow(t, i, final, maxPts) {
+  const medals = ["🥇", "🥈", "🥉", "4️⃣"];
+  const pct = Math.max(0, t.score) / maxPts * 100;
+  return `<div class="rank-row${i === 0 ? " leader" : ""}">
+    <span class="rank-badge">${final ? medals[i] : i + 1}</span>
+    <div class="rank-main">
+      <div class="rank-line">
+        <span class="team-dot" style="background:${t.color}"></span>
+        <span class="rank-name">${esc(t.name)}</span>
+        ${i === 0 ? `<span class="crown" aria-hidden="true">👑</span>` : ""}
+      </div>
+      <div class="rank-bar"><i style="width:${pct}%; background:${t.color}"></i></div>
+    </div>
+    <span class="rank-pts">${t.score}<small> pts</small></span>
+  </div>`;
+}
+
+function rankRows(final) {
+  const sorted = sortedTeams();
+  const maxPts = Math.max(1, ...sorted.map((t) => t.score));
+  return sorted.map((t, i) => rankRow(t, i, final, maxPts)).join("");
+}
+
 function screenScores() {
   const el = document.createElement("div");
   el.className = "screen";
   el.innerHTML = `
     ${banner("Scores")}
     <p class="center muted">Après la manche ${S.round + 1} / ${S.rounds}</p>
-    <div class="card">${scoreTable(false)}</div>
+    <div class="card rank-card">${rankRows(false)}</div>
     <button class="primary menu-btn" id="btn-next">Manche suivante ▶</button>`;
   el.querySelector("#btn-next").onclick = () => { S.round++; S.turnIndex = 0; nextTurn(); };
   return el;
 }
 
 function screenFinal() {
-  const sorted = S.teams.slice(0, S.teamCount).sort((a, b) => b.score - a.score);
+  const sorted = sortedTeams();
+  const maxPts = Math.max(1, ...sorted.map((t) => t.score));
+  // Ordre visuel du podium : 2e à gauche, 1er au centre, 3e à droite.
+  const podium = [[1, "🥈", "p2"], [0, "🥇", "p1"], [2, "🥉", "p3"]].filter(([i]) => sorted[i]).map(([i, medal, cls]) => {
+    const t = sorted[i];
+    return `<div class="pcol ${cls}">
+      <div class="pmedal">${medal}</div>
+      <div class="pname">${esc(t.name)}</div>
+      <div class="pblock" style="--c:${t.color}"><span class="n">${t.score}</span><span class="u">pts</span></div>
+    </div>`;
+  }).join("");
+
   const el = document.createElement("div");
   el.className = "screen";
   el.innerHTML = `
-    <div class="podium">
+    <div class="champ">
       <div class="cup">🏆</div>
-      <div class="winner">${esc(sorted[0].name)} remporte la partie !</div>
-      <div class="score">${plural(sorted[0].score, "point")}</div>
+      <div class="champ-name">${esc(sorted[0].name)} remporte la partie !</div>
     </div>
-    <div class="card">${scoreTable(true)}</div>
+    <div class="podium-stage">${podium}</div>
+    ${sorted.length > 3 ? `<div class="card rank-card">${rankRow(sorted[3], 3, true, maxPts)}</div>` : ""}
     <button class="primary menu-btn" id="btn-again">Rejouer</button>
     <button class="ghost menu-btn" id="btn-home">Accueil</button>`;
   el.querySelector("#btn-again").onclick = () => { S.screen = "setup"; render(); };
@@ -426,18 +559,9 @@ function screenFinal() {
   return el;
 }
 
-function scoreTable(final) {
-  const sorted = S.teams.slice(0, S.teamCount).sort((a, b) => b.score - a.score);
-  const medals = ["🥇", "🥈", "🥉", "4️⃣"];
-  return `<table class="score-table"><tbody>${sorted.map((t, i) =>
-    `<tr><td class="medal">${final ? medals[i] : ""}</td>
-      <td><span class="team-dot" style="background:${t.color}"></span>${esc(t.name)}</td>
-      <td class="pts">${plural(t.score, "point")}</td></tr>`).join("")}</tbody></table>`;
-}
-
 function saveScores() {
   const best = save.get("dn_best", null);
-  const top = S.teams.slice(0, S.teamCount).sort((a, b) => b.score - a.score)[0];
+  const top = sortedTeams()[0];
   if (!best || top.score > best.score) save.set("dn_best", { name: top.name, score: top.score });
 }
 

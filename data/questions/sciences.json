@@ -198,5 +198,205 @@
     ],
     "bombe": null,
     "difficulte": 3
+  },
+  {
+    "theme": "sciences",
+    "question": "Cite 9 poissons",
+    "reponses": [
+      { "texte": "Saumon", "points": 1 },
+      { "texte": "Thon", "points": 1 },
+      { "texte": "Truite", "points": 1 },
+      { "texte": "Cabillaud", "points": 1 },
+      { "texte": "Sardine", "points": 1 },
+      { "texte": "Requin", "points": 2 },
+      { "texte": "Maquereau", "points": 2 },
+      { "texte": "Carpe", "points": 2 },
+      { "texte": "Anguille", "points": 2 },
+      { "texte": "Raie", "points": 5 },
+      { "texte": "Espadon", "points": 5 },
+      { "texte": "Esturgeon", "points": 5 }
+    ],
+    "bombe": "Baleine",
+    "difficulte": 1
+  },
+  {
+    "theme": "sciences",
+    "question": "Cite 9 animaux qui volent",
+    "reponses": [
+      { "texte": "Aigle", "points": 1 },
+      { "texte": "Pigeon", "points": 1 },
+      { "texte": "Mouette", "points": 1 },
+      { "texte": "Papillon", "points": 1 },
+      { "texte": "Abeille", "points": 1 },
+      { "texte": "Chauve-souris", "points": 2 },
+      { "texte": "Libellule", "points": 2 },
+      { "texte": "Hirondelle", "points": 2 },
+      { "texte": "Corbeau", "points": 2 },
+      { "texte": "Vautour", "points": 5 },
+      { "texte": "Frelon", "points": 5 },
+      { "texte": "Colibri", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "sciences",
+    "question": "Cite 9 races de chiens",
+    "reponses": [
+      { "texte": "Berger allemand", "points": 1 },
+      { "texte": "Golden retriever", "points": 1 },
+      { "texte": "Labrador", "points": 1 },
+      { "texte": "Caniche", "points": 1 },
+      { "texte": "Chihuahua", "points": 1 },
+      { "texte": "Bouledogue français", "points": 2 },
+      { "texte": "Husky", "points": 2 },
+      { "texte": "Beagle", "points": 2 },
+      { "texte": "Teckel", "points": 2 },
+      { "texte": "Malinois", "points": 5 },
+      { "texte": "Bichon maltais", "points": 5 },
+      { "texte": "Terre-neuve", "points": 5 }
+    ],
+    "bombe": "Siamois",
+    "difficulte": 1
+  },
+  {
+    "theme": "sciences",
+    "question": "Cite 9 félins",
+    "reponses": [
+      { "texte": "Lion", "points": 1 },
+      { "texte": "Tigre", "points": 1 },
+      { "texte": "Guépard", "points": 1 },
+      { "texte": "Léopard", "points": 1 },
+      { "texte": "Chat", "points": 1 },
+      { "texte": "Jaguar", "points": 2 },
+      { "texte": "Panthère", "points": 2 },
+      { "texte": "Puma", "points": 2 },
+      { "texte": "Lynx", "points": 2 },
+      { "texte": "Ocelot", "points": 5 },
+      { "texte": "Serval", "points": 5 },
+      { "texte": "Caracal", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "sciences",
+    "question": "Cite 9 arbres",
+    "reponses": [
+      { "texte": "Chêne", "points": 1 },
+      { "texte": "Sapin", "points": 1 },
+      { "texte": "Pin", "points": 1 },
+      { "texte": "Bouleau", "points": 1 },
+      { "texte": "Platane", "points": 1 },
+      { "texte": "Hêtre", "points": 2 },
+      { "texte": "Peuplier", "points": 2 },
+      { "texte": "Érable", "points": 2 },
+      { "texte": "Frêne", "points": 2 },
+      { "texte": "Mélèze", "points": 5 },
+      { "texte": "Épicéa", "points": 5 },
+      { "texte": "Charme", "points": 5 }
+    ],
+    "bombe": "Bambou",
+    "difficulte": 2
+  },
+  {
+    "theme": "sciences",
+    "question": "Cite 9 roches",
+    "reponses": [
+      { "texte": "Granite", "points": 1 },
+      { "texte": "Basalte", "points": 1 },
+      { "texte": "Calcaire", "points": 1 },
+      { "texte": "Grès", "points": 1 },
+      { "texte": "Craie", "points": 1 },
+      { "texte": "Schiste", "points": 2 },
+      { "texte": "Marbre", "points": 2 },
+      { "texte": "Ardoise", "points": 2 },
+      { "texte": "Silex", "points": 2 },
+      { "texte": "Obsidienne", "points": 5 },
+      { "texte": "Ponce", "points": 5 },
+      { "texte": "Rhyolite", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "sciences",
+    "question": "Cite 9 organes du corps humain",
+    "reponses": [
+      { "texte": "Cœur", "points": 1 },
+      { "texte": "Poumon", "points": 1 },
+      { "texte": "Foie", "points": 1 },
+      { "texte": "Rein", "points": 1 },
+      { "texte": "Cerveau", "points": 1 },
+      { "texte": "Estomac", "points": 2 },
+      { "texte": "Intestin", "points": 2 },
+      { "texte": "Peau", "points": 2 },
+      { "texte": "Rate", "points": 2 },
+      { "texte": "Pancréas", "points": 5 },
+      { "texte": "Vessie", "points": 5 },
+      { "texte": "Thyroïde", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "sciences",
+    "question": "Cite 9 muscles du corps humain",
+    "reponses": [
+      { "texte": "Biceps", "points": 1 },
+      { "texte": "Triceps", "points": 1 },
+      { "texte": "Quadriceps", "points": 1 },
+      { "texte": "Abdominaux", "points": 1 },
+      { "texte": "Pectoraux", "points": 1 },
+      { "texte": "Deltoïde", "points": 2 },
+      { "texte": "Fessier", "points": 2 },
+      { "texte": "Trapèze", "points": 2 },
+      { "texte": "Ischio-jambiers", "points": 2 },
+      { "texte": "Grand dorsal", "points": 5 },
+      { "texte": "Diaphragme", "points": 5 },
+      { "texte": "Zygomatique", "points": 5 }
+    ],
+    "bombe": "Fémur",
+    "difficulte": 3
+  },
+  {
+    "theme": "sciences",
+    "question": "Cite 9 animaux de l'ère glaciaire",
+    "reponses": [
+      { "texte": "Mammouth laineux", "points": 1 },
+      { "texte": "Smilodon", "points": 1 },
+      { "texte": "Ours des cavernes", "points": 1 },
+      { "texte": "Rhinocéros laineux", "points": 1 },
+      { "texte": "Lion des cavernes", "points": 2 },
+      { "texte": "Hyène des cavernes", "points": 2 },
+      { "texte": "Mégalocéros", "points": 2 },
+      { "texte": "Bison des steppes", "points": 2 },
+      { "texte": "Loup géant", "points": 2 },
+      { "texte": "Glyptodon", "points": 5 },
+      { "texte": "Elasmotherium", "points": 5 },
+      { "texte": "Paresseux géant", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "sciences",
+    "question": "Cite 9 lunes du système solaire",
+    "reponses": [
+      { "texte": "Lune", "points": 1 },
+      { "texte": "Io", "points": 1 },
+      { "texte": "Europe", "points": 1 },
+      { "texte": "Ganymède", "points": 1 },
+      { "texte": "Callisto", "points": 2 },
+      { "texte": "Titan", "points": 2 },
+      { "texte": "Encelade", "points": 2 },
+      { "texte": "Phobos", "points": 2 },
+      { "texte": "Triton", "points": 2 },
+      { "texte": "Mimas", "points": 5 },
+      { "texte": "Charon", "points": 5 },
+      { "texte": "Déimos", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
   }
 ]

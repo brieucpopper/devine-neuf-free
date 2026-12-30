@@ -198,5 +198,205 @@
     ],
     "bombe": "Versailles",
     "difficulte": 3
+  },
+  {
+    "theme": "histoire",
+    "question": "Cite 9 inventions ou découvertes du XXe siècle",
+    "reponses": [
+      { "texte": "Avion", "points": 1 },
+      { "texte": "Télévision", "points": 1 },
+      { "texte": "Ordinateur", "points": 1 },
+      { "texte": "Internet", "points": 1 },
+      { "texte": "Pénicilline", "points": 1 },
+      { "texte": "Transistor", "points": 2 },
+      { "texte": "Laser", "points": 2 },
+      { "texte": "Satellite", "points": 2 },
+      { "texte": "Téléphone portable", "points": 2 },
+      { "texte": "Microprocesseur", "points": 5 },
+      { "texte": "Four à micro-ondes", "points": 5 },
+      { "texte": "Carte à puce", "points": 5 }
+    ],
+    "bombe": "Machine à vapeur",
+    "difficulte": 1
+  },
+  {
+    "theme": "histoire",
+    "question": "Cite 9 empereurs romains",
+    "reponses": [
+      { "texte": "Auguste", "points": 1 },
+      { "texte": "Néron", "points": 1 },
+      { "texte": "Caligula", "points": 1 },
+      { "texte": "Trajan", "points": 1 },
+      { "texte": "Hadrien", "points": 1 },
+      { "texte": "Claude", "points": 2 },
+      { "texte": "Vespasien", "points": 2 },
+      { "texte": "Titus", "points": 2 },
+      { "texte": "Marc Aurèle", "points": 2 },
+      { "texte": "Commode", "points": 5 },
+      { "texte": "Constantin", "points": 5 },
+      { "texte": "Dioclétien", "points": 5 }
+    ],
+    "bombe": "Jules César",
+    "difficulte": 1
+  },
+  {
+    "theme": "histoire",
+    "question": "Cite 9 héros de la mythologie grecque",
+    "reponses": [
+      { "texte": "Hercule", "points": 1 },
+      { "texte": "Ulysse", "points": 1 },
+      { "texte": "Achille", "points": 1 },
+      { "texte": "Thésée", "points": 1 },
+      { "texte": "Persée", "points": 1 },
+      { "texte": "Jason", "points": 2 },
+      { "texte": "Œdipe", "points": 2 },
+      { "texte": "Énée", "points": 2 },
+      { "texte": "Orphée", "points": 2 },
+      { "texte": "Antigone", "points": 5 },
+      { "texte": "Bellérophon", "points": 5 },
+      { "texte": "Atalante", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "histoire",
+    "question": "Cite 9 personnages de la Première Guerre mondiale",
+    "reponses": [
+      { "texte": "Clémenceau", "points": 1 },
+      { "texte": "Foch", "points": 1 },
+      { "texte": "Joffre", "points": 1 },
+      { "texte": "Pétain", "points": 1 },
+      { "texte": "Guillaume II", "points": 1 },
+      { "texte": "François-Ferdinand", "points": 2 },
+      { "texte": "Wilson", "points": 2 },
+      { "texte": "Nicolas II", "points": 2 },
+      { "texte": "Hindenburg", "points": 2 },
+      { "texte": "Lénine", "points": 5 },
+      { "texte": "Lloyd George", "points": 5 },
+      { "texte": "Ludendorff", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "histoire",
+    "question": "Cite 9 femmes célèbres de l'histoire de France",
+    "reponses": [
+      { "texte": "Jeanne d'Arc", "points": 1 },
+      { "texte": "Marie-Antoinette", "points": 1 },
+      { "texte": "Joséphine de Beauharnais", "points": 1 },
+      { "texte": "George Sand", "points": 1 },
+      { "texte": "Simone de Beauvoir", "points": 1 },
+      { "texte": "Catherine de Médicis", "points": 2 },
+      { "texte": "Anne de Bretagne", "points": 2 },
+      { "texte": "Aliénor d'Aquitaine", "points": 2 },
+      { "texte": "Louise Michel", "points": 2 },
+      { "texte": "Blanche de Castille", "points": 5 },
+      { "texte": "Christine de Pizan", "points": 5 },
+      { "texte": "Marguerite de Navarre", "points": 5 }
+    ],
+    "bombe": "Cléopâtre",
+    "difficulte": 2
+  },
+  {
+    "theme": "histoire",
+    "question": "Cite 9 souverains britanniques depuis 1707",
+    "reponses": [
+      { "texte": "Victoria", "points": 1 },
+      { "texte": "Élisabeth II", "points": 1 },
+      { "texte": "George VI", "points": 1 },
+      { "texte": "George III", "points": 1 },
+      { "texte": "Édouard VII", "points": 1 },
+      { "texte": "George V", "points": 2 },
+      { "texte": "George IV", "points": 2 },
+      { "texte": "Guillaume IV", "points": 2 },
+      { "texte": "George II", "points": 2 },
+      { "texte": "Anne", "points": 5 },
+      { "texte": "George Ier", "points": 5 },
+      { "texte": "Édouard VIII", "points": 5 }
+    ],
+    "bombe": "Henri VIII",
+    "difficulte": 2
+  },
+  {
+    "theme": "histoire",
+    "question": "Cite 9 personnages de la Renaissance",
+    "reponses": [
+      { "texte": "Léonard de Vinci", "points": 1 },
+      { "texte": "Michel-Ange", "points": 1 },
+      { "texte": "Raphaël", "points": 1 },
+      { "texte": "François Ier", "points": 1 },
+      { "texte": "Charles Quint", "points": 1 },
+      { "texte": "Botticelli", "points": 2 },
+      { "texte": "Machiavel", "points": 2 },
+      { "texte": "Érasme", "points": 2 },
+      { "texte": "Rabelais", "points": 2 },
+      { "texte": "Copernic", "points": 5 },
+      { "texte": "Montaigne", "points": 5 },
+      { "texte": "Dürer", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "histoire",
+    "question": "Cite 9 dieux de l'Égypte antique",
+    "reponses": [
+      { "texte": "Râ", "points": 1 },
+      { "texte": "Anubis", "points": 1 },
+      { "texte": "Osiris", "points": 1 },
+      { "texte": "Isis", "points": 1 },
+      { "texte": "Horus", "points": 1 },
+      { "texte": "Thot", "points": 2 },
+      { "texte": "Bastet", "points": 2 },
+      { "texte": "Hathor", "points": 2 },
+      { "texte": "Seth", "points": 2 },
+      { "texte": "Sekhmet", "points": 5 },
+      { "texte": "Sobek", "points": 5 },
+      { "texte": "Ptah", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "histoire",
+    "question": "Cite 9 civilisations précolombiennes",
+    "reponses": [
+      { "texte": "Mayas", "points": 1 },
+      { "texte": "Aztèques", "points": 1 },
+      { "texte": "Incas", "points": 1 },
+      { "texte": "Olmèques", "points": 1 },
+      { "texte": "Toltèques", "points": 2 },
+      { "texte": "Mixtèques", "points": 2 },
+      { "texte": "Zapotèques", "points": 2 },
+      { "texte": "Mochicas", "points": 2 },
+      { "texte": "Nazcas", "points": 2 },
+      { "texte": "Chimú", "points": 5 },
+      { "texte": "Tiwanaku", "points": 5 },
+      { "texte": "Muiscas", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "histoire",
+    "question": "Cite 9 batailles de la Première Guerre mondiale",
+    "reponses": [
+      { "texte": "Verdun", "points": 1 },
+      { "texte": "Somme", "points": 1 },
+      { "texte": "Marne", "points": 1 },
+      { "texte": "Ypres", "points": 1 },
+      { "texte": "Chemin des Dames", "points": 1 },
+      { "texte": "Gallipoli", "points": 2 },
+      { "texte": "Tannenberg", "points": 2 },
+      { "texte": "Amiens", "points": 2 },
+      { "texte": "Jutland", "points": 2 },
+      { "texte": "Caporetto", "points": 5 },
+      { "texte": "Liège", "points": 5 },
+      { "texte": "Mons", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
   }
 ]
