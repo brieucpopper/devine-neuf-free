@@ -399,5 +399,405 @@
     ],
     "bombe": null,
     "difficulte": 1
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 joueurs ayant remporté la Coupe du monde de football",
+    "reponses": [
+      { "texte": "Pelé", "points": 1 },
+      { "texte": "Maradona", "points": 1 },
+      { "texte": "Zidane", "points": 1 },
+      { "texte": "Ronaldo", "points": 1 },
+      { "texte": "Messi", "points": 1 },
+      { "texte": "Mbappé", "points": 2 },
+      { "texte": "Iniesta", "points": 2 },
+      { "texte": "Beckenbauer", "points": 2 },
+      { "texte": "Buffon", "points": 2 },
+      { "texte": "Cafu", "points": 2 },
+      { "texte": "Kempes", "points": 5 },
+      { "texte": "Garrincha", "points": 5 }
+    ],
+    "bombe": "Neymar",
+    "difficulte": 1
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 villes ayant accueilli les Jeux olympiques d'été",
+    "reponses": [
+      { "texte": "Paris", "points": 1 },
+      { "texte": "Athènes", "points": 1 },
+      { "texte": "Londres", "points": 1 },
+      { "texte": "Tokyo", "points": 1 },
+      { "texte": "Sydney", "points": 1 },
+      { "texte": "Berlin", "points": 2 },
+      { "texte": "Rome", "points": 2 },
+      { "texte": "Pékin", "points": 2 },
+      { "texte": "Barcelone", "points": 2 },
+      { "texte": "Melbourne", "points": 5 },
+      { "texte": "Helsinki", "points": 5 },
+      { "texte": "Stockholm", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 clubs ayant remporté le championnat de France de football",
+    "reponses": [
+      { "texte": "PSG", "points": 1 },
+      { "texte": "Marseille", "points": 1 },
+      { "texte": "Lyon", "points": 1 },
+      { "texte": "Saint-Étienne", "points": 1 },
+      { "texte": "Nantes", "points": 1 },
+      { "texte": "Monaco", "points": 2 },
+      { "texte": "Bordeaux", "points": 2 },
+      { "texte": "Lille", "points": 2 },
+      { "texte": "Reims", "points": 2 },
+      { "texte": "Auxerre", "points": 2 },
+      { "texte": "Sochaux", "points": 5 },
+      { "texte": "Sète", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 joueurs ayant été classés numéro 1 mondial au tennis",
+    "reponses": [
+      { "texte": "Federer", "points": 1 },
+      { "texte": "Nadal", "points": 1 },
+      { "texte": "Djokovic", "points": 1 },
+      { "texte": "Sampras", "points": 1 },
+      { "texte": "Agassi", "points": 1 },
+      { "texte": "McEnroe", "points": 2 },
+      { "texte": "Borg", "points": 2 },
+      { "texte": "Lendl", "points": 2 },
+      { "texte": "Murray", "points": 2 },
+      { "texte": "Alcaraz", "points": 2 },
+      { "texte": "Kuerten", "points": 5 },
+      { "texte": "Muster", "points": 5 }
+    ],
+    "bombe": "Boris Becker",
+    "difficulte": 3
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 clubs ayant remporté le championnat de France de rugby à XV",
+    "reponses": [
+      { "texte": "Toulouse", "points": 1 },
+      { "texte": "Stade Français", "points": 1 },
+      { "texte": "Perpignan", "points": 1 },
+      { "texte": "Biarritz", "points": 1 },
+      { "texte": "Castres", "points": 1 },
+      { "texte": "Clermont", "points": 2 },
+      { "texte": "Racing 92", "points": 2 },
+      { "texte": "Montpellier", "points": 2 },
+      { "texte": "Pau", "points": 2 },
+      { "texte": "Agen", "points": 2 },
+      { "texte": "Béziers", "points": 5 },
+      { "texte": "Lourdes", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 épreuves d'athlétisme",
+    "reponses": [
+      { "texte": "100 mètres", "points": 1 },
+      { "texte": "Marathon", "points": 1 },
+      { "texte": "Saut en hauteur", "points": 1 },
+      { "texte": "Saut à la perche", "points": 1 },
+      { "texte": "Saut en longueur", "points": 1 },
+      { "texte": "200 mètres", "points": 2 },
+      { "texte": "400 mètres", "points": 2 },
+      { "texte": "110 mètres haies", "points": 2 },
+      { "texte": "Lancer du javelot", "points": 2 },
+      { "texte": "Lancer du disque", "points": 2 },
+      { "texte": "Lancer du marteau", "points": 5 },
+      { "texte": "3 000 mètres steeple", "points": 5 }
+    ],
+    "bombe": "Natation",
+    "difficulte": 1
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 clubs de basket-ball ayant remporté l'Euroligue (ou la Coupe des clubs champions)",
+    "reponses": [
+      { "texte": "Real Madrid", "points": 1 },
+      { "texte": "Maccabi Tel-Aviv", "points": 1 },
+      { "texte": "CSKA Moscou", "points": 1 },
+      { "texte": "Panathinaïkos", "points": 1 },
+      { "texte": "Barcelone", "points": 1 },
+      { "texte": "Olympiakos", "points": 2 },
+      { "texte": "Olimpia Milan", "points": 2 },
+      { "texte": "Fenerbahçe", "points": 2 },
+      { "texte": "Anadolu Efes", "points": 2 },
+      { "texte": "Žalgiris Kaunas", "points": 2 },
+      { "texte": "Virtus Bologne", "points": 5 },
+      { "texte": "Limoges", "points": 5 }
+    ],
+    "bombe": "Lakers",
+    "difficulte": 3
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 villes ayant accueilli les Jeux olympiques d'hiver",
+    "reponses": [
+      { "texte": "Chamonix", "points": 1 },
+      { "texte": "Albertville", "points": 1 },
+      { "texte": "Grenoble", "points": 1 },
+      { "texte": "Sotchi", "points": 1 },
+      { "texte": "Vancouver", "points": 1 },
+      { "texte": "Saint-Moritz", "points": 2 },
+      { "texte": "Lake Placid", "points": 2 },
+      { "texte": "Sapporo", "points": 2 },
+      { "texte": "Nagano", "points": 2 },
+      { "texte": "Garmisch-Partenkirchen", "points": 5 },
+      { "texte": "Squaw Valley", "points": 5 },
+      { "texte": "Cortina d'Ampezzo", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 sportifs français champions olympiques",
+    "reponses": [
+      { "texte": "Teddy Riner", "points": 1 },
+      { "texte": "Marie-José Pérec", "points": 1 },
+      { "texte": "Laure Manaudou", "points": 1 },
+      { "texte": "Martin Fourcade", "points": 1 },
+      { "texte": "David Douillet", "points": 1 },
+      { "texte": "Renaud Lavillenie", "points": 2 },
+      { "texte": "Tony Estanguet", "points": 2 },
+      { "texte": "Florent Manaudou", "points": 2 },
+      { "texte": "Clarisse Agbegnenou", "points": 2 },
+      { "texte": "Alain Bernard", "points": 2 },
+      { "texte": "Guy Drut", "points": 5 },
+      { "texte": "Jean-Claude Killy", "points": 5 }
+    ],
+    "bombe": "Zinédine Zidane",
+    "difficulte": 1
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 pays ayant remporté la Coupe d'Afrique des nations",
+    "reponses": [
+      { "texte": "Égypte", "points": 1 },
+      { "texte": "Cameroun", "points": 1 },
+      { "texte": "Côte d'Ivoire", "points": 1 },
+      { "texte": "Sénégal", "points": 1 },
+      { "texte": "Algérie", "points": 1 },
+      { "texte": "Ghana", "points": 2 },
+      { "texte": "Nigeria", "points": 2 },
+      { "texte": "Tunisie", "points": 2 },
+      { "texte": "Maroc", "points": 2 },
+      { "texte": "Afrique du Sud", "points": 2 },
+      { "texte": "Zambie", "points": 5 },
+      { "texte": "Éthiopie", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 stades de football européens",
+    "reponses": [
+      { "texte": "Camp Nou", "points": 1 },
+      { "texte": "Santiago Bernabéu", "points": 1 },
+      { "texte": "Old Trafford", "points": 1 },
+      { "texte": "Anfield", "points": 1 },
+      { "texte": "Wembley", "points": 1 },
+      { "texte": "San Siro", "points": 2 },
+      { "texte": "Allianz Arena", "points": 2 },
+      { "texte": "Parc des Princes", "points": 2 },
+      { "texte": "Stade Vélodrome", "points": 2 },
+      { "texte": "Signal Iduna Park", "points": 2 },
+      { "texte": "Mestalla", "points": 5 },
+      { "texte": "Ibrox", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 équipes de la Ligue majeure de baseball (MLB)",
+    "reponses": [
+      { "texte": "Yankees", "points": 1 },
+      { "texte": "Red Sox", "points": 1 },
+      { "texte": "Dodgers", "points": 1 },
+      { "texte": "Cubs", "points": 1 },
+      { "texte": "Mets", "points": 1 },
+      { "texte": "Giants", "points": 2 },
+      { "texte": "Cardinals", "points": 2 },
+      { "texte": "Braves", "points": 2 },
+      { "texte": "Astros", "points": 2 },
+      { "texte": "Athletics", "points": 2 },
+      { "texte": "Mariners", "points": 5 },
+      { "texte": "Padres", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 pays ayant atteint la finale de la Coupe du monde de football",
+    "reponses": [
+      { "texte": "Brésil", "points": 1 },
+      { "texte": "Allemagne", "points": 1 },
+      { "texte": "Italie", "points": 1 },
+      { "texte": "Argentine", "points": 1 },
+      { "texte": "France", "points": 1 },
+      { "texte": "Angleterre", "points": 2 },
+      { "texte": "Espagne", "points": 2 },
+      { "texte": "Pays-Bas", "points": 2 },
+      { "texte": "Croatie", "points": 2 },
+      { "texte": "Uruguay", "points": 2 },
+      { "texte": "Hongrie", "points": 5 },
+      { "texte": "Suède", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 golfeurs vainqueurs d'un tournoi du Grand Chelem",
+    "reponses": [
+      { "texte": "Tiger Woods", "points": 1 },
+      { "texte": "Jack Nicklaus", "points": 1 },
+      { "texte": "Arnold Palmer", "points": 1 },
+      { "texte": "Phil Mickelson", "points": 1 },
+      { "texte": "Rory McIlroy", "points": 1 },
+      { "texte": "Gary Player", "points": 2 },
+      { "texte": "Tom Watson", "points": 2 },
+      { "texte": "Seve Ballesteros", "points": 2 },
+      { "texte": "Nick Faldo", "points": 2 },
+      { "texte": "Dustin Johnson", "points": 2 },
+      { "texte": "Bobby Jones", "points": 5 },
+      { "texte": "Greg Norman", "points": 5 }
+    ],
+    "bombe": "Michael Jordan",
+    "difficulte": 2
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 handballeurs français célèbres",
+    "reponses": [
+      { "texte": "Nikola Karabatic", "points": 1 },
+      { "texte": "Thierry Omeyer", "points": 1 },
+      { "texte": "Luc Abalo", "points": 1 },
+      { "texte": "Michaël Guigou", "points": 1 },
+      { "texte": "Daniel Narcisse", "points": 1 },
+      { "texte": "Cédric Sorhaindo", "points": 2 },
+      { "texte": "Valentin Porte", "points": 2 },
+      { "texte": "Dika Mem", "points": 2 },
+      { "texte": "Nedim Remili", "points": 2 },
+      { "texte": "Luka Karabatic", "points": 2 },
+      { "texte": "Bertrand Gille", "points": 5 },
+      { "texte": "Jackson Richardson", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 courses cyclistes d'un jour (classiques)",
+    "reponses": [
+      { "texte": "Paris-Roubaix", "points": 1 },
+      { "texte": "Milan-San Remo", "points": 1 },
+      { "texte": "Tour des Flandres", "points": 1 },
+      { "texte": "Liège-Bastogne-Liège", "points": 1 },
+      { "texte": "Tour de Lombardie", "points": 1 },
+      { "texte": "Amstel Gold Race", "points": 2 },
+      { "texte": "Flèche wallonne", "points": 2 },
+      { "texte": "Gand-Wevelgem", "points": 2 },
+      { "texte": "Paris-Tours", "points": 2 },
+      { "texte": "Strade Bianche", "points": 2 },
+      { "texte": "Tour de San Sebastián", "points": 5 },
+      { "texte": "Bretagne Classic", "points": 5 }
+    ],
+    "bombe": "Tour de France",
+    "difficulte": 3
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 champions du monde de boxe",
+    "reponses": [
+      { "texte": "Mohamed Ali", "points": 1 },
+      { "texte": "Mike Tyson", "points": 1 },
+      { "texte": "Floyd Mayweather", "points": 1 },
+      { "texte": "Manny Pacquiao", "points": 1 },
+      { "texte": "George Foreman", "points": 1 },
+      { "texte": "Joe Frazier", "points": 2 },
+      { "texte": "Sugar Ray Leonard", "points": 2 },
+      { "texte": "Roberto Durán", "points": 2 },
+      { "texte": "Evander Holyfield", "points": 2 },
+      { "texte": "Lennox Lewis", "points": 2 },
+      { "texte": "Marvin Hagler", "points": 5 },
+      { "texte": "Thomas Hearns", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 disciplines équestres",
+    "reponses": [
+      { "texte": "Saut d'obstacles", "points": 1 },
+      { "texte": "Dressage", "points": 1 },
+      { "texte": "Concours complet", "points": 1 },
+      { "texte": "Polo", "points": 1 },
+      { "texte": "Attelage", "points": 1 },
+      { "texte": "Endurance", "points": 2 },
+      { "texte": "Voltige", "points": 2 },
+      { "texte": "Horse-ball", "points": 2 },
+      { "texte": "Reining", "points": 2 },
+      { "texte": "Working equitation", "points": 2 },
+      { "texte": "TREC", "points": 5 },
+      { "texte": "Doma vaquera", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 nageurs français célèbres",
+    "reponses": [
+      { "texte": "Laure Manaudou", "points": 1 },
+      { "texte": "Florent Manaudou", "points": 1 },
+      { "texte": "Alain Bernard", "points": 1 },
+      { "texte": "Léon Marchand", "points": 1 },
+      { "texte": "Camille Lacourt", "points": 1 },
+      { "texte": "Yannick Agnel", "points": 2 },
+      { "texte": "Camille Muffat", "points": 2 },
+      { "texte": "Frédérick Bousquet", "points": 2 },
+      { "texte": "Amaury Leveaux", "points": 2 },
+      { "texte": "Marie Wattel", "points": 2 },
+      { "texte": "Jérémy Stravius", "points": 5 },
+      { "texte": "Charlotte Bonnet", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 nations ayant remporté le tournoi olympique de football masculin",
+    "reponses": [
+      { "texte": "France", "points": 1 },
+      { "texte": "Brésil", "points": 1 },
+      { "texte": "Argentine", "points": 1 },
+      { "texte": "Espagne", "points": 1 },
+      { "texte": "Italie", "points": 1 },
+      { "texte": "Uruguay", "points": 2 },
+      { "texte": "Hongrie", "points": 2 },
+      { "texte": "Allemagne de l'Est", "points": 2 },
+      { "texte": "Yougoslavie", "points": 2 },
+      { "texte": "Mexique", "points": 2 },
+      { "texte": "Nigéria", "points": 5 },
+      { "texte": "Cameroun", "points": 5 }
+    ],
+    "bombe": "Pays-Bas",
+    "difficulte": 3
   }
 ]

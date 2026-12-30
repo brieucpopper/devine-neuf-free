@@ -399,5 +399,405 @@
     ],
     "bombe": null,
     "difficulte": 3
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 princesses des films de Disney",
+    "reponses": [
+      { "texte": "Blanche-Neige", "points": 1 },
+      { "texte": "Cendrillon", "points": 1 },
+      { "texte": "Aurore", "points": 1 },
+      { "texte": "Ariel", "points": 1 },
+      { "texte": "Belle", "points": 1 },
+      { "texte": "Jasmine", "points": 2 },
+      { "texte": "Pocahontas", "points": 2 },
+      { "texte": "Mulan", "points": 2 },
+      { "texte": "Raiponce", "points": 2 },
+      { "texte": "Tiana", "points": 2 },
+      { "texte": "Mérida", "points": 5 },
+      { "texte": "Vaiana", "points": 5 }
+    ],
+    "bombe": "Fiona",
+    "difficulte": 1
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 personnages de la série Les Simpson",
+    "reponses": [
+      { "texte": "Homer Simpson", "points": 1 },
+      { "texte": "Marge Simpson", "points": 1 },
+      { "texte": "Bart Simpson", "points": 1 },
+      { "texte": "Lisa Simpson", "points": 1 },
+      { "texte": "Maggie Simpson", "points": 1 },
+      { "texte": "Ned Flanders", "points": 2 },
+      { "texte": "Moe Szyslak", "points": 2 },
+      { "texte": "Milhouse", "points": 2 },
+      { "texte": "Krusty le clown", "points": 2 },
+      { "texte": "Apu", "points": 2 },
+      { "texte": "Abraham Simpson", "points": 5 },
+      { "texte": "Barney Gumble", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 personnages de la saga Star Wars",
+    "reponses": [
+      { "texte": "Luke Skywalker", "points": 1 },
+      { "texte": "Dark Vador", "points": 1 },
+      { "texte": "Princesse Leia", "points": 1 },
+      { "texte": "Han Solo", "points": 1 },
+      { "texte": "Yoda", "points": 1 },
+      { "texte": "Chewbacca", "points": 2 },
+      { "texte": "Obi-Wan Kenobi", "points": 2 },
+      { "texte": "R2-D2", "points": 2 },
+      { "texte": "C-3PO", "points": 2 },
+      { "texte": "Palpatine", "points": 2 },
+      { "texte": "Qui-Gon Jinn", "points": 5 },
+      { "texte": "Mace Windu", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 personnages de la série Friends",
+    "reponses": [
+      { "texte": "Rachel Green", "points": 1 },
+      { "texte": "Ross Geller", "points": 1 },
+      { "texte": "Monica Geller", "points": 1 },
+      { "texte": "Chandler Bing", "points": 1 },
+      { "texte": "Joey Tribbiani", "points": 1 },
+      { "texte": "Phoebe Buffay", "points": 2 },
+      { "texte": "Gunther", "points": 2 },
+      { "texte": "Janice", "points": 2 },
+      { "texte": "Mike Hannigan", "points": 2 },
+      { "texte": "Richard Burke", "points": 2 },
+      { "texte": "Carol Willick", "points": 5 },
+      { "texte": "Judy Geller", "points": 5 }
+    ],
+    "bombe": "Barney Stinson",
+    "difficulte": 1
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 méchants des films de Disney",
+    "reponses": [
+      { "texte": "Maléfique", "points": 1 },
+      { "texte": "Jafar", "points": 1 },
+      { "texte": "Scar", "points": 1 },
+      { "texte": "Cruella", "points": 1 },
+      { "texte": "Ursula", "points": 1 },
+      { "texte": "Capitaine Crochet", "points": 2 },
+      { "texte": "Hadès", "points": 2 },
+      { "texte": "Gaston", "points": 2 },
+      { "texte": "La Méchante Reine", "points": 2 },
+      { "texte": "Mère Gothel", "points": 5 },
+      { "texte": "Docteur Facilier", "points": 5 },
+      { "texte": "Shan Yu", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 séries télévisées américaines",
+    "reponses": [
+      { "texte": "Friends", "points": 1 },
+      { "texte": "Game of Thrones", "points": 1 },
+      { "texte": "Breaking Bad", "points": 1 },
+      { "texte": "The Big Bang Theory", "points": 1 },
+      { "texte": "Stranger Things", "points": 1 },
+      { "texte": "Grey's Anatomy", "points": 2 },
+      { "texte": "The Walking Dead", "points": 2 },
+      { "texte": "Desperate Housewives", "points": 2 },
+      { "texte": "Lost", "points": 2 },
+      { "texte": "How I Met Your Mother", "points": 2 },
+      { "texte": "Mad Men", "points": 5 },
+      { "texte": "Dexter", "points": 5 }
+    ],
+    "bombe": "Downton Abbey",
+    "difficulte": 1
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 films réalisés par Ridley Scott",
+    "reponses": [
+      { "texte": "Gladiator", "points": 1 },
+      { "texte": "Alien", "points": 1 },
+      { "texte": "Blade Runner", "points": 1 },
+      { "texte": "Thelma et Louise", "points": 1 },
+      { "texte": "Seul sur Mars", "points": 2 },
+      { "texte": "Prometheus", "points": 2 },
+      { "texte": "American Gangster", "points": 2 },
+      { "texte": "Kingdom of Heaven", "points": 2 },
+      { "texte": "Hannibal", "points": 2 },
+      { "texte": "La Chute du faucon noir", "points": 5 },
+      { "texte": "Napoléon", "points": 5 },
+      { "texte": "Robin des Bois", "points": 5 }
+    ],
+    "bombe": "Titanic",
+    "difficulte": 2
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 personnages de la série Game of Thrones",
+    "reponses": [
+      { "texte": "Jon Snow", "points": 1 },
+      { "texte": "Daenerys Targaryen", "points": 1 },
+      { "texte": "Tyrion Lannister", "points": 1 },
+      { "texte": "Cersei Lannister", "points": 1 },
+      { "texte": "Arya Stark", "points": 1 },
+      { "texte": "Sansa Stark", "points": 2 },
+      { "texte": "Jaime Lannister", "points": 2 },
+      { "texte": "Joffrey Baratheon", "points": 2 },
+      { "texte": "Sandor Clegane", "points": 2 },
+      { "texte": "Ned Stark", "points": 5 },
+      { "texte": "Samwell Tarly", "points": 5 },
+      { "texte": "Mélisandre", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 films réalisés par Tim Burton",
+    "reponses": [
+      { "texte": "Beetlejuice", "points": 1 },
+      { "texte": "Edward aux mains d'argent", "points": 1 },
+      { "texte": "Batman", "points": 1 },
+      { "texte": "Charlie et la Chocolaterie", "points": 1 },
+      { "texte": "Alice au pays des merveilles", "points": 1 },
+      { "texte": "Sleepy Hollow", "points": 2 },
+      { "texte": "Big Fish", "points": 2 },
+      { "texte": "Mars Attacks!", "points": 2 },
+      { "texte": "Sweeney Todd", "points": 2 },
+      { "texte": "Frankenweenie", "points": 5 },
+      { "texte": "Ed Wood", "points": 5 },
+      { "texte": "Big Eyes", "points": 5 }
+    ],
+    "bombe": "L'Étrange Noël de monsieur Jack",
+    "difficulte": 2
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 films du Marvel Cinematic Universe (MCU)",
+    "reponses": [
+      { "texte": "Iron Man", "points": 1 },
+      { "texte": "Avengers", "points": 1 },
+      { "texte": "Thor", "points": 1 },
+      { "texte": "Captain America", "points": 1 },
+      { "texte": "Black Panther", "points": 1 },
+      { "texte": "Les Gardiens de la Galaxie", "points": 2 },
+      { "texte": "Doctor Strange", "points": 2 },
+      { "texte": "Ant-Man", "points": 2 },
+      { "texte": "Captain Marvel", "points": 2 },
+      { "texte": "Thor : Ragnarok", "points": 2 },
+      { "texte": "Les Éternels", "points": 5 },
+      { "texte": "Shang-Chi", "points": 5 }
+    ],
+    "bombe": "The Dark Knight",
+    "difficulte": 2
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 acteurs de la saga Fast and Furious",
+    "reponses": [
+      { "texte": "Vin Diesel", "points": 1 },
+      { "texte": "Paul Walker", "points": 1 },
+      { "texte": "Dwayne Johnson", "points": 1 },
+      { "texte": "Jason Statham", "points": 1 },
+      { "texte": "Michelle Rodriguez", "points": 1 },
+      { "texte": "Jordana Brewster", "points": 2 },
+      { "texte": "Tyrese Gibson", "points": 2 },
+      { "texte": "Ludacris", "points": 2 },
+      { "texte": "Sung Kang", "points": 2 },
+      { "texte": "Charlize Theron", "points": 2 },
+      { "texte": "Helen Mirren", "points": 5 },
+      { "texte": "Kurt Russell", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 films de science-fiction culte",
+    "reponses": [
+      { "texte": "Star Wars", "points": 1 },
+      { "texte": "Matrix", "points": 1 },
+      { "texte": "Retour vers le futur", "points": 1 },
+      { "texte": "E.T. l'extra-terrestre", "points": 1 },
+      { "texte": "Avatar", "points": 1 },
+      { "texte": "2001, l'Odyssée de l'espace", "points": 2 },
+      { "texte": "Terminator", "points": 2 },
+      { "texte": "Premier Contact", "points": 2 },
+      { "texte": "Inception", "points": 2 },
+      { "texte": "Interstellar", "points": 2 },
+      { "texte": "Soleil vert", "points": 5 },
+      { "texte": "Brazil", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 films dans lesquels joue Louis de Funès",
+    "reponses": [
+      { "texte": "La Grande Vadrouille", "points": 1 },
+      { "texte": "Le Gendarme de Saint-Tropez", "points": 1 },
+      { "texte": "La Folie des grandeurs", "points": 1 },
+      { "texte": "Les Aventures de Rabbi Jacob", "points": 1 },
+      { "texte": "Fantômas", "points": 1 },
+      { "texte": "L'Aile ou la Cuisse", "points": 2 },
+      { "texte": "Les Grandes Vacances", "points": 2 },
+      { "texte": "Le Corniaud", "points": 2 },
+      { "texte": "Oscar", "points": 2 },
+      { "texte": "La Soupe aux choux", "points": 2 },
+      { "texte": "Hibernatus", "points": 5 },
+      { "texte": "Ni vu, ni connu", "points": 5 }
+    ],
+    "bombe": "Les Bronzés",
+    "difficulte": 2
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 séries animées japonaises (anime)",
+    "reponses": [
+      { "texte": "Pokémon", "points": 1 },
+      { "texte": "Naruto", "points": 1 },
+      { "texte": "Dragon Ball Z", "points": 1 },
+      { "texte": "One Piece", "points": 1 },
+      { "texte": "Goldorak", "points": 1 },
+      { "texte": "Les Chevaliers du Zodiaque", "points": 2 },
+      { "texte": "Sailor Moon", "points": 2 },
+      { "texte": "Nicky Larson", "points": 2 },
+      { "texte": "Albator", "points": 2 },
+      { "texte": "L'Attaque des Titans", "points": 2 },
+      { "texte": "Fullmetal Alchemist", "points": 5 },
+      { "texte": "Astro, le petit robot", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 films ayant remporté la Palme d'Or",
+    "reponses": [
+      { "texte": "Parasite", "points": 1 },
+      { "texte": "Pulp Fiction", "points": 1 },
+      { "texte": "Amour", "points": 1 },
+      { "texte": "La Vie d'Adèle", "points": 1 },
+      { "texte": "Titane", "points": 1 },
+      { "texte": "Le Pianiste", "points": 2 },
+      { "texte": "Taxi Driver", "points": 2 },
+      { "texte": "Apocalypse Now", "points": 2 },
+      { "texte": "La Leçon de piano", "points": 2 },
+      { "texte": "Dancer in the Dark", "points": 2 },
+      { "texte": "Entre les murs", "points": 5 },
+      { "texte": "Le Ruban blanc", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 films réalisés par Stanley Kubrick",
+    "reponses": [
+      { "texte": "Shining", "points": 1 },
+      { "texte": "2001, l'Odyssée de l'espace", "points": 1 },
+      { "texte": "Orange mécanique", "points": 1 },
+      { "texte": "Full Metal Jacket", "points": 1 },
+      { "texte": "Eyes Wide Shut", "points": 1 },
+      { "texte": "Docteur Folamour", "points": 2 },
+      { "texte": "Barry Lyndon", "points": 2 },
+      { "texte": "Spartacus", "points": 2 },
+      { "texte": "Lolita", "points": 2 },
+      { "texte": "Les Sentiers de la gloire", "points": 2 },
+      { "texte": "Killer's Kiss", "points": 5 },
+      { "texte": "L'Ultime Razzia", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 acteurs ayant remporté l'Oscar du meilleur acteur dans un second rôle",
+    "reponses": [
+      { "texte": "Brad Pitt", "points": 1 },
+      { "texte": "Robert De Niro", "points": 1 },
+      { "texte": "Heath Ledger", "points": 1 },
+      { "texte": "Jared Leto", "points": 1 },
+      { "texte": "Morgan Freeman", "points": 1 },
+      { "texte": "Christoph Waltz", "points": 2 },
+      { "texte": "Robin Williams", "points": 2 },
+      { "texte": "Kevin Spacey", "points": 2 },
+      { "texte": "Sean Connery", "points": 2 },
+      { "texte": "George Clooney", "points": 2 },
+      { "texte": "Cuba Gooding Jr.", "points": 5 },
+      { "texte": "Denzel Washington", "points": 5 }
+    ],
+    "bombe": "Tom Hanks",
+    "difficulte": 3
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 films d'horreur culte",
+    "reponses": [
+      { "texte": "L'Exorciste", "points": 1 },
+      { "texte": "Halloween", "points": 1 },
+      { "texte": "Scream", "points": 1 },
+      { "texte": "Vendredi 13", "points": 1 },
+      { "texte": "Ça", "points": 1 },
+      { "texte": "Les Griffes de la nuit", "points": 2 },
+      { "texte": "Massacre à la tronçonneuse", "points": 2 },
+      { "texte": "Le Cercle", "points": 2 },
+      { "texte": "Conjuring", "points": 2 },
+      { "texte": "Poltergeist", "points": 2 },
+      { "texte": "Nosferatu", "points": 5 },
+      { "texte": "Hérédité", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 réalisateurs français de cinéma",
+    "reponses": [
+      { "texte": "Luc Besson", "points": 1 },
+      { "texte": "François Truffaut", "points": 1 },
+      { "texte": "Jean-Luc Godard", "points": 1 },
+      { "texte": "Claude Lelouch", "points": 1 },
+      { "texte": "Jean-Pierre Jeunet", "points": 1 },
+      { "texte": "Michel Hazanavicius", "points": 2 },
+      { "texte": "Jacques Audiard", "points": 2 },
+      { "texte": "Mathieu Kassovitz", "points": 2 },
+      { "texte": "Agnès Varda", "points": 2 },
+      { "texte": "Cédric Klapisch", "points": 2 },
+      { "texte": "Bertrand Blier", "points": 5 },
+      { "texte": "Éric Rohmer", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "cinema",
+    "question": "Cite 9 films réalisés par David Fincher",
+    "reponses": [
+      { "texte": "Fight Club", "points": 1 },
+      { "texte": "Seven", "points": 1 },
+      { "texte": "Gone Girl", "points": 1 },
+      { "texte": "The Social Network", "points": 1 },
+      { "texte": "Zodiac", "points": 2 },
+      { "texte": "Panic Room", "points": 2 },
+      { "texte": "L'Étrange Histoire de Benjamin Button", "points": 2 },
+      { "texte": "Millénium", "points": 2 },
+      { "texte": "The Game", "points": 2 },
+      { "texte": "Alien 3", "points": 5 },
+      { "texte": "Mank", "points": 5 },
+      { "texte": "The Killer", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
   }
 ]

@@ -398,5 +398,405 @@
     ],
     "bombe": null,
     "difficulte": 2
+  },
+  {
+    "theme": "musique",
+    "question": "Cite 9 instruments de musique à clavier",
+    "reponses": [
+      { "texte": "Piano", "points": 1 },
+      { "texte": "Orgue", "points": 1 },
+      { "texte": "Accordéon", "points": 1 },
+      { "texte": "Synthétiseur", "points": 1 },
+      { "texte": "Clavecin", "points": 2 },
+      { "texte": "Harmonium", "points": 2 },
+      { "texte": "Piano électrique", "points": 2 },
+      { "texte": "Orgue électronique", "points": 2 },
+      { "texte": "Virginal", "points": 2 },
+      { "texte": "Célesta", "points": 5 },
+      { "texte": "Clavicorde", "points": 5 },
+      { "texte": "Épinette", "points": 5 }
+    ],
+    "bombe": "Violon",
+    "difficulte": 2
+  },
+  {
+    "theme": "musique",
+    "question": "Cite 9 chanteuses françaises célèbres",
+    "reponses": [
+      { "texte": "Édith Piaf", "points": 1 },
+      { "texte": "Françoise Hardy", "points": 1 },
+      { "texte": "France Gall", "points": 1 },
+      { "texte": "Sheila", "points": 1 },
+      { "texte": "Barbara", "points": 2 },
+      { "texte": "Juliette Gréco", "points": 2 },
+      { "texte": "Zazie", "points": 2 },
+      { "texte": "Vanessa Paradis", "points": 2 },
+      { "texte": "Sylvie Vartan", "points": 2 },
+      { "texte": "Catherine Ringer", "points": 5 },
+      { "texte": "Anne Sylvestre", "points": 5 },
+      { "texte": "Véronique Sanson", "points": 5 }
+    ],
+    "bombe": "Céline Dion",
+    "difficulte": 1
+  },
+  {
+    "theme": "musique",
+    "question": "Cite 9 artistes de reggae célèbres",
+    "reponses": [
+      { "texte": "Bob Marley", "points": 1 },
+      { "texte": "Peter Tosh", "points": 1 },
+      { "texte": "Jimmy Cliff", "points": 1 },
+      { "texte": "Alpha Blondy", "points": 1 },
+      { "texte": "Tiken Jah Fakoly", "points": 2 },
+      { "texte": "Buju Banton", "points": 2 },
+      { "texte": "Shaggy", "points": 2 },
+      { "texte": "Sean Paul", "points": 2 },
+      { "texte": "Damian Marley", "points": 2 },
+      { "texte": "Burning Spear", "points": 5 },
+      { "texte": "Toots Hibbert", "points": 5 },
+      { "texte": "Gregory Isaacs", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "musique",
+    "question": "Cite 9 chansons de Johnny Hallyday",
+    "reponses": [
+      { "texte": "Allumer le feu", "points": 1 },
+      { "texte": "Que je t'aime", "points": 1 },
+      { "texte": "Marie", "points": 1 },
+      { "texte": "Je te promets", "points": 1 },
+      { "texte": "Laura", "points": 2 },
+      { "texte": "Quelque chose de Tennessee", "points": 2 },
+      { "texte": "Retiens la nuit", "points": 2 },
+      { "texte": "Noël interdit", "points": 2 },
+      { "texte": "La Musique que j'aime", "points": 2 },
+      { "texte": "Requiem pour un fou", "points": 5 },
+      { "texte": "Ma gueule", "points": 5 },
+      { "texte": "Vivre pour le meilleur", "points": 5 }
+    ],
+    "bombe": "La Bohème",
+    "difficulte": 2
+  },
+  {
+    "theme": "musique",
+    "question": "Citez 9 compositeurs italiens de musique classique",
+    "reponses": [
+      { "texte": "Verdi", "points": 1 },
+      { "texte": "Rossini", "points": 1 },
+      { "texte": "Puccini", "points": 1 },
+      { "texte": "Vivaldi", "points": 1 },
+      { "texte": "Corelli", "points": 2 },
+      { "texte": "Scarlatti", "points": 2 },
+      { "texte": "Monteverdi", "points": 2 },
+      { "texte": "Paganini", "points": 2 },
+      { "texte": "Bellini", "points": 2 },
+      { "texte": "Donizetti", "points": 5 },
+      { "texte": "Leoncavallo", "points": 5 },
+      { "texte": "Mascagni", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "musique",
+    "question": "Cite 9 chansons de Claude François",
+    "reponses": [
+      { "texte": "Alexandrie Alexandra", "points": 1 },
+      { "texte": "Comme d'habitude", "points": 1 },
+      { "texte": "Belles belles belles", "points": 1 },
+      { "texte": "Le lundi au soleil", "points": 1 },
+      { "texte": "Magnolias for ever", "points": 2 },
+      { "texte": "Cette année-là", "points": 2 },
+      { "texte": "Le téléphone pleure", "points": 2 },
+      { "texte": "Je vais à Rio", "points": 2 },
+      { "texte": "17 ans", "points": 2 },
+      { "texte": "Reste", "points": 5 },
+      { "texte": "Chanson populaire", "points": 5 },
+      { "texte": "La ferme du bonheur", "points": 5 }
+    ],
+    "bombe": "L'Été indien",
+    "difficulte": 2
+  },
+  {
+    "theme": "musique",
+    "question": "Citez 9 ténors d'opéra célèbres",
+    "reponses": [
+      { "texte": "Pavarotti", "points": 1 },
+      { "texte": "Caruso", "points": 1 },
+      { "texte": "Placido Domingo", "points": 1 },
+      { "texte": "José Carreras", "points": 1 },
+      { "texte": "Andrea Bocelli", "points": 2 },
+      { "texte": "Roberto Alagna", "points": 2 },
+      { "texte": "Jonas Kaufmann", "points": 2 },
+      { "texte": "Mario Lanza", "points": 2 },
+      { "texte": "Beniamino Gigli", "points": 2 },
+      { "texte": "Alfredo Kraus", "points": 5 },
+      { "texte": "Juan Diego Flórez", "points": 5 },
+      { "texte": "Rolando Villazón", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "musique",
+    "question": "Cite 9 genres de musique électronique",
+    "reponses": [
+      { "texte": "Techno", "points": 1 },
+      { "texte": "House", "points": 1 },
+      { "texte": "Trance", "points": 1 },
+      { "texte": "Dubstep", "points": 1 },
+      { "texte": "Drum and bass", "points": 2 },
+      { "texte": "Electro", "points": 2 },
+      { "texte": "Ambient", "points": 2 },
+      { "texte": "Hardcore", "points": 2 },
+      { "texte": "Garage", "points": 2 },
+      { "texte": "Breakbeat", "points": 5 },
+      { "texte": "Minimal", "points": 5 },
+      { "texte": "Synthwave", "points": 5 }
+    ],
+    "bombe": "Jazz",
+    "difficulte": 1
+  },
+  {
+    "theme": "musique",
+    "question": "Cite 9 chansons de Charles Aznavour",
+    "reponses": [
+      { "texte": "La Bohème", "points": 1 },
+      { "texte": "Emmenez-moi", "points": 1 },
+      { "texte": "Hier encore", "points": 1 },
+      { "texte": "She", "points": 1 },
+      { "texte": "For me formidable", "points": 2 },
+      { "texte": "Les Comédiens", "points": 2 },
+      { "texte": "Que c'est triste Venise", "points": 2 },
+      { "texte": "Je m'voyais déjà", "points": 2 },
+      { "texte": "La Mamma", "points": 2 },
+      { "texte": "Mourir d'aimer", "points": 5 },
+      { "texte": "Il faut savoir", "points": 5 },
+      { "texte": "Les plaisirs démodés", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "musique",
+    "question": "Cite 9 boys bands ou girls bands célèbres",
+    "reponses": [
+      { "texte": "Spice Girls", "points": 1 },
+      { "texte": "One Direction", "points": 1 },
+      { "texte": "Backstreet Boys", "points": 1 },
+      { "texte": "BTS", "points": 1 },
+      { "texte": "Destiny's Child", "points": 1 },
+      { "texte": "NSYNC", "points": 2 },
+      { "texte": "Little Mix", "points": 2 },
+      { "texte": "New Kids on the Block", "points": 2 },
+      { "texte": "Fifth Harmony", "points": 2 },
+      { "texte": "Pussycat Dolls", "points": 2 },
+      { "texte": "Take That", "points": 5 },
+      { "texte": "Boyzone", "points": 5 }
+    ],
+    "bombe": "Queen",
+    "difficulte": 1
+  },
+  {
+    "theme": "musique",
+    "question": "Citez 9 compositeurs russes de musique classique",
+    "reponses": [
+      { "texte": "Tchaïkovski", "points": 1 },
+      { "texte": "Rachmaninov", "points": 1 },
+      { "texte": "Stravinsky", "points": 1 },
+      { "texte": "Chostakovitch", "points": 1 },
+      { "texte": "Prokofiev", "points": 2 },
+      { "texte": "Moussorgski", "points": 2 },
+      { "texte": "Rimski-Korsakov", "points": 2 },
+      { "texte": "Borodine", "points": 2 },
+      { "texte": "Balakirev", "points": 2 },
+      { "texte": "Glinka", "points": 5 },
+      { "texte": "Scriabine", "points": 5 },
+      { "texte": "Khatchatourian", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "musique",
+    "question": "Cite 9 artistes du label Motown",
+    "reponses": [
+      { "texte": "Stevie Wonder", "points": 1 },
+      { "texte": "Diana Ross", "points": 1 },
+      { "texte": "Marvin Gaye", "points": 1 },
+      { "texte": "The Jackson 5", "points": 1 },
+      { "texte": "The Temptations", "points": 2 },
+      { "texte": "The Supremes", "points": 2 },
+      { "texte": "Lionel Richie", "points": 2 },
+      { "texte": "Smokey Robinson", "points": 2 },
+      { "texte": "Commodores", "points": 2 },
+      { "texte": "Four Tops", "points": 5 },
+      { "texte": "Gladys Knight", "points": 5 },
+      { "texte": "Martha Reeves", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "musique",
+    "question": "Cite 9 chansons de Michael Jackson",
+    "reponses": [
+      { "texte": "Billie Jean", "points": 1 },
+      { "texte": "Thriller", "points": 1 },
+      { "texte": "Beat It", "points": 1 },
+      { "texte": "Smooth Criminal", "points": 1 },
+      { "texte": "Black or White", "points": 1 },
+      { "texte": "Bad", "points": 2 },
+      { "texte": "Remember the Time", "points": 2 },
+      { "texte": "They Don't Care About Us", "points": 2 },
+      { "texte": "The Way You Make Me Feel", "points": 2 },
+      { "texte": "Man in the Mirror", "points": 2 },
+      { "texte": "Rock with You", "points": 5 },
+      { "texte": "Don't Stop 'Til You Get Enough", "points": 5 }
+    ],
+    "bombe": "Purple Rain",
+    "difficulte": 1
+  },
+  {
+    "theme": "musique",
+    "question": "Cite 9 chanteurs ou groupes de metal célèbres",
+    "reponses": [
+      { "texte": "Metallica", "points": 1 },
+      { "texte": "Iron Maiden", "points": 1 },
+      { "texte": "Black Sabbath", "points": 1 },
+      { "texte": "Slipknot", "points": 1 },
+      { "texte": "Slayer", "points": 2 },
+      { "texte": "Judas Priest", "points": 2 },
+      { "texte": "Megadeth", "points": 2 },
+      { "texte": "System of a Down", "points": 2 },
+      { "texte": "Pantera", "points": 2 },
+      { "texte": "Motörhead", "points": 5 },
+      { "texte": "Avenged Sevenfold", "points": 5 },
+      { "texte": "Rammstein", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "musique",
+    "question": "Cite 9 chansons de Michel Sardou",
+    "reponses": [
+      { "texte": "Les Lacs du Connemara", "points": 1 },
+      { "texte": "La Maladie d'amour", "points": 1 },
+      { "texte": "Je vais t'aimer", "points": 1 },
+      { "texte": "En chantant", "points": 1 },
+      { "texte": "Je viens du Sud", "points": 2 },
+      { "texte": "Les Ricains", "points": 2 },
+      { "texte": "La Java de Broadway", "points": 2 },
+      { "texte": "Le France", "points": 2 },
+      { "texte": "Il était là", "points": 2 },
+      { "texte": "Musica", "points": 5 },
+      { "texte": "Salut", "points": 5 },
+      { "texte": "Les bals populaires", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "musique",
+    "question": "Citez 9 chanteurs, chanteuses ou groupes québécois célèbres",
+    "reponses": [
+      { "texte": "Céline Dion", "points": 1 },
+      { "texte": "Garou", "points": 1 },
+      { "texte": "Félix Leclerc", "points": 1 },
+      { "texte": "Ginette Reno", "points": 1 },
+      { "texte": "Les Cowboys Fringants", "points": 1 },
+      { "texte": "Gilles Vigneault", "points": 2 },
+      { "texte": "Robert Charlebois", "points": 2 },
+      { "texte": "Beau Dommage", "points": 2 },
+      { "texte": "Paul Piché", "points": 2 },
+      { "texte": "Jean Leloup", "points": 5 },
+      { "texte": "Pierre Lapointe", "points": 5 },
+      { "texte": "Marie-Mai", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "musique",
+    "question": "Cite 9 chanteurs ou chanteuses de country célèbres",
+    "reponses": [
+      { "texte": "Johnny Cash", "points": 1 },
+      { "texte": "Dolly Parton", "points": 1 },
+      { "texte": "Willie Nelson", "points": 1 },
+      { "texte": "Kenny Rogers", "points": 1 },
+      { "texte": "Garth Brooks", "points": 2 },
+      { "texte": "Shania Twain", "points": 2 },
+      { "texte": "Reba McEntire", "points": 2 },
+      { "texte": "Brad Paisley", "points": 2 },
+      { "texte": "Carrie Underwood", "points": 2 },
+      { "texte": "Patsy Cline", "points": 5 },
+      { "texte": "Hank Williams", "points": 5 },
+      { "texte": "Merle Haggard", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "musique",
+    "question": "Cite 9 festivals de musique célèbres",
+    "reponses": [
+      { "texte": "Hellfest", "points": 1 },
+      { "texte": "Les Vieilles Charrues", "points": 1 },
+      { "texte": "Tomorrowland", "points": 1 },
+      { "texte": "Solidays", "points": 1 },
+      { "texte": "Printemps de Bourges", "points": 1 },
+      { "texte": "Coachella", "points": 2 },
+      { "texte": "Glastonbury", "points": 2 },
+      { "texte": "Rock en Seine", "points": 2 },
+      { "texte": "Francofolies de La Rochelle", "points": 2 },
+      { "texte": "Lollapalooza", "points": 2 },
+      { "texte": "Jazz à Vienne", "points": 5 },
+      { "texte": "Les Eurockéennes de Belfort", "points": 5 }
+    ],
+    "bombe": "Cannes",
+    "difficulte": 1
+  },
+  {
+    "theme": "musique",
+    "question": "Cite 9 chansons de Serge Gainsbourg",
+    "reponses": [
+      { "texte": "La Javanaise", "points": 1 },
+      { "texte": "Je t'aime moi non plus", "points": 1 },
+      { "texte": "Le Poinçonneur des Lilas", "points": 1 },
+      { "texte": "Requiem pour un con", "points": 1 },
+      { "texte": "Aux armes et caetera", "points": 2 },
+      { "texte": "L'Homme à tête de chou", "points": 2 },
+      { "texte": "Je suis venu te dire que je m'en vais", "points": 2 },
+      { "texte": "La Gadoue", "points": 2 },
+      { "texte": "Sous le soleil exactement", "points": 2 },
+      { "texte": "Initials B.B.", "points": 5 },
+      { "texte": "Sea Sex and Sun", "points": 5 },
+      { "texte": "Bonnie and Clyde", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "musique",
+    "question": "Citez 9 sopranos célèbres de l'opéra",
+    "reponses": [
+      { "texte": "Maria Callas", "points": 1 },
+      { "texte": "Montserrat Caballé", "points": 1 },
+      { "texte": "Renata Tebaldi", "points": 1 },
+      { "texte": "Anna Netrebko", "points": 1 },
+      { "texte": "Joan Sutherland", "points": 2 },
+      { "texte": "Renée Fleming", "points": 2 },
+      { "texte": "Natalie Dessay", "points": 2 },
+      { "texte": "Jessye Norman", "points": 2 },
+      { "texte": "Kiri Te Kanawa", "points": 2 },
+      { "texte": "Mado Robin", "points": 5 },
+      { "texte": "Birgit Nilsson", "points": 5 },
+      { "texte": "Leontyne Price", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
   }
 ]

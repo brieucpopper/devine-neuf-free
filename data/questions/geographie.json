@@ -398,5 +398,405 @@
     ],
     "bombe": null,
     "difficulte": 3
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 États des États-Unis",
+    "reponses": [
+      { "texte": "Californie", "points": 1 },
+      { "texte": "Texas", "points": 1 },
+      { "texte": "Floride", "points": 1 },
+      { "texte": "New York", "points": 1 },
+      { "texte": "Alaska", "points": 1 },
+      { "texte": "Hawaï", "points": 2 },
+      { "texte": "Arizona", "points": 2 },
+      { "texte": "Nevada", "points": 2 },
+      { "texte": "Colorado", "points": 2 },
+      { "texte": "Ohio", "points": 2 },
+      { "texte": "Wyoming", "points": 5 },
+      { "texte": "Vermont", "points": 5 }
+    ],
+    "bombe": "Québec",
+    "difficulte": 1
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 pays bordant la mer Méditerranée",
+    "reponses": [
+      { "texte": "Espagne", "points": 1 },
+      { "texte": "France", "points": 1 },
+      { "texte": "Italie", "points": 1 },
+      { "texte": "Grèce", "points": 1 },
+      { "texte": "Turquie", "points": 1 },
+      { "texte": "Maroc", "points": 2 },
+      { "texte": "Algérie", "points": 2 },
+      { "texte": "Tunisie", "points": 2 },
+      { "texte": "Égypte", "points": 2 },
+      { "texte": "Croatie", "points": 2 },
+      { "texte": "Malte", "points": 5 },
+      { "texte": "Chypre", "points": 5 }
+    ],
+    "bombe": "Portugal",
+    "difficulte": 1
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 villes d'Italie",
+    "reponses": [
+      { "texte": "Rome", "points": 1 },
+      { "texte": "Venise", "points": 1 },
+      { "texte": "Milan", "points": 1 },
+      { "texte": "Florence", "points": 1 },
+      { "texte": "Naples", "points": 1 },
+      { "texte": "Turin", "points": 2 },
+      { "texte": "Bologne", "points": 2 },
+      { "texte": "Gênes", "points": 2 },
+      { "texte": "Palerme", "points": 2 },
+      { "texte": "Vérone", "points": 2 },
+      { "texte": "Padoue", "points": 5 },
+      { "texte": "Trieste", "points": 5 }
+    ],
+    "bombe": "Barcelone",
+    "difficulte": 1
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 villes d'Espagne",
+    "reponses": [
+      { "texte": "Madrid", "points": 1 },
+      { "texte": "Barcelone", "points": 1 },
+      { "texte": "Séville", "points": 1 },
+      { "texte": "Valence", "points": 1 },
+      { "texte": "Bilbao", "points": 1 },
+      { "texte": "Grenade", "points": 2 },
+      { "texte": "Cordoue", "points": 2 },
+      { "texte": "Malaga", "points": 2 },
+      { "texte": "Saragosse", "points": 2 },
+      { "texte": "Tolède", "points": 2 },
+      { "texte": "Salamanque", "points": 5 },
+      { "texte": "Ségovie", "points": 5 }
+    ],
+    "bombe": "Lisbonne",
+    "difficulte": 1
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 monnaies nationales en vigueur dans le monde",
+    "reponses": [
+      { "texte": "Euro", "points": 1 },
+      { "texte": "Dollar américain", "points": 1 },
+      { "texte": "Yen", "points": 1 },
+      { "texte": "Livre sterling", "points": 1 },
+      { "texte": "Yuan", "points": 1 },
+      { "texte": "Franc suisse", "points": 2 },
+      { "texte": "Roupie indienne", "points": 2 },
+      { "texte": "Rouble russe", "points": 2 },
+      { "texte": "Real brésilien", "points": 2 },
+      { "texte": "Peso mexicain", "points": 2 },
+      { "texte": "Zloty", "points": 5 },
+      { "texte": "Dirham marocain", "points": 5 }
+    ],
+    "bombe": "Franc français",
+    "difficulte": 1
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 grands lacs du monde",
+    "reponses": [
+      { "texte": "Lac Victoria", "points": 1 },
+      { "texte": "Lac Baïkal", "points": 1 },
+      { "texte": "Lac Supérieur", "points": 1 },
+      { "texte": "Lac Titicaca", "points": 1 },
+      { "texte": "Lac Huron", "points": 2 },
+      { "texte": "Lac Michigan", "points": 2 },
+      { "texte": "Lac Érié", "points": 2 },
+      { "texte": "Lac Ontario", "points": 2 },
+      { "texte": "Lac Tanganyika", "points": 2 },
+      { "texte": "Lac Malawi", "points": 5 },
+      { "texte": "Grand Lac Salé", "points": 5 },
+      { "texte": "Lac Nicaragua", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 fleuves d'Amérique du Sud",
+    "reponses": [
+      { "texte": "Amazone", "points": 1 },
+      { "texte": "Paraná", "points": 1 },
+      { "texte": "Orénoque", "points": 1 },
+      { "texte": "Uruguay", "points": 1 },
+      { "texte": "Paraguay", "points": 1 },
+      { "texte": "Magdalena", "points": 2 },
+      { "texte": "São Francisco", "points": 2 },
+      { "texte": "Madeira", "points": 2 },
+      { "texte": "Rio Negro", "points": 2 },
+      { "texte": "Tocantins", "points": 2 },
+      { "texte": "Pilcomayo", "points": 5 },
+      { "texte": "Xingu", "points": 5 }
+    ],
+    "bombe": "Nil",
+    "difficulte": 2
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 pays parmi les plus vastes du monde",
+    "reponses": [
+      { "texte": "Russie", "points": 1 },
+      { "texte": "Canada", "points": 1 },
+      { "texte": "Chine", "points": 1 },
+      { "texte": "États-Unis", "points": 1 },
+      { "texte": "Brésil", "points": 1 },
+      { "texte": "Australie", "points": 2 },
+      { "texte": "Inde", "points": 2 },
+      { "texte": "Argentine", "points": 2 },
+      { "texte": "Kazakhstan", "points": 2 },
+      { "texte": "Algérie", "points": 2 },
+      { "texte": "République démocratique du Congo", "points": 5 },
+      { "texte": "Arabie saoudite", "points": 5 }
+    ],
+    "bombe": "Groenland",
+    "difficulte": 2
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 pays des Caraïbes",
+    "reponses": [
+      { "texte": "Cuba", "points": 1 },
+      { "texte": "Jamaïque", "points": 1 },
+      { "texte": "Haïti", "points": 1 },
+      { "texte": "République dominicaine", "points": 1 },
+      { "texte": "Bahamas", "points": 1 },
+      { "texte": "Barbade", "points": 2 },
+      { "texte": "Trinité-et-Tobago", "points": 2 },
+      { "texte": "Grenade", "points": 2 },
+      { "texte": "Sainte-Lucie", "points": 2 },
+      { "texte": "Dominique", "points": 2 },
+      { "texte": "Antigua-et-Barbuda", "points": 5 },
+      { "texte": "Saint-Christophe-et-Niévès", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 provinces ou territoires du Canada",
+    "reponses": [
+      { "texte": "Québec", "points": 1 },
+      { "texte": "Ontario", "points": 1 },
+      { "texte": "Colombie-Britannique", "points": 1 },
+      { "texte": "Alberta", "points": 1 },
+      { "texte": "Manitoba", "points": 2 },
+      { "texte": "Saskatchewan", "points": 2 },
+      { "texte": "Nouvelle-Écosse", "points": 2 },
+      { "texte": "Nouveau-Brunswick", "points": 2 },
+      { "texte": "Terre-Neuve-et-Labrador", "points": 2 },
+      { "texte": "Île-du-Prince-Édouard", "points": 5 },
+      { "texte": "Nunavut", "points": 5 },
+      { "texte": "Territoires du Nord-Ouest", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 pays traversés par l'équateur",
+    "reponses": [
+      { "texte": "Équateur", "points": 1 },
+      { "texte": "Brésil", "points": 1 },
+      { "texte": "Indonésie", "points": 1 },
+      { "texte": "Colombie", "points": 1 },
+      { "texte": "Kenya", "points": 2 },
+      { "texte": "Gabon", "points": 2 },
+      { "texte": "Ouganda", "points": 2 },
+      { "texte": "Congo", "points": 2 },
+      { "texte": "Somalie", "points": 2 },
+      { "texte": "République démocratique du Congo", "points": 5 },
+      { "texte": "Sao Tomé-et-Principe", "points": 5 },
+      { "texte": "Kiribati", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 capitales de pays d'Océanie",
+    "reponses": [
+      { "texte": "Canberra", "points": 1 },
+      { "texte": "Wellington", "points": 1 },
+      { "texte": "Port Moresby", "points": 1 },
+      { "texte": "Suva", "points": 1 },
+      { "texte": "Apia", "points": 2 },
+      { "texte": "Nuku'alofa", "points": 2 },
+      { "texte": "Port-Vila", "points": 2 },
+      { "texte": "Honiara", "points": 2 },
+      { "texte": "Tarawa", "points": 2 },
+      { "texte": "Funafuti", "points": 5 },
+      { "texte": "Majuro", "points": 5 },
+      { "texte": "Palikir", "points": 5 }
+    ],
+    "bombe": "Sydney",
+    "difficulte": 3
+  },
+  {
+    "theme": "geographie",
+    "question": "Citez 9 détroits du monde",
+    "reponses": [
+      { "texte": "Détroit de Gibraltar", "points": 1 },
+      { "texte": "Bosphore", "points": 1 },
+      { "texte": "Dardanelles", "points": 1 },
+      { "texte": "Pas de Calais", "points": 1 },
+      { "texte": "Détroit de Magellan", "points": 2 },
+      { "texte": "Détroit de Béring", "points": 2 },
+      { "texte": "Détroit d'Ormuz", "points": 2 },
+      { "texte": "Détroit de Malacca", "points": 2 },
+      { "texte": "Détroit de Messine", "points": 2 },
+      { "texte": "Détroit de Torres", "points": 5 },
+      { "texte": "Détroit de Bass", "points": 5 },
+      { "texte": "Détroit de Bonifacio", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "geographie",
+    "question": "Citez 9 sommets des Alpes",
+    "reponses": [
+      { "texte": "Mont Blanc", "points": 1 },
+      { "texte": "Cervin", "points": 1 },
+      { "texte": "Jungfrau", "points": 1 },
+      { "texte": "Mont Rose", "points": 1 },
+      { "texte": "Eiger", "points": 2 },
+      { "texte": "Grandes Jorasses", "points": 2 },
+      { "texte": "Barre des Écrins", "points": 2 },
+      { "texte": "Weisshorn", "points": 2 },
+      { "texte": "Grand Paradis", "points": 2 },
+      { "texte": "Finsteraarhorn", "points": 5 },
+      { "texte": "Piz Bernina", "points": 5 },
+      { "texte": "Dom des Mischabel", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 villes d'Australie",
+    "reponses": [
+      { "texte": "Sydney", "points": 1 },
+      { "texte": "Melbourne", "points": 1 },
+      { "texte": "Brisbane", "points": 1 },
+      { "texte": "Perth", "points": 1 },
+      { "texte": "Canberra", "points": 2 },
+      { "texte": "Adélaïde", "points": 2 },
+      { "texte": "Hobart", "points": 2 },
+      { "texte": "Darwin", "points": 2 },
+      { "texte": "Gold Coast", "points": 2 },
+      { "texte": "Newcastle", "points": 5 },
+      { "texte": "Cairns", "points": 5 },
+      { "texte": "Alice Springs", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 capitales de pays d'Amérique du Nord",
+    "reponses": [
+      { "texte": "Ottawa", "points": 1 },
+      { "texte": "Washington", "points": 1 },
+      { "texte": "Mexico", "points": 1 },
+      { "texte": "La Havane", "points": 1 },
+      { "texte": "Kingston", "points": 2 },
+      { "texte": "Port-au-Prince", "points": 2 },
+      { "texte": "San José", "points": 2 },
+      { "texte": "Panama", "points": 2 },
+      { "texte": "Guatemala", "points": 2 },
+      { "texte": "Tegucigalpa", "points": 5 },
+      { "texte": "Managua", "points": 5 },
+      { "texte": "San Salvador", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 villes portuaires d'Europe",
+    "reponses": [
+      { "texte": "Marseille", "points": 1 },
+      { "texte": "Rotterdam", "points": 1 },
+      { "texte": "Anvers", "points": 1 },
+      { "texte": "Hambourg", "points": 1 },
+      { "texte": "Le Havre", "points": 2 },
+      { "texte": "Barcelone", "points": 2 },
+      { "texte": "Gênes", "points": 2 },
+      { "texte": "Valence", "points": 2 },
+      { "texte": "Lisbonne", "points": 2 },
+      { "texte": "Le Pirée", "points": 5 },
+      { "texte": "Bilbao", "points": 5 },
+      { "texte": "Dunkerque", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 pays d'Afrique de l'Ouest",
+    "reponses": [
+      { "texte": "Sénégal", "points": 1 },
+      { "texte": "Mali", "points": 1 },
+      { "texte": "Côte d'Ivoire", "points": 1 },
+      { "texte": "Nigeria", "points": 1 },
+      { "texte": "Ghana", "points": 1 },
+      { "texte": "Burkina Faso", "points": 2 },
+      { "texte": "Bénin", "points": 2 },
+      { "texte": "Togo", "points": 2 },
+      { "texte": "Niger", "points": 2 },
+      { "texte": "Guinée", "points": 2 },
+      { "texte": "Mauritanie", "points": 5 },
+      { "texte": "Sierra Leone", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 grandes îles du monde",
+    "reponses": [
+      { "texte": "Madagascar", "points": 1 },
+      { "texte": "Groenland", "points": 1 },
+      { "texte": "Cuba", "points": 1 },
+      { "texte": "Islande", "points": 1 },
+      { "texte": "Irlande", "points": 1 },
+      { "texte": "Grande-Bretagne", "points": 2 },
+      { "texte": "Bornéo", "points": 2 },
+      { "texte": "Sumatra", "points": 2 },
+      { "texte": "Java", "points": 2 },
+      { "texte": "Honshu", "points": 2 },
+      { "texte": "Nouvelle-Guinée", "points": 5 },
+      { "texte": "Terre de Baffin", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "geographie",
+    "question": "Cite 9 pays d'Océanie",
+    "reponses": [
+      { "texte": "Australie", "points": 1 },
+      { "texte": "Nouvelle-Zélande", "points": 1 },
+      { "texte": "Fidji", "points": 1 },
+      { "texte": "Papouasie-Nouvelle-Guinée", "points": 1 },
+      { "texte": "Samoa", "points": 2 },
+      { "texte": "Vanuatu", "points": 2 },
+      { "texte": "Tonga", "points": 2 },
+      { "texte": "Nauru", "points": 2 },
+      { "texte": "Îles Salomon", "points": 2 },
+      { "texte": "Kiribati", "points": 5 },
+      { "texte": "Tuvalu", "points": 5 },
+      { "texte": "Palaos", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
   }
 ]

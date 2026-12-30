@@ -72,6 +72,9 @@ button.ghost { background: rgba(255, 255, 255, .16); border: 1.5px solid rgba(25
 .topbar { display: grid; grid-template-columns: 46px 1fr 46px; align-items: center; gap: 8px; flex: none; }
 .home-btn { width: 46px; height: 46px; border-radius: 50%; background: rgba(255, 255, 255, .2); display: flex; align-items: center; justify-content: center; }
 .home-btn svg { width: 24px; height: 24px; }
+.mute-btn { width: 46px; height: 46px; border-radius: 50%; background: rgba(255, 255, 255, .2); display: flex; align-items: center; justify-content: center; font-size: 22px; line-height: 1; flex: none; }
+.mute-btn:active { background: rgba(255, 255, 255, .34); }
+.home-mute { display: flex; justify-content: flex-end; }
 .banner { background: var(--teal); color: #fff; height: 46px; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 21px; font-weight: 800; letter-spacing: .5px; box-shadow: 0 3px 0 rgba(30, 8, 70, .22); overflow: hidden; white-space: nowrap; text-overflow: ellipsis; padding: 0 14px; }
 
 .board { background: #fff; color: var(--ink); border-radius: 24px; box-shadow: 0 6px 0 rgba(30, 8, 70, .2); display: flex; flex-direction: column; flex: 1; min-height: 0; overflow: hidden; }
@@ -143,6 +146,10 @@ button.ans:active { filter: brightness(.95); }
 .rank-name { font-weight: 800; font-size: 16px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .rank-line .team-dot { margin: 0; }
 .crown { font-size: 15px; line-height: 1; }
+.rank-bonuses { display: flex; gap: 5px; flex-wrap: wrap; }
+.cbonus { font-size: 10.5px; font-weight: 900; letter-spacing: .2px; line-height: 1; padding: 3px 8px; border-radius: 999px; }
+.cbonus.on { background: var(--teal); color: #fff; }
+.cbonus.off { background: #efe9fb; color: #b3abd0; text-decoration: line-through; }
 .rank-bar { height: 7px; background: #efe9fb; border-radius: 999px; overflow: hidden; }
 .rank-bar i { display: block; height: 100%; border-radius: 999px; transition: width .35s ease; }
 .rank-pts { flex: none; font-size: 25px; font-weight: 900; font-variant-numeric: tabular-nums; white-space: nowrap; }
@@ -163,9 +170,36 @@ button.ans:active { filter: brightness(.95); }
 .pblock .n { font-size: 28px; font-weight: 900; line-height: 1; font-variant-numeric: tabular-nums; }
 .pblock .u { font-size: 11px; font-weight: 800; letter-spacing: .8px; text-transform: uppercase; color: #6d6290; margin-top: 3px; }
 
+/* ---------- stats de fin de partie ---------- */
+.stats-card { padding: 14px; }
+.stats-title { font-size: 13px; font-weight: 900; letter-spacing: .8px; text-transform: uppercase; color: #6d6290; margin-bottom: 10px; }
+.stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.stat { background: #f1ecfb; border-radius: 12px; padding: 9px 11px; display: flex; flex-direction: column; gap: 3px; }
+.stat-l { font-size: 10.5px; font-weight: 800; color: #6d6290; letter-spacing: .3px; text-transform: uppercase; line-height: 1.2; }
+.stat-v { font-size: 18px; font-weight: 900; color: var(--ink); line-height: 1.1; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.stat-best { grid-column: 1 / -1; }
+.stat-q { font-size: 11px; font-weight: 600; color: #6d6290; line-height: 1.25; overflow-wrap: anywhere; }
+
 /* ---------- règles ---------- */
 .rules { font-size: 15px; }
 .rules ol { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 9px; }
 .rules b { font-weight: 800; }
 .rules .legend { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
 .rules .legend span { background: #efe9fb; border-radius: 999px; padding: 4px 10px; font-size: 13px; font-weight: 700; }
+
+/* ---------- mode solo ---------- */
+.solo-chips { flex: none; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; padding: 0 12px 10px; }
+.solo-chip { background: #f1ecfb; color: var(--ink); border-radius: 999px; padding: 4px 12px; font-size: 12px; font-weight: 700; }
+.solo-chip b { font-weight: 900; color: var(--teal-d); font-variant-numeric: tabular-nums; }
+
+.solo-grid { flex: 1 1 0; min-height: 0; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(3, auto); gap: 10px; padding: 2px 12px; align-content: center; }
+.slot { min-height: 54px; display: flex; align-items: center; justify-content: center; border-radius: 12px; background: transparent; border: 2px dashed #e2d8f6; color: transparent; text-align: center; font-weight: 800; font-size: 12.5px; line-height: 1.15; letter-spacing: 0; text-transform: uppercase; padding: 4px 5px; overflow: hidden; hyphens: auto; -webkit-hyphens: auto; overflow-wrap: normal; word-break: normal; }
+.slot.found { background: #dff8f5; color: #0b8f83; border-style: solid; border-color: transparent; }
+
+.guessform { flex: none; display: flex; gap: 8px; padding: 4px 12px 8px; }
+.guessform .inp { flex: 1; min-width: 0; }
+.guessform button { flex: none; padding: 0 20px; border-radius: 12px; background: var(--teal); color: #fff; font-weight: 800; box-shadow: var(--shadow); }
+
+.feedback { flex: none; min-height: 22px; text-align: center; font-weight: 800; font-size: 13.5px; padding: 0 12px 8px; }
+.feedback.ok { color: #0b8f83; }
+.feedback.bad { color: var(--red); }

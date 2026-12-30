@@ -44,7 +44,7 @@ async function main() {
   const text = (sel) => ev(`(document.querySelector(${JSON.stringify(sel)})?.textContent || "").trim()`);
 
   await send("Page.enable"); await send("Runtime.enable");
-  const baseUrl = process.env.BASE_URL || "http://127.0.0.1:8642";
+  const baseUrl = process.env.BASE_URL || "http://127.0.0.1:8650";
   await send("Page.navigate", { url: baseUrl + "/index.html" });
   await sleep(1200);
 
@@ -53,12 +53,24 @@ async function main() {
 
   /* ---------- 1. accueil + banque de questions ---------- */
   check("accueil", await ev(`!!document.querySelector(".logo")`));
-  check("200 questions", await ev(`window.DEVINE_NEUF_QUESTIONS.length === 200`));
+  check("banque >= 200 questions", await ev(`window.DEVINE_NEUF_QUESTIONS.length >= 200`), String(await ev(`window.DEVINE_NEUF_QUESTIONS.length`)));
+  check("banque divisible par 20", await ev(`window.DEVINE_NEUF_QUESTIONS.length % 20 === 0`));
   const themeCounts = await ev(`(() => { const c = {}; window.DEVINE_NEUF_QUESTIONS.forEach(q => { c[q.theme] = (c[q.theme] || 0) + 1; }); return c; })()`);
-  check("20 questions par thème (10 thèmes)", Object.keys(themeCounts).length === 10 && Object.values(themeCounts).every((n) => n === 20), JSON.stringify(themeCounts));
+  const themes = Object.keys(themeCounts);
+  check("10 thèmes, comptes égaux", themes.length === 10 && Object.values(themeCounts).every((n) => n === themeCounts[themes[0]]), JSON.stringify(themeCounts));
   check("banque pondérée valide (12 réponses, points 1/2/5)", await ev(`window.DEVINE_NEUF_QUESTIONS.every(q => Array.isArray(q.reponses) && q.reponses.length === 12 &&
       q.reponses.every(r => typeof r.texte === "string" && r.texte.length > 0 && [1,2,5].includes(r.points)) &&
       q.reponses.some(r => r.points === 1) && q.reponses.some(r => r.points === 5))`));
+
+  /* ---------- 1b. mute sur l'accueil ---------- */
+  check("accueil : bouton mute présent", await ev(`!!document.querySelector("#btn-mute-home")`));
+  await click("#btn-mute-home");
+  check("accueil : mute ON → dn_muted=true + 🔇", await ev(`JSON.parse(localStorage.getItem("dn_muted")) === true && document.querySelector("#btn-mute-home").textContent === "🔇"`));
+  await click("#btn-mute-home");
+  check("accueil : mute OFF → dn_muted=false + 🔊", await ev(`JSON.parse(localStorage.getItem("dn_muted")) === false && document.querySelector("#btn-mute-home").textContent === "🔊"`));
+
+  // Collecteur indépendant des questions affichées (pour vérifier l'absence de répétition).
+  await ev(`(() => { window.__shown = []; const _s = setupTurnQuestion; setupTurnQuestion = function (t, q) { window.__shown.push(q.question); return _s(t, q); }; })()`);
 
   /* ---------- 2. réglage : 3 équipes ---------- */
   await click("#btn-play");
@@ -66,8 +78,10 @@ async function main() {
   await ev(`(() => { const i = document.querySelectorAll("#teams-list input")[0]; i.value = "Les Champions"; i.dispatchEvent(new Event("input")); })()`);
   check("setup : 3 équipes", await ev(`document.querySelectorAll("#teams-list .team-row").length === 3`));
   await click("#btn-start");
-  // Force deux questions avec bombe en tête de pioche (question initiale + question de « change »).
-  await ev(`(() => { const bs = QUESTIONS.filter(q => q.bombe); S.deck = [...bs.slice(0, 2), ...S.deck.filter(q => q !== bs[0] && q !== bs[1])]; nextTurn(); })()`);
+  check("démarrage : équipe de départ aléatoire valide", await ev(`Number.isInteger(S.starter) && S.starter >= 0 && S.starter < S.teamCount`), String(await ev(`S.starter`)));
+  // On force un départ déterministe (équipe 1) et deux questions avec bombe en tête de pioche,
+  // pour que la suite scriptée reste reproductible malgré le tirage aléatoire.
+  await ev(`(() => { const bs = QUESTIONS.filter(q => q.bombe); S.starter = 0; S.turnIndex = 0; S.usedQuestions = new Set(); S.deck = [...bs.slice(0, 2), ...S.deck.filter(q => q !== bs[0] && q !== bs[1])]; window.__shown = []; nextTurn(); })()`);
 
   /* ---------- 3. passation ---------- */
   check("handoff : équipe qui devine", (await text(".big-team")) === "Les Champions");
@@ -78,10 +92,18 @@ async function main() {
   check("question révélée : phase bonus", await ev(`S.turn.phase === "bonus" && !!document.querySelector(".screen.play.bonus-phase")`));
   check("question affichée en majuscules « Citez … »", await ev(`(() => { const el = document.querySelector(".question"); return getComputedStyle(el).textTransform === "uppercase" && /^citez 9/i.test(el.textContent); })()`));
   check("3 boutons de bonus : x2, +2, change", await ev(`(() => { const b = [...document.querySelectorAll(".bonus-btn .bonus-big")].map(e => e.textContent); return b.length === 3 && b[0] === "x2" && b[1] === "+2" && b[2] === "change"; })()`));
+  check("note bonus reformulée", (await text(".bonus-note")) === "un seul bonus de score (x2 ou +2) par question · chaque bonus une seule fois par partie");
   check("les réponses ne sont pas encore affichées", await ev(`document.querySelectorAll(".ans").length === 0`));
   check("chrono à 60 mais pas encore lancé", await ev(`document.querySelector("#timer").textContent === "60" && S.timerId === null`));
   check("bouton confirmer « Sans bonus »", (await text("#confirm")).includes("Sans bonus"));
   const q1 = await text("#qtext");
+
+  /* ---------- 4b. mute dans l'écran de jeu (sans re-render) ---------- */
+  check("jeu : bouton mute présent", await ev(`!!document.querySelector("#btn-mute")`));
+  await click("#btn-mute");
+  check("jeu : mute ON → dn_muted=true + 🔇 (sans render)", await ev(`JSON.parse(localStorage.getItem("dn_muted")) === true && document.querySelector("#btn-mute").textContent === "🔇" && S.turn.phase === "bonus"`));
+  await click("#btn-mute");
+  check("jeu : mute OFF → dn_muted=false + 🔊", await ev(`JSON.parse(localStorage.getItem("dn_muted")) === false && document.querySelector("#btn-mute").textContent === "🔊"`));
 
   // sélection / désélection d'un bonus
   await click(`.bonus-btn[data-b="x2"]`);
@@ -103,17 +125,32 @@ async function main() {
   check("change : sélection remise à zéro", (await text("#confirm")).includes("Sans bonus"));
 
   /* ---------- 6. +2 : confirmé → chrono lancé, cartes +2, bombe inchangée ---------- */
+  // Patch des vibrations AVANT d'entrer en phase de jeu.
+  await ev(`window.navigator.vibrate = (p) => { (window.__vib = window.__vib || []).push(p); return true; }; window.__vib = [];`);
   await click(`.bonus-btn[data-b="plus2"]`);
   await click("#confirm");
   check("+2 confirmé : phase de jeu, chrono lancé", await ev(`S.turn.phase === "play" && S.timerId !== null && !document.querySelector("#bonus-panel")`));
   check("+2 confirmé : bonus consommé", await ev(`S.teams[0].bonuses.plus2 === false && S.turn.bonus === "plus2"`));
   check("+2 : chaque carte réponse gagne 2 pts", await ev(`S.turn.items.every(it => it.points === S.turn.q.reponses.find(r => r.texte === it.texte).points + 2)`));
-  check("+2 : la bombe reste à -5", await ev(`S.turn.bomb.points === -5 && S.turn.bomb.points === S.turn.bomb.points`));
+  check("+2 : la bombe reste à -5", await ev(`S.turn.bomb ? S.turn.bomb.points === -5 : true`));
   check("+2 : étiquette bonus sur la carte", (await text(".q-block .tag")).includes("+2"));
   check("9 réponses affichées", await ev(`document.querySelectorAll(".ans:not(.bomb)").length === 9`));
   check("réponses en ordre alphabétique", await ev(`(() => { const t = [...document.querySelectorAll(".ans:not(.bomb) .txt")].map(e => e.textContent); const s = [...t].sort((a, b) => a.localeCompare(b, "fr", { sensitivity: "base" })); return JSON.stringify(t) === JSON.stringify(s); })()`));
   check("points affichés = points modifiés (+2)", await ev(`[...document.querySelectorAll(".ans:not(.bomb) .pts")].map(e => Number(e.textContent)).join() === S.turn.items.map(it => it.points).join()`));
   check("bombe en bas avec -5", await ev(`(() => { const rows = [...document.querySelectorAll(".ans")]; const last = rows[rows.length - 1]; return rows.length === 10 && last.classList.contains("bomb") && last.querySelector(".pts").textContent === "-5" && last.querySelector(".txt").textContent === S.turn.bomb.texte; })()`));
+
+  /* ---------- 6b. haptiques : vibration au passage de 30, 10, 9, 8 ---------- */
+  await ev(`S.turn.deadline = Date.now() + 30200`);
+  await sleep(500);
+  await ev(`S.turn.deadline = Date.now() + 10200`);
+  // En sondant : 10, 9 et 8 sont franchis ~0.2 s / ~1.2 s / ~2.2 s après le décalage.
+  let vib = [];
+  for (let i = 0; i < 10; i++) {
+    await sleep(300);
+    vib = await ev(`window.__vib || []`);
+    if (vib.filter((x) => x === 25).length >= 3) break;
+  }
+  check("haptiques : vibration à 30 puis 10/9/8", vib.includes(40) && vib.filter((x) => x === 25).length >= 3, JSON.stringify(vib));
 
   /* ---------- 7. toggle des réponses ---------- */
   await clickNth(".ans", 0);
@@ -180,7 +217,7 @@ async function main() {
   await clickNth(".ans", 0);
   await click("#next");
 
-  /* ---------- 12. tableau des scores (nouveau visuel) ---------- */
+  /* ---------- 12. tableau des scores (nouveau visuel + pastilles bonus) ---------- */
   await click("#btn-next");
   check("fin de manche : tableau des scores", await ev(`S.screen === "scores"`));
   check("tableau : 3 lignes classées, leader en tête", await ev(`(() => {
@@ -192,6 +229,20 @@ async function main() {
     const rows = [...document.querySelectorAll(".rank-card .rank-row")];
     return rows.map(r => r.querySelector(".rank-badge").textContent).join() === "1,2,3" &&
       rows.every(r => r.querySelector(".rank-bar i") && r.querySelector(".rank-bar i").style.width !== "");
+  })()`));
+  check("tableau : pastilles bonus dispo (teal) vs utilisées (grisées)", await ev(`(() => {
+    const rows = [...document.querySelectorAll(".rank-card .rank-row")];
+    const chipsFor = (name) => {
+      const row = rows.find(r => r.querySelector(".rank-name").textContent === name);
+      return [...row.querySelectorAll(".cbonus")].map(c => ({ l: c.textContent.trim(), on: c.classList.contains("on") }));
+    };
+    const t0 = chipsFor("Les Champions"), t1 = chipsFor("Équipe 2"), t2 = chipsFor("Équipe 3");
+    const labels = (a) => a.map(c => c.l).join(",");
+    const st = (a, l) => a.find(c => c.l === l).on;
+    return labels(t0) === "x2,+2,change" && labels(t1) === "x2,+2,change" && labels(t2) === "x2,+2,change"
+      && st(t0, "x2") === true && st(t0, "+2") === false && st(t0, "change") === false
+      && st(t1, "x2") === false && st(t1, "+2") === true && st(t1, "change") === true
+      && st(t2, "x2") === true && st(t2, "+2") === true && st(t2, "change") === true;
   })()`));
 
   /* ---------- 13. manche suivante : bonus de l'équipe 1 = x2 seulement ---------- */
@@ -206,7 +257,7 @@ async function main() {
   await click("#btn-next");
   check("équipe 2 manche 2 (handoff)", await ev(`S.screen === "handoff" && S.turnIndex === 1`));
 
-  /* ---------- 14. fin de partie : podium ---------- */
+  /* ---------- 14. fin de partie : podium + stats ---------- */
   await ev(`S.round = S.rounds - 1; S.turnIndex = 0; nextTurn()`);
   for (let idx = 0; idx < 3; idx++) {
     await click("#btn-go");
@@ -225,9 +276,138 @@ async function main() {
       document.querySelector(".champ-name").textContent.includes(top.name);
   })()`));
   check("record sauvegardé", await ev(`(() => { const b = JSON.parse(localStorage.getItem("dn_best") || "null"); return !!b && typeof b.score === "number"; })()`));
-  check("final : boutons Rejouer / Accueil", await ev(`!!document.querySelector("#btn-again") && !!document.querySelector("#btn-home")`));
-  await click("#btn-again");
-  check("rejouer : retour au réglage", await ev(`S.screen === "setup"`));
+  check("final : boutons Revanche / Nouvelle partie / Accueil", await ev(`!!document.querySelector("#btn-rematch") && !!document.querySelector("#btn-new") && !!document.querySelector("#btn-home")`));
+
+  /* ---------- 14b. stats de fin de partie ---------- */
+  check("final : carte « Stats de la partie » présente", await ev(`!!document.querySelector(".stats-card .stats-title")`));
+  check("stats : nb de tours cohérent", await ev(`S.stats.turns === 7`), String(await ev(`S.stats.turns`)));
+  check("stats : tuiles et nombres cohérents", await ev(`(() => {
+    const st = S.stats;
+    if (!document.querySelector(".stats-card")) return false;
+    const tiles = [...document.querySelectorAll(".stats-card .stat")];
+    const v = (label) => {
+      const t = tiles.find(x => x.querySelector(".stat-l").textContent.toLowerCase().includes(label));
+      return t ? t.querySelector(".stat-v").textContent.trim() : null;
+    };
+    const best = tiles.find(x => x.querySelector(".stat-l").textContent.toLowerCase().includes("meilleur tour"));
+    return v("réponses trouvées") === st.found + " / " + st.possible
+      && v("tours parfaits") === String(st.perfect)
+      && v("bombes") === st.bombsTriggered + " / " + st.bombsShown
+      && v("bonus") === st.bonusesUsed + " / " + st.bonusesTotal
+      && !!best && best.querySelector(".stat-v").textContent.includes(st.best.team) && best.querySelector(".stat-v").textContent.includes(String(st.best.pts))
+      && best.querySelector(".stat-q").textContent.length > 0;
+  })()`), JSON.stringify(await ev(`S.stats`)));
+
+  /* ---------- 14c. aucune question répétée dans la partie ---------- */
+  check("aucune question répétée", await ev(`(() => { const a = window.__shown; return new Set(a).size === a.length && a.length > 0; })()`), String(await ev(`window.__shown.length`)) + " questions");
+
+  /* ---------- 15. revanche : nouvelle partie, mêmes équipes ---------- */
+  await click("#btn-rematch");
+  check("revanche : nouvelle partie (handoff)", await ev(`S.screen === "handoff"`));
+  check("revanche : scores remis à zéro", await ev(`S.teams.slice(0, S.teamCount).every(t => t.score === 0)`));
+  check("revanche : bonus à nouveau disponibles", await ev(`S.teams.slice(0, S.teamCount).every(t => t.bonuses.x2 && t.bonuses.plus2 && t.bonuses.change)`));
+  check("revanche : mêmes équipes", await ev(`(() => { const n = S.teams.slice(0, S.teamCount).map(t => t.name); return n.includes("Les Champions") && n.includes("Équipe 2") && n.includes("Équipe 3"); })()`));
+  check("revanche : stats remises à zéro", await ev(`S.stats.turns === 0 && S.stats.found === 0`));
+  check("revanche : équipe de départ aléatoire valide", await ev(`Number.isInteger(S.starter) && S.starter >= 0 && S.starter < S.teamCount`));
+
+  /* ---------- 16. Mode solo ---------- */
+  await ev(`localStorage.removeItem("dn_best_solo"); S.screen = "home"; render()`);
+  await ev(`(() => { window.__soloShown = []; const _o = soloNextQuestion; soloNextQuestion = function () { const r = _o(); if (S.solo && S.solo.q) window.__soloShown.push(S.solo.q.question); return r; }; })()`);
+  check("solo : bouton sur l'accueil + « à plusieurs »", await ev(`!!document.querySelector("#btn-solo") && (document.querySelector("#btn-play").textContent || "").includes("à plusieurs")`));
+  await click("#btn-solo");
+  check("solo : écran intro", await ev(`S.screen === "soloIntro" && !!document.querySelector("#btn-solo-go") && !!document.querySelector("#btn-solo-back")`));
+  await click("#btn-solo-go");
+  check("solo : play, score 0", await ev(`S.screen === "soloPlay" && !!S.solo && S.solo.score === 0 && S.solo.questionsDone === 0`));
+  check("solo : question majuscules « Citez 9 »", await ev(`(() => { const el = document.querySelector(".question"); return /^citez 9/i.test(el.textContent) && getComputedStyle(el).textTransform === "uppercase"; })()`));
+  check("solo : 9 slots vides + input", await ev(`document.querySelectorAll("#solo-grid .slot").length === 9 && document.querySelectorAll("#solo-grid .slot.found").length === 0 && !!document.querySelector("#solo-guess")`));
+
+  const soloGuess = (txt) => ev(`(() => { const i = document.querySelector("#solo-guess"); i.value = ${JSON.stringify(txt)}; document.querySelector("#solo-form").dispatchEvent(new Event("submit", { cancelable: true })); })()`);
+
+  // bonne réponse
+  const aTxt = await ev(`S.solo.accepted[0].texte`);
+  const aPts = await ev(`S.solo.accepted[0].points`);
+  const dl0 = await ev(`S.solo.deadline`);
+  await soloGuess(aTxt);
+  check("solo : bonne réponse → 1 trouvée, slot 0 rempli", await ev(`S.solo.found.length === 1 && S.solo.totalFound === 1 && document.querySelectorAll("#solo-grid .slot.found").length === 1 && document.querySelectorAll("#solo-grid .slot")[0].textContent === ${JSON.stringify(aTxt)} && document.querySelectorAll("#solo-grid .slot")[0].classList.contains("found")`));
+  check("solo : +2 s (deadline ≈ +2000)", await ev(`Math.abs(S.solo.deadline - (${dl0} + 2000)) < 500`));
+  check("solo : chip score mise à jour", await ev(`Number(document.querySelector("#solo-score").textContent) === ${aPts}`), String(await ev(`document.querySelector("#solo-score").textContent`)));
+
+  // doublon
+  await soloGuess(aTxt);
+  check("solo : doublon → « Déjà trouvé »", await ev(`(document.querySelector("#solo-feedback").textContent || "").includes("Déjà trouvé") && S.solo.found.length === 1`));
+
+  // raté
+  await soloGuess("zzzqqq");
+  check("solo : raté → feedback + score inchangé", await ev(`(document.querySelector("#solo-feedback").textContent || "").includes("Raté") && S.solo.score === ${aPts} && S.solo.found.length === 1`));
+
+  // accents / casse
+  const accIdx = await ev(`S.solo.accepted.findIndex(a => !S.solo.found.includes(a) && /[À-ÿ]/.test(a.texte))`);
+  const accTxt = accIdx >= 0 ? await ev(`S.solo.accepted[${accIdx}].texte`) : null;
+  if (accTxt) {
+    const accGuess = await ev(`normalizeAnswer(S.solo.accepted[${accIdx}].texte)`);
+    await soloGuess(accGuess);
+    check("solo : accents/casse tolérés", await ev(`S.solo.found.some(f => f.texte === ${JSON.stringify(accTxt)})`), `via « ${accGuess} »`);
+  } else {
+    check("solo : accents/casse (aucun accent trouvé → ignoré)", true);
+  }
+
+  // faute de frappe tolérée (réponse longue)
+  const typo = await ev(`(() => { const a = S.solo.accepted.find(x => !S.solo.found.includes(x) && normalizeAnswer(x.texte).length >= 8); if (!a) return null; const n = normalizeAnswer(a.texte); const i = Math.max(1, Math.floor(n.length / 2)); const m = n.slice(0, i) + n.slice(i + 1); return { t: a.texte, g: m }; })()`);
+  if (typo) {
+    await soloGuess(typo.g);
+    check("solo : faute de frappe tolérée", await ev(`S.solo.found.some(f => f.texte === ${JSON.stringify(typo.t)})`), `via « ${typo.g} »`);
+  } else {
+    check("solo : faute de frappe (aucune réponse >= 8 → ignoré)", true);
+  }
+
+  // Préparer une question avec bombe pour la suivante, puis terminer la question courante.
+  await ev(`(() => { const b = QUESTIONS.find(q => q.bombe && q.question !== S.solo.q.question && !S.usedQuestions.has(q.question)); if (b) S.deck.unshift(b); window.__soloBomb = b ? b.bombe : null; })()`);
+  const bombTxt = await ev(`window.__soloBomb`);
+  const preComplete = await ev(`({ s: S.solo.score, n: S.solo.found.length, dl: S.solo.deadline, q: S.solo.questionsDone })`);
+  await ev(`(() => { const f = document.querySelector("#solo-form"); const i = document.querySelector("#solo-guess"); for (const a of S.solo.accepted) { if (S.solo.found.includes(a)) continue; if (S.solo.found.length >= 9) break; i.value = a.texte; f.dispatchEvent(new Event("submit", { cancelable: true })); } })()`);
+  const fillPts = await ev(`(() => { let add = 0; for (let k = ${preComplete.n}; k < S.solo.found.length; k++) add += S.solo.found[k].points; return add; })()`);
+  check("solo : 9/9 → +20 pts, +10 s, questionsDone", await ev(`S.solo.questionsDone === ${preComplete.q + 1} && S.solo.score === ${preComplete.s} + ${fillPts} + 20 && Math.abs(S.solo.deadline - (${preComplete.dl} + 2000 * (9 - ${preComplete.n}) + 10000)) < 500`), String(await ev(`JSON.stringify({s:S.solo.score, q:S.solo.questionsDone, dl:S.solo.deadline})`)));
+  check("solo : feedback « Les 9 trouvées »", await ev(`(document.querySelector("#solo-feedback").textContent || "").includes("Les 9 trouvées")`));
+  const qPrev = await ev(`S.solo.q.question`);
+  await sleep(1300);
+  check("solo : nouvelle question après 9/9", await ev(`S.screen === "soloPlay" && S.solo.q.question !== ${JSON.stringify(qPrev)} && S.solo.found.length === 0 && S.solo.questionsDone === 1`));
+  check("solo : slots remis à zéro", await ev(`document.querySelectorAll("#solo-grid .slot.found").length === 0`));
+
+  if (bombTxt) {
+    check("solo : prochaine question a une bombe", await ev(`typeof S.solo.bomb === "string" && S.solo.bomb.length > 0`));
+    const s0 = await ev(`S.solo.score`), d0 = await ev(`S.solo.deadline`);
+    await soloGuess(bombTxt);
+    check("solo : bombe → -5 pts / -5 s", await ev(`S.solo.score === ${s0 - 5} && Math.abs(S.solo.deadline - (${d0} - 5000)) < 500 && S.solo.bombHit === true`), String(await ev(`S.solo.score`)));
+    check("solo : feedback « BOMBE »", await ev(`(document.querySelector("#solo-feedback").textContent || "").includes("BOMBE")`));
+    const s1 = await ev(`S.solo.score`), d1 = await ev(`S.solo.deadline`);
+    await soloGuess(bombTxt);
+    check("solo : bombe une seule fois", await ev(`S.solo.score === ${s1} && S.solo.deadline === ${d1}`));
+  }
+
+  check("solo : questions affichées toutes différentes", await ev(`(() => { const a = window.__soloShown || []; return a.length >= 2 && new Set(a).size === a.length; })()`), String(await ev(`window.__soloShown.length`)) + " questions");
+
+  // mute en mode solo (sans re-render)
+  check("solo : bouton mute présent", await ev(`!!document.querySelector("#btn-mute")`));
+  const soloScoreMute = await ev(`S.solo.score`);
+  await click("#btn-mute");
+  check("solo : mute ON en place (même partie)", await ev(`JSON.parse(localStorage.getItem("dn_muted")) === true && document.querySelector("#btn-mute").textContent === "🔇" && S.screen === "soloPlay" && S.solo.score === ${soloScoreMute}`));
+  await click("#btn-mute");
+  check("solo : mute OFF", await ev(`JSON.parse(localStorage.getItem("dn_muted")) === false && document.querySelector("#btn-mute").textContent === "🔊"`));
+
+  // fin du chrono → écran final
+  await ev(`S.solo.deadline = Date.now() + 250`);
+  await sleep(700);
+  check("solo : chrono 0 → soloFinal + over", await ev(`S.screen === "soloFinal" && S.solo.over === true`));
+  check("solo : record sauvegardé localement", await ev(`(() => { const b = JSON.parse(localStorage.getItem("dn_best_solo")); return !!b && typeof b.score === "number" && typeof b.questions === "number"; })()`), String(await ev(`localStorage.getItem("dn_best_solo")`)));
+  check("solo : boutons Rejouer / Accueil", await ev(`!!document.querySelector("#btn-solo-again") && !!document.querySelector("#btn-solo-home")`));
+  const bestSolo = await ev(`JSON.parse(localStorage.getItem("dn_best_solo"))`);
+  await click("#btn-solo-again");
+  check("solo : Rejouer → nouvelle partie", await ev(`S.screen === "soloPlay" && S.solo.score === 0 && S.solo.questionsDone === 0 && S.solo.deadline > Date.now()`));
+  await ev(`S.solo.deadline = Date.now() + 250`);
+  await sleep(700);
+  check("solo : re-fin → soloFinal", await ev(`S.screen === "soloFinal"`));
+  await click("#btn-solo-home");
+  check("solo : accueil affiche « Record solo »", await ev(`S.screen === "home" && document.body.textContent.includes("Record solo : " + ${bestSolo.score} + " pts · " + ${bestSolo.questions} + " question" + (${bestSolo.questions} === 1 ? "" : "s"))`));
 
   check("aucune erreur JS dans la page", pageErrors.length === 0, pageErrors.length ? "→ " + pageErrors.join(" | ") : "");
 

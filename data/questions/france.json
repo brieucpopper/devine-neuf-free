@@ -398,5 +398,405 @@
     ],
     "bombe": null,
     "difficulte": 2
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 des plus grandes villes de France",
+    "reponses": [
+      { "texte": "Paris", "points": 1 },
+      { "texte": "Marseille", "points": 1 },
+      { "texte": "Lyon", "points": 1 },
+      { "texte": "Toulouse", "points": 1 },
+      { "texte": "Nice", "points": 1 },
+      { "texte": "Nantes", "points": 2 },
+      { "texte": "Montpellier", "points": 2 },
+      { "texte": "Strasbourg", "points": 2 },
+      { "texte": "Bordeaux", "points": 2 },
+      { "texte": "Lille", "points": 2 },
+      { "texte": "Rennes", "points": 5 },
+      { "texte": "Toulon", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 massifs montagneux français",
+    "reponses": [
+      { "texte": "Alpes", "points": 1 },
+      { "texte": "Pyrénées", "points": 1 },
+      { "texte": "Massif Central", "points": 1 },
+      { "texte": "Jura", "points": 1 },
+      { "texte": "Vosges", "points": 1 },
+      { "texte": "Massif Corse", "points": 2 },
+      { "texte": "Ardennes", "points": 2 },
+      { "texte": "Morvan", "points": 2 },
+      { "texte": "Maures", "points": 2 },
+      { "texte": "Estérel", "points": 2 },
+      { "texte": "Massif Armoricain", "points": 5 },
+      { "texte": "Aubrac", "points": 5 }
+    ],
+    "bombe": "Oural",
+    "difficulte": 2
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 lacs français",
+    "reponses": [
+      { "texte": "Lac Léman", "points": 1 },
+      { "texte": "Lac d'Annecy", "points": 1 },
+      { "texte": "Lac du Bourget", "points": 1 },
+      { "texte": "Lac de Serre-Ponçon", "points": 1 },
+      { "texte": "Lac de Grand-Lieu", "points": 1 },
+      { "texte": "Lac du Der-Chantecoq", "points": 2 },
+      { "texte": "Lac de Paladru", "points": 2 },
+      { "texte": "Lac de Vouglans", "points": 2 },
+      { "texte": "Lac d'Allos", "points": 2 },
+      { "texte": "Lac de Saint-Cassien", "points": 2 },
+      { "texte": "Lac de Naussac", "points": 5 },
+      { "texte": "Lac d'Hourtin", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 anciennes régions françaises (avant 2016)",
+    "reponses": [
+      { "texte": "Alsace", "points": 1 },
+      { "texte": "Lorraine", "points": 1 },
+      { "texte": "Champagne-Ardenne", "points": 1 },
+      { "texte": "Bourgogne", "points": 1 },
+      { "texte": "Franche-Comté", "points": 1 },
+      { "texte": "Rhône-Alpes", "points": 2 },
+      { "texte": "Auvergne", "points": 2 },
+      { "texte": "Languedoc-Roussillon", "points": 2 },
+      { "texte": "Midi-Pyrénées", "points": 2 },
+      { "texte": "Aquitaine", "points": 2 },
+      { "texte": "Poitou-Charentes", "points": 5 },
+      { "texte": "Nord-Pas-de-Calais", "points": 5 }
+    ],
+    "bombe": "Occitanie",
+    "difficulte": 2
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 desserts français",
+    "reponses": [
+      { "texte": "Crème brûlée", "points": 1 },
+      { "texte": "Macaron", "points": 1 },
+      { "texte": "Éclair au chocolat", "points": 1 },
+      { "texte": "Tarte Tatin", "points": 1 },
+      { "texte": "Mille-feuille", "points": 1 },
+      { "texte": "Paris-Brest", "points": 2 },
+      { "texte": "Profiteroles", "points": 2 },
+      { "texte": "Crêpe Suzette", "points": 2 },
+      { "texte": "Île flottante", "points": 2 },
+      { "texte": "Canelé", "points": 2 },
+      { "texte": "Kouign-amann", "points": 5 },
+      { "texte": "Far breton", "points": 5 }
+    ],
+    "bombe": "Tiramisu",
+    "difficulte": 1
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 places célèbres des villes de France",
+    "reponses": [
+      { "texte": "Place de la Concorde", "points": 1 },
+      { "texte": "Place de la Bastille", "points": 1 },
+      { "texte": "Place du Capitole", "points": 1 },
+      { "texte": "Place Stanislas", "points": 1 },
+      { "texte": "Place Bellecour", "points": 1 },
+      { "texte": "Place des Vosges", "points": 2 },
+      { "texte": "Place des Terreaux", "points": 2 },
+      { "texte": "Place Kléber", "points": 2 },
+      { "texte": "Place Masséna", "points": 2 },
+      { "texte": "Place Vendôme", "points": 2 },
+      { "texte": "Place Ducale", "points": 5 },
+      { "texte": "Place des Quinconces", "points": 5 }
+    ],
+    "bombe": "Place Rouge",
+    "difficulte": 3
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 aéroports français",
+    "reponses": [
+      { "texte": "Paris-Charles-de-Gaulle", "points": 1 },
+      { "texte": "Paris-Orly", "points": 1 },
+      { "texte": "Nice-Côte d'Azur", "points": 1 },
+      { "texte": "Lyon-Saint-Exupéry", "points": 1 },
+      { "texte": "Marseille-Provence", "points": 1 },
+      { "texte": "Toulouse-Blagnac", "points": 2 },
+      { "texte": "Bordeaux-Mérignac", "points": 2 },
+      { "texte": "Montpellier-Méditerranée", "points": 2 },
+      { "texte": "Nantes-Atlantique", "points": 2 },
+      { "texte": "Beauvais-Tillé", "points": 2 },
+      { "texte": "Lille-Lesquin", "points": 5 },
+      { "texte": "Strasbourg-Entzheim", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 clubs de football français",
+    "reponses": [
+      { "texte": "Paris Saint-Germain", "points": 1 },
+      { "texte": "Olympique de Marseille", "points": 1 },
+      { "texte": "Olympique lyonnais", "points": 1 },
+      { "texte": "OGC Nice", "points": 1 },
+      { "texte": "Montpellier HSC", "points": 1 },
+      { "texte": "AS Saint-Étienne", "points": 2 },
+      { "texte": "FC Nantes", "points": 2 },
+      { "texte": "LOSC Lille", "points": 2 },
+      { "texte": "RC Lens", "points": 2 },
+      { "texte": "RC Strasbourg", "points": 2 },
+      { "texte": "Stade de Reims", "points": 5 },
+      { "texte": "AJ Auxerre", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 châteaux français situés hors de la vallée de la Loire",
+    "reponses": [
+      { "texte": "Château de Versailles", "points": 1 },
+      { "texte": "Château de Fontainebleau", "points": 1 },
+      { "texte": "Château de Chantilly", "points": 1 },
+      { "texte": "Château du Haut-Kœnigsbourg", "points": 1 },
+      { "texte": "Château de Vincennes", "points": 1 },
+      { "texte": "Château de Pierrefonds", "points": 2 },
+      { "texte": "Château de Josselin", "points": 2 },
+      { "texte": "Château de Fougères", "points": 2 },
+      { "texte": "Château de Beynac", "points": 2 },
+      { "texte": "Château de Castelnaud", "points": 2 },
+      { "texte": "Château de Bonaguil", "points": 5 },
+      { "texte": "Château de Suscinio", "points": 5 }
+    ],
+    "bombe": "Château de Chambord",
+    "difficulte": 2
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 cépages cultivés en France",
+    "reponses": [
+      { "texte": "Merlot", "points": 1 },
+      { "texte": "Cabernet Sauvignon", "points": 1 },
+      { "texte": "Pinot noir", "points": 1 },
+      { "texte": "Chardonnay", "points": 1 },
+      { "texte": "Sauvignon blanc", "points": 1 },
+      { "texte": "Syrah", "points": 2 },
+      { "texte": "Grenache", "points": 2 },
+      { "texte": "Gamay", "points": 2 },
+      { "texte": "Chenin blanc", "points": 2 },
+      { "texte": "Sémillon", "points": 2 },
+      { "texte": "Mourvèdre", "points": 5 },
+      { "texte": "Viognier", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 musées célèbres en France",
+    "reponses": [
+      { "texte": "Musée du Louvre", "points": 1 },
+      { "texte": "Musée d'Orsay", "points": 1 },
+      { "texte": "Centre Pompidou", "points": 1 },
+      { "texte": "Musée Picasso", "points": 1 },
+      { "texte": "Musée Rodin", "points": 2 },
+      { "texte": "Musée de l'Orangerie", "points": 2 },
+      { "texte": "Musée du Quai Branly", "points": 2 },
+      { "texte": "MuCEM", "points": 2 },
+      { "texte": "Musée des Confluences", "points": 2 },
+      { "texte": "Musée Unterlinden", "points": 5 },
+      { "texte": "Musée Fabre", "points": 5 },
+      { "texte": "Musée Matisse", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 grands ports français",
+    "reponses": [
+      { "texte": "Le Havre", "points": 1 },
+      { "texte": "Marseille", "points": 1 },
+      { "texte": "Dunkerque", "points": 1 },
+      { "texte": "Calais", "points": 1 },
+      { "texte": "La Rochelle", "points": 1 },
+      { "texte": "Saint-Nazaire", "points": 2 },
+      { "texte": "Rouen", "points": 2 },
+      { "texte": "Bordeaux", "points": 2 },
+      { "texte": "Brest", "points": 2 },
+      { "texte": "Toulon", "points": 2 },
+      { "texte": "Cherbourg", "points": 5 },
+      { "texte": "Sète", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 ponts célèbres de France",
+    "reponses": [
+      { "texte": "Pont du Gard", "points": 1 },
+      { "texte": "Viaduc de Millau", "points": 1 },
+      { "texte": "Pont Alexandre-III", "points": 1 },
+      { "texte": "Pont Neuf", "points": 1 },
+      { "texte": "Pont de Normandie", "points": 1 },
+      { "texte": "Pont de Tancarville", "points": 2 },
+      { "texte": "Pont d'Avignon", "points": 2 },
+      { "texte": "Pont de l'île de Ré", "points": 2 },
+      { "texte": "Pont de Saint-Nazaire", "points": 2 },
+      { "texte": "Pont Valentré", "points": 2 },
+      { "texte": "Pont-canal de Briare", "points": 5 },
+      { "texte": "Pont de Brotonne", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 villes thermales françaises",
+    "reponses": [
+      { "texte": "Vichy", "points": 1 },
+      { "texte": "Évian-les-Bains", "points": 1 },
+      { "texte": "Dax", "points": 1 },
+      { "texte": "Vittel", "points": 1 },
+      { "texte": "Aix-les-Bains", "points": 1 },
+      { "texte": "La Bourboule", "points": 2 },
+      { "texte": "Bagnères-de-Luchon", "points": 2 },
+      { "texte": "Contrexéville", "points": 2 },
+      { "texte": "Gréoux-les-Bains", "points": 2 },
+      { "texte": "Cauterets", "points": 2 },
+      { "texte": "Bagnères-de-Bigorre", "points": 5 },
+      { "texte": "Plombières-les-Bains", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 quartiers célèbres de Paris",
+    "reponses": [
+      { "texte": "Montmartre", "points": 1 },
+      { "texte": "Le Marais", "points": 1 },
+      { "texte": "Quartier latin", "points": 1 },
+      { "texte": "Saint-Germain-des-Prés", "points": 1 },
+      { "texte": "Champs-Élysées", "points": 1 },
+      { "texte": "Belleville", "points": 2 },
+      { "texte": "Les Halles", "points": 2 },
+      { "texte": "Montparnasse", "points": 2 },
+      { "texte": "Bastille", "points": 2 },
+      { "texte": "Pigalle", "points": 2 },
+      { "texte": "Ménilmontant", "points": 5 },
+      { "texte": "Butte-aux-Cailles", "points": 5 }
+    ],
+    "bombe": "Le Vieux-Port",
+    "difficulte": 3
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 villes côtières françaises de Méditerranée",
+    "reponses": [
+      { "texte": "Marseille", "points": 1 },
+      { "texte": "Nice", "points": 1 },
+      { "texte": "Toulon", "points": 1 },
+      { "texte": "Cannes", "points": 1 },
+      { "texte": "Saint-Tropez", "points": 1 },
+      { "texte": "Antibes", "points": 2 },
+      { "texte": "Fréjus", "points": 2 },
+      { "texte": "Hyères", "points": 2 },
+      { "texte": "Menton", "points": 2 },
+      { "texte": "Sète", "points": 2 },
+      { "texte": "La Ciotat", "points": 5 },
+      { "texte": "Collioure", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 cinéastes français",
+    "reponses": [
+      { "texte": "François Truffaut", "points": 1 },
+      { "texte": "Jean-Luc Godard", "points": 1 },
+      { "texte": "Jean Renoir", "points": 1 },
+      { "texte": "Luc Besson", "points": 1 },
+      { "texte": "Claude Chabrol", "points": 2 },
+      { "texte": "Jacques Audiard", "points": 2 },
+      { "texte": "Agnès Varda", "points": 2 },
+      { "texte": "Jacques Tati", "points": 2 },
+      { "texte": "Louis Malle", "points": 2 },
+      { "texte": "Robert Bresson", "points": 5 },
+      { "texte": "François Ozon", "points": 5 },
+      { "texte": "Cédric Klapisch", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 parcs d'attractions en France",
+    "reponses": [
+      { "texte": "Disneyland Paris", "points": 1 },
+      { "texte": "Parc Astérix", "points": 1 },
+      { "texte": "Puy du Fou", "points": 1 },
+      { "texte": "Futuroscope", "points": 1 },
+      { "texte": "Nigloland", "points": 1 },
+      { "texte": "Le Pal", "points": 2 },
+      { "texte": "Marineland", "points": 2 },
+      { "texte": "OK Corral", "points": 2 },
+      { "texte": "Bagatelle", "points": 2 },
+      { "texte": "Mer de Sable", "points": 2 },
+      { "texte": "Vulcania", "points": 5 },
+      { "texte": "Fraispertuis-City", "points": 5 }
+    ],
+    "bombe": "Europa-Park",
+    "difficulte": 1
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 pains français",
+    "reponses": [
+      { "texte": "Baguette", "points": 1 },
+      { "texte": "Pain de campagne", "points": 1 },
+      { "texte": "Pain complet", "points": 1 },
+      { "texte": "Pain de tradition", "points": 1 },
+      { "texte": "Pain au levain", "points": 1 },
+      { "texte": "Ficelle", "points": 2 },
+      { "texte": "Pain de seigle", "points": 2 },
+      { "texte": "Pain aux céréales", "points": 2 },
+      { "texte": "Fougasse", "points": 2 },
+      { "texte": "Pain de mie", "points": 2 },
+      { "texte": "Miche", "points": 5 },
+      { "texte": "Pain viennois", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 plages célèbres de France",
+    "reponses": [
+      { "texte": "Deauville", "points": 1 },
+      { "texte": "Biarritz", "points": 1 },
+      { "texte": "Étretat", "points": 1 },
+      { "texte": "La Baule", "points": 1 },
+      { "texte": "Les Sables-d'Olonne", "points": 1 },
+      { "texte": "Pampelonne", "points": 2 },
+      { "texte": "La Croisette", "points": 2 },
+      { "texte": "Lacanau", "points": 2 },
+      { "texte": "Hossegor", "points": 2 },
+      { "texte": "Juan-les-Pins", "points": 2 },
+      { "texte": "Palavas-les-Flots", "points": 5 },
+      { "texte": "Gruissan", "points": 5 }
+    ],
+    "bombe": "Copacabana",
+    "difficulte": 2
   }
 ]

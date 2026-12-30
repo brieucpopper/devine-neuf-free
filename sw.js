@@ -1,6 +1,6 @@
 /* Devine Neuf — service worker minimal : met tout en cache pour un usage 100 % hors-ligne. */
-const CACHE = "devine-neuf-v3";
-const ASSETS = ["./", "./index.html", "./css/style.css", "./js/app.js", "./js/questions.js", "./manifest.webmanifest", "./icons/icon.svg"];
+const CACHE = "devine-neuf-v4";
+const ASSETS = ["./", "./index.html", "./css/style.css", "./js/app.js", "./js/questions.js", "./manifest.webmanifest", "./icons/icon.svg", "./icons/apple-touch-icon.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));

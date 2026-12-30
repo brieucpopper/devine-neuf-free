@@ -14,7 +14,7 @@ Il suffit d'ouvrir la page sur un téléphone ou un ordinateur (une fois chargé
 
 ## Règles
 
-- 2 à 4 équipes jouent à tour de rôle sur le même appareil.
+- 2 à 4 équipes jouent à tour de rôle sur le même appareil. **L'équipe qui commence chaque manche est tirée au sort**, puis les équipes tournent dans l'ordre (la manche se termine quand on revient à l'équipe de départ).
 - À chaque tour, **une équipe devine à voix haute** ; **l'équipe adverse** tient l'appareil, lit la question et **coche les réponses** citées pendant 60 secondes.
 - L'écran affiche **9 réponses** (tirées parmi les 12 de la question), en ordre alphabétique, chacune avec sa valeur : **1 pt** (commune), **2 pts** (moyenne) ou **5 pts** (rare).
 - 💣 Parfois, une **bombe** s'affiche en bas de la liste : si elle est cochée, elle coûte **-5 pts**.
@@ -22,18 +22,32 @@ Il suffit d'ouvrir la page sur un téléphone ou un ordinateur (une fois chargé
 - 🎁 **Bonus** — chaque équipe en a 3, chacun utilisable **une seule fois par partie**, proposés à l'apparition de chaque question :
   - **x2** : toutes les cartes de la question sont doublées (bombe incluse : -5 → -10) ;
   - **+2** : chaque réponse gagne 2 pts (la bombe reste à -5) ;
-  - **change** : la question est remplacée par une nouvelle et le chrono revient à 60 s.
-  On sélectionne un bonus puis on **confirme** : x2, +2 ou aucun bonus lancent le chrono ; avec change, on peut encore choisir x2, +2 ou rien sur la nouvelle question. Jamais x2 et +2 sur la même question.
+  - **change** : la question est remplacée par une nouvelle (jamais une déjà posée) et le chrono revient à 60 s.
+  On sélectionne un bonus puis on **confirme** : x2, +2 ou aucun bonus lancent le chrono ; avec change, on peut encore choisir x2, +2 ou rien sur la nouvelle question. **Un seul bonus de score (x2 ou +2) par question** : jamais x2 et +2 ensemble.
 - Quand le temps est écoulé, on **reste sur l'écran** : on peut encore cocher ou décocher ce qui a été dit, puis valider avec **⏭**. Le bouton ⏭ permet aussi de valider avant la fin du chrono.
-- Après chaque manche (toutes les équipes ont joué), tableau des scores ; podium à la fin de la partie.
+- Après chaque manche (toutes les équipes ont joué), **tableau des scores** avec, pour chaque équipe, des **pastilles indiquant les bonus restants** (en couleur = dispo, grisée = utilisée) ; podium à la fin de la partie.
+- Aucune question ne se répète au cours d'une même partie.
+- 🔇 Un bouton **son** (accueil et écran de jeu) coupe les bips ; les **vibrations** (à 30 s puis 10/9/8 s) restent actives.
+- À la fin, un récapitulatif **« Stats de la partie »** (réponses trouvées, tours parfaits, bombes, bonus, meilleur tour) et un bouton **🔁 Revanche** relance immédiatement une partie avec les mêmes équipes.
+
+## Mode solo
+
+Un mode à un seul joueur, sur le même appareil : tu **tape les réponses au clavier** au lieu de les cocher.
+
+- Un **chrono global de 60 s** pour toute la partie ; elle s'arrête quand il tombe à 0.
+- Chaque bonne réponse rapporte sa valeur de rareté (**1, 2 ou 5 pts**) **et ajoute +2 s**.
+- Quand les **9 réponses** d'une question sont trouvées : **+20 pts et +10 s**, puis passage automatique à la question suivante.
+- Taper la **réponse piège 💣** coûte **-5 pts et -5 s** (une seule fois par question).
+- Les **accents, majuscules et petites fautes** sont tolérés dans la saisie.
+- Le **record est enregistré localement** (score + nombre de questions terminées) et affiché sur l'accueil.
 
 ## Développement
 
 ```
 scripts/build-questions.mjs   # fusionne/valide data/questions/*.json -> js/questions.js
-data/questions/               # banque de 200 questions (20 par thème, JSON)
+data/questions/               # banque de questions (JSON, 10 thèmes)
 node scripts/build-questions.mjs
-node scripts/e2e.mjs          # test de bout en bout (Chrome headless, serveur local sur :8642)
+node scripts/e2e.mjs          # test de bout en bout (Chrome headless, serveur local sur :8650)
 ```
 
 Chaque réponse de `data/questions/*.json` est pondérée : `{ "texte": "…", "points": 1|2|5 }`.

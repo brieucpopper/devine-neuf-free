@@ -398,5 +398,405 @@
     ],
     "bombe": null,
     "difficulte": 3
+  },
+  {
+    "theme": "histoire",
+    "question": "Citez 9 présidents des États-Unis",
+    "reponses": [
+      { "texte": "George Washington", "points": 1 },
+      { "texte": "Abraham Lincoln", "points": 1 },
+      { "texte": "John Fitzgerald Kennedy", "points": 1 },
+      { "texte": "Barack Obama", "points": 1 },
+      { "texte": "George W. Bush", "points": 1 },
+      { "texte": "Thomas Jefferson", "points": 2 },
+      { "texte": "Franklin D. Roosevelt", "points": 2 },
+      { "texte": "Ronald Reagan", "points": 2 },
+      { "texte": "Harry Truman", "points": 2 },
+      { "texte": "Dwight Eisenhower", "points": 5 },
+      { "texte": "Theodore Roosevelt", "points": 5 },
+      { "texte": "John Adams", "points": 5 }
+    ],
+    "bombe": "Benjamin Franklin",
+    "difficulte": 1
+  },
+  {
+    "theme": "histoire",
+    "question": "Citez 9 grands explorateurs de l'histoire",
+    "reponses": [
+      { "texte": "Christophe Colomb", "points": 1 },
+      { "texte": "Vasco de Gama", "points": 1 },
+      { "texte": "Magellan", "points": 1 },
+      { "texte": "Marco Polo", "points": 1 },
+      { "texte": "Jacques Cartier", "points": 1 },
+      { "texte": "James Cook", "points": 2 },
+      { "texte": "Amerigo Vespucci", "points": 2 },
+      { "texte": "David Livingstone", "points": 2 },
+      { "texte": "Roald Amundsen", "points": 2 },
+      { "texte": "Samuel de Champlain", "points": 5 },
+      { "texte": "Bartolomeu Dias", "points": 5 },
+      { "texte": "Henry Hudson", "points": 5 }
+    ],
+    "bombe": "Ulysse",
+    "difficulte": 1
+  },
+  {
+    "theme": "histoire",
+    "question": "Citez 9 monuments antiques célèbres",
+    "reponses": [
+      { "texte": "Pyramide de Khéops", "points": 1 },
+      { "texte": "Colisée", "points": 1 },
+      { "texte": "Parthénon", "points": 1 },
+      { "texte": "Acropole", "points": 1 },
+      { "texte": "Sphinx de Gizeh", "points": 1 },
+      { "texte": "Pétra", "points": 2 },
+      { "texte": "Pont du Gard", "points": 2 },
+      { "texte": "Colosse de Rhodes", "points": 2 },
+      { "texte": "Arènes de Nîmes", "points": 2 },
+      { "texte": "Panthéon de Rome", "points": 5 },
+      { "texte": "Temple de Louxor", "points": 5 },
+      { "texte": "Ziggourat d'Ur", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "histoire",
+    "question": "Citez 9 grands inventeurs de l'histoire",
+    "reponses": [
+      { "texte": "Thomas Edison", "points": 1 },
+      { "texte": "Gutenberg", "points": 1 },
+      { "texte": "Alexander Graham Bell", "points": 1 },
+      { "texte": "Nikola Tesla", "points": 1 },
+      { "texte": "Les frères Lumière", "points": 1 },
+      { "texte": "James Watt", "points": 2 },
+      { "texte": "Alfred Nobel", "points": 2 },
+      { "texte": "Rudolf Diesel", "points": 2 },
+      { "texte": "Léonard de Vinci", "points": 2 },
+      { "texte": "Guglielmo Marconi", "points": 5 },
+      { "texte": "Louis Daguerre", "points": 5 },
+      { "texte": "Samuel Morse", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "histoire",
+    "question": "Citez 9 grands chefs militaires de l'histoire",
+    "reponses": [
+      { "texte": "Napoléon", "points": 1 },
+      { "texte": "Jules César", "points": 1 },
+      { "texte": "Alexandre le Grand", "points": 1 },
+      { "texte": "Hannibal", "points": 1 },
+      { "texte": "Jeanne d'Arc", "points": 1 },
+      { "texte": "Gengis Khan", "points": 2 },
+      { "texte": "Attila", "points": 2 },
+      { "texte": "Wellington", "points": 2 },
+      { "texte": "Frédéric II de Prusse", "points": 2 },
+      { "texte": "Turenne", "points": 5 },
+      { "texte": "Vauban", "points": 5 },
+      { "texte": "Saladin", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "histoire",
+    "question": "Citez 9 dieux de la mythologie nordique",
+    "reponses": [
+      { "texte": "Odin", "points": 1 },
+      { "texte": "Thor", "points": 1 },
+      { "texte": "Loki", "points": 1 },
+      { "texte": "Balder", "points": 1 },
+      { "texte": "Freya", "points": 1 },
+      { "texte": "Heimdall", "points": 2 },
+      { "texte": "Tyr", "points": 2 },
+      { "texte": "Frigg", "points": 2 },
+      { "texte": "Hel", "points": 2 },
+      { "texte": "Njörd", "points": 5 },
+      { "texte": "Bragi", "points": 5 },
+      { "texte": "Idunn", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "histoire",
+    "question": "Citez 9 grands empires de l'histoire",
+    "reponses": [
+      { "texte": "Empire romain", "points": 1 },
+      { "texte": "Empire ottoman", "points": 1 },
+      { "texte": "Empire byzantin", "points": 1 },
+      { "texte": "Empire mongol", "points": 1 },
+      { "texte": "Empire britannique", "points": 1 },
+      { "texte": "Saint-Empire romain germanique", "points": 2 },
+      { "texte": "Empire russe", "points": 2 },
+      { "texte": "Empire napoléonien", "points": 2 },
+      { "texte": "Empire moghol", "points": 2 },
+      { "texte": "Empire sassanide", "points": 5 },
+      { "texte": "Empire carolingien", "points": 5 },
+      { "texte": "Empire achéménide", "points": 5 }
+    ],
+    "bombe": "Grèce antique",
+    "difficulte": 2
+  },
+  {
+    "theme": "histoire",
+    "question": "Citez 9 femmes célèbres de l'histoire du monde",
+    "reponses": [
+      { "texte": "Cléopâtre", "points": 1 },
+      { "texte": "Jeanne d'Arc", "points": 1 },
+      { "texte": "Marie Curie", "points": 1 },
+      { "texte": "Élisabeth Ière", "points": 1 },
+      { "texte": "Catherine II de Russie", "points": 1 },
+      { "texte": "Indira Gandhi", "points": 2 },
+      { "texte": "Golda Meir", "points": 2 },
+      { "texte": "Eva Perón", "points": 2 },
+      { "texte": "Margaret Thatcher", "points": 2 },
+      { "texte": "Impératrice Cixi", "points": 5 },
+      { "texte": "Théodora", "points": 5 },
+      { "texte": "Emmeline Pankhurst", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "histoire",
+    "question": "Citez 9 révolutions de l'histoire",
+    "reponses": [
+      { "texte": "Révolution française", "points": 1 },
+      { "texte": "Révolution américaine", "points": 1 },
+      { "texte": "Révolution russe", "points": 1 },
+      { "texte": "Révolution industrielle", "points": 1 },
+      { "texte": "Révolution anglaise", "points": 1 },
+      { "texte": "Révolution chinoise", "points": 2 },
+      { "texte": "Révolution mexicaine", "points": 2 },
+      { "texte": "Révolution cubaine", "points": 2 },
+      { "texte": "Révolution iranienne", "points": 2 },
+      { "texte": "Révolution de 1848", "points": 5 },
+      { "texte": "Révolution des Œillets", "points": 5 },
+      { "texte": "Révolution sandiniste", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "histoire",
+    "question": "Citez 9 papes de l'histoire",
+    "reponses": [
+      { "texte": "Pape François", "points": 1 },
+      { "texte": "Jean-Paul II", "points": 1 },
+      { "texte": "Benoît XVI", "points": 1 },
+      { "texte": "Pie XII", "points": 1 },
+      { "texte": "Jean XXIII", "points": 1 },
+      { "texte": "Urbain II", "points": 2 },
+      { "texte": "Alexandre VI", "points": 2 },
+      { "texte": "Léon X", "points": 2 },
+      { "texte": "Grégoire VII", "points": 2 },
+      { "texte": "Grégoire Ier", "points": 5 },
+      { "texte": "Innocent III", "points": 5 },
+      { "texte": "Léon XIII", "points": 5 }
+    ],
+    "bombe": "Martin Luther",
+    "difficulte": 2
+  },
+  {
+    "theme": "histoire",
+    "question": "Citez 9 grands penseurs de la Grèce antique",
+    "reponses": [
+      { "texte": "Socrate", "points": 1 },
+      { "texte": "Platon", "points": 1 },
+      { "texte": "Aristote", "points": 1 },
+      { "texte": "Pythagore", "points": 1 },
+      { "texte": "Archimède", "points": 1 },
+      { "texte": "Thalès", "points": 2 },
+      { "texte": "Épicure", "points": 2 },
+      { "texte": "Diogène", "points": 2 },
+      { "texte": "Héraclite", "points": 2 },
+      { "texte": "Ératosthène", "points": 5 },
+      { "texte": "Zénon d'Élée", "points": 5 },
+      { "texte": "Démocrite", "points": 5 }
+    ],
+    "bombe": "Homère",
+    "difficulte": 2
+  },
+  {
+    "theme": "histoire",
+    "question": "Citez 9 événements de la Révolution française",
+    "reponses": [
+      { "texte": "Prise de la Bastille", "points": 1 },
+      { "texte": "Serment du Jeu de paume", "points": 1 },
+      { "texte": "Nuit du 4 août", "points": 1 },
+      { "texte": "Exécution de Louis XVI", "points": 1 },
+      { "texte": "Déclaration des droits de l'homme", "points": 1 },
+      { "texte": "Fuite de Varennes", "points": 2 },
+      { "texte": "Chute de Robespierre", "points": 2 },
+      { "texte": "Proclamation de la République", "points": 2 },
+      { "texte": "Fête de la Fédération", "points": 2 },
+      { "texte": "Prise des Tuileries", "points": 5 },
+      { "texte": "Guerre de Vendée", "points": 5 },
+      { "texte": "Coup d'État du 18 Brumaire", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "histoire",
+    "question": "Citez 9 traités célèbres de l'histoire",
+    "reponses": [
+      { "texte": "Traité de Versailles", "points": 1 },
+      { "texte": "Traité de Rome", "points": 1 },
+      { "texte": "Traité de Maastricht", "points": 1 },
+      { "texte": "Traité de Paris", "points": 1 },
+      { "texte": "Traité de Westphalie", "points": 1 },
+      { "texte": "Traité de Tordesillas", "points": 2 },
+      { "texte": "Traité d'Utrecht", "points": 2 },
+      { "texte": "Traité de Nimègue", "points": 2 },
+      { "texte": "Traité de Lausanne", "points": 2 },
+      { "texte": "Traité de Karlowitz", "points": 5 },
+      { "texte": "Traité de Ryswick", "points": 5 },
+      { "texte": "Traité de Campoformio", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "histoire",
+    "question": "Citez 9 batailles du Moyen Âge",
+    "reponses": [
+      { "texte": "Bataille d'Hastings", "points": 1 },
+      { "texte": "Bataille d'Azincourt", "points": 1 },
+      { "texte": "Bataille de Bouvines", "points": 1 },
+      { "texte": "Bataille de Crécy", "points": 1 },
+      { "texte": "Bataille de Poitiers", "points": 1 },
+      { "texte": "Bataille de Roncevaux", "points": 2 },
+      { "texte": "Bataille de Manzikert", "points": 2 },
+      { "texte": "Bataille de Grunwald", "points": 2 },
+      { "texte": "Bataille de Formigny", "points": 2 },
+      { "texte": "Bataille de Liegnitz", "points": 5 },
+      { "texte": "Bataille de Patay", "points": 5 },
+      { "texte": "Bataille de Kosovo Polje", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "histoire",
+    "question": "Citez 9 dynasties royales de l'histoire",
+    "reponses": [
+      { "texte": "Capétiens", "points": 1 },
+      { "texte": "Bourbons", "points": 1 },
+      { "texte": "Mérovingiens", "points": 1 },
+      { "texte": "Carolingiens", "points": 1 },
+      { "texte": "Tudors", "points": 1 },
+      { "texte": "Valois", "points": 2 },
+      { "texte": "Stuart", "points": 2 },
+      { "texte": "Habsbourg", "points": 2 },
+      { "texte": "Romanov", "points": 2 },
+      { "texte": "Plantagenêt", "points": 5 },
+      { "texte": "Bragance", "points": 5 },
+      { "texte": "Vasa", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "histoire",
+    "question": "Citez 9 figures de la Rome antique (hors empereurs)",
+    "reponses": [
+      { "texte": "Jules César", "points": 1 },
+      { "texte": "Cicéron", "points": 1 },
+      { "texte": "Spartacus", "points": 1 },
+      { "texte": "Marc Antoine", "points": 1 },
+      { "texte": "Brutus", "points": 1 },
+      { "texte": "Scipion l'Africain", "points": 2 },
+      { "texte": "Sénèque", "points": 2 },
+      { "texte": "Virgile", "points": 2 },
+      { "texte": "Agrippa", "points": 2 },
+      { "texte": "Caton l'Ancien", "points": 5 },
+      { "texte": "Ovide", "points": 5 },
+      { "texte": "Tite-Live", "points": 5 }
+    ],
+    "bombe": "Auguste",
+    "difficulte": 3
+  },
+  {
+    "theme": "histoire",
+    "question": "Citez 9 peuples barbares de l'Antiquité",
+    "reponses": [
+      { "texte": "Francs", "points": 1 },
+      { "texte": "Goths", "points": 1 },
+      { "texte": "Wisigoths", "points": 1 },
+      { "texte": "Ostrogoths", "points": 1 },
+      { "texte": "Vandales", "points": 1 },
+      { "texte": "Huns", "points": 2 },
+      { "texte": "Saxons", "points": 2 },
+      { "texte": "Angles", "points": 2 },
+      { "texte": "Lombards", "points": 2 },
+      { "texte": "Burgondes", "points": 5 },
+      { "texte": "Alamans", "points": 5 },
+      { "texte": "Suèves", "points": 5 }
+    ],
+    "bombe": "Romains",
+    "difficulte": 3
+  },
+  {
+    "theme": "histoire",
+    "question": "Citez 9 souverains de Russie (tsars ou impératrices)",
+    "reponses": [
+      { "texte": "Ivan le Terrible", "points": 1 },
+      { "texte": "Pierre le Grand", "points": 1 },
+      { "texte": "Catherine II", "points": 1 },
+      { "texte": "Nicolas II", "points": 1 },
+      { "texte": "Alexandre Ier", "points": 1 },
+      { "texte": "Alexandre II", "points": 2 },
+      { "texte": "Nicolas Ier", "points": 2 },
+      { "texte": "Paul Ier", "points": 2 },
+      { "texte": "Alexandre III", "points": 2 },
+      { "texte": "Michel Romanov", "points": 5 },
+      { "texte": "Boris Godounov", "points": 5 },
+      { "texte": "Élisabeth Ière de Russie", "points": 5 }
+    ],
+    "bombe": "Lénine",
+    "difficulte": 3
+  },
+  {
+    "theme": "histoire",
+    "question": "Citez 9 personnages historiques assassinés",
+    "reponses": [
+      { "texte": "Jules César", "points": 1 },
+      { "texte": "Abraham Lincoln", "points": 1 },
+      { "texte": "John F. Kennedy", "points": 1 },
+      { "texte": "Martin Luther King", "points": 1 },
+      { "texte": "Gandhi", "points": 1 },
+      { "texte": "Henri IV", "points": 2 },
+      { "texte": "Malcolm X", "points": 2 },
+      { "texte": "Jean Jaurès", "points": 2 },
+      { "texte": "Yitzhak Rabin", "points": 2 },
+      { "texte": "Nicolas II", "points": 5 },
+      { "texte": "Indira Gandhi", "points": 5 },
+      { "texte": "François-Ferdinand", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "histoire",
+    "question": "Citez 9 figures de la conquête spatiale",
+    "reponses": [
+      { "texte": "Neil Armstrong", "points": 1 },
+      { "texte": "Youri Gagarine", "points": 1 },
+      { "texte": "Buzz Aldrin", "points": 1 },
+      { "texte": "Valentina Terechkova", "points": 1 },
+      { "texte": "John Glenn", "points": 1 },
+      { "texte": "Alan Shepard", "points": 2 },
+      { "texte": "Michael Collins", "points": 2 },
+      { "texte": "Sally Ride", "points": 2 },
+      { "texte": "Chris Hadfield", "points": 2 },
+      { "texte": "Alexeï Leonov", "points": 5 },
+      { "texte": "James Lovell", "points": 5 },
+      { "texte": "Sergueï Korolev", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
   }
 ]

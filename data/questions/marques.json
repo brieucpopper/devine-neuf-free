@@ -398,5 +398,405 @@
     ],
     "bombe": "Bacardi",
     "difficulte": 3
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 marques de vêtements de sport",
+    "reponses": [
+      { "texte": "Nike", "points": 1 },
+      { "texte": "Adidas", "points": 1 },
+      { "texte": "Puma", "points": 1 },
+      { "texte": "Reebok", "points": 1 },
+      { "texte": "Under Armour", "points": 1 },
+      { "texte": "New Balance", "points": 2 },
+      { "texte": "Asics", "points": 2 },
+      { "texte": "Fila", "points": 2 },
+      { "texte": "Champion", "points": 2 },
+      { "texte": "Salomon", "points": 5 },
+      { "texte": "Kappa", "points": 5 },
+      { "texte": "Mizuno", "points": 5 }
+    ],
+    "bombe": "Levi's",
+    "difficulte": 1
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 compagnies aériennes",
+    "reponses": [
+      { "texte": "Air France", "points": 1 },
+      { "texte": "Ryanair", "points": 1 },
+      { "texte": "EasyJet", "points": 1 },
+      { "texte": "Emirates", "points": 1 },
+      { "texte": "Lufthansa", "points": 1 },
+      { "texte": "British Airways", "points": 2 },
+      { "texte": "KLM", "points": 2 },
+      { "texte": "American Airlines", "points": 2 },
+      { "texte": "Qatar Airways", "points": 2 },
+      { "texte": "Delta Air Lines", "points": 2 },
+      { "texte": "Singapore Airlines", "points": 5 },
+      { "texte": "Turkish Airlines", "points": 5 }
+    ],
+    "bombe": "Airbus",
+    "difficulte": 2
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 enseignes de restauration rapide",
+    "reponses": [
+      { "texte": "McDonald's", "points": 1 },
+      { "texte": "Burger King", "points": 1 },
+      { "texte": "KFC", "points": 1 },
+      { "texte": "Quick", "points": 1 },
+      { "texte": "Subway", "points": 1 },
+      { "texte": "Pizza Hut", "points": 2 },
+      { "texte": "Domino's Pizza", "points": 2 },
+      { "texte": "Taco Bell", "points": 2 },
+      { "texte": "Five Guys", "points": 2 },
+      { "texte": "O'Tacos", "points": 2 },
+      { "texte": "Wendy's", "points": 5 },
+      { "texte": "Carl's Jr", "points": 5 }
+    ],
+    "bombe": "Starbucks",
+    "difficulte": 1
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 marques de boissons énergisantes",
+    "reponses": [
+      { "texte": "Red Bull", "points": 1 },
+      { "texte": "Monster Energy", "points": 1 },
+      { "texte": "Burn", "points": 1 },
+      { "texte": "Dark Dog", "points": 1 },
+      { "texte": "Rockstar", "points": 2 },
+      { "texte": "Hell Energy", "points": 2 },
+      { "texte": "NOS", "points": 2 },
+      { "texte": "Amp", "points": 2 },
+      { "texte": "Venom", "points": 2 },
+      { "texte": "Reign", "points": 5 },
+      { "texte": "G Fuel", "points": 5 },
+      { "texte": "Rip It", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 marques de voitures britanniques",
+    "reponses": [
+      { "texte": "Rolls-Royce", "points": 1 },
+      { "texte": "Bentley", "points": 1 },
+      { "texte": "Jaguar", "points": 1 },
+      { "texte": "Land Rover", "points": 1 },
+      { "texte": "Aston Martin", "points": 1 },
+      { "texte": "Mini", "points": 2 },
+      { "texte": "Lotus", "points": 2 },
+      { "texte": "McLaren", "points": 2 },
+      { "texte": "Morgan", "points": 2 },
+      { "texte": "TVR", "points": 5 },
+      { "texte": "Caterham", "points": 5 },
+      { "texte": "Vauxhall", "points": 5 }
+    ],
+    "bombe": "Volvo",
+    "difficulte": 3
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 marques de mode italiennes",
+    "reponses": [
+      { "texte": "Gucci", "points": 1 },
+      { "texte": "Prada", "points": 1 },
+      { "texte": "Armani", "points": 1 },
+      { "texte": "Versace", "points": 1 },
+      { "texte": "Dolce & Gabbana", "points": 1 },
+      { "texte": "Valentino", "points": 2 },
+      { "texte": "Fendi", "points": 2 },
+      { "texte": "Bottega Veneta", "points": 2 },
+      { "texte": "Moschino", "points": 2 },
+      { "texte": "Salvatore Ferragamo", "points": 2 },
+      { "texte": "Missoni", "points": 5 },
+      { "texte": "Etro", "points": 5 }
+    ],
+    "bombe": "Zara",
+    "difficulte": 2
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 grandes maisons de joaillerie",
+    "reponses": [
+      { "texte": "Cartier", "points": 1 },
+      { "texte": "Tiffany & Co", "points": 1 },
+      { "texte": "Bulgari", "points": 1 },
+      { "texte": "Van Cleef & Arpels", "points": 1 },
+      { "texte": "Boucheron", "points": 1 },
+      { "texte": "Chaumet", "points": 2 },
+      { "texte": "Chopard", "points": 2 },
+      { "texte": "Harry Winston", "points": 2 },
+      { "texte": "Piaget", "points": 2 },
+      { "texte": "Graff", "points": 2 },
+      { "texte": "David Yurman", "points": 5 },
+      { "texte": "Buccellati", "points": 5 }
+    ],
+    "bombe": "Rolex",
+    "difficulte": 3
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 marques de bières françaises",
+    "reponses": [
+      { "texte": "Kronenbourg", "points": 1 },
+      { "texte": "1664", "points": 1 },
+      { "texte": "Pelforth", "points": 1 },
+      { "texte": "Desperados", "points": 1 },
+      { "texte": "Fischer", "points": 1 },
+      { "texte": "Meteor", "points": 2 },
+      { "texte": "Jenlain", "points": 2 },
+      { "texte": "Goudale", "points": 2 },
+      { "texte": "3 Monts", "points": 2 },
+      { "texte": "Adelscott", "points": 2 },
+      { "texte": "Ch'ti", "points": 5 },
+      { "texte": "Gallia", "points": 5 }
+    ],
+    "bombe": "Heineken",
+    "difficulte": 2
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 grandes entreprises du secteur du jeu vidéo",
+    "reponses": [
+      { "texte": "Nintendo", "points": 1 },
+      { "texte": "Sony", "points": 1 },
+      { "texte": "Microsoft", "points": 1 },
+      { "texte": "Ubisoft", "points": 1 },
+      { "texte": "Electronic Arts", "points": 1 },
+      { "texte": "Konami", "points": 2 },
+      { "texte": "Sega", "points": 2 },
+      { "texte": "Capcom", "points": 2 },
+      { "texte": "Square Enix", "points": 2 },
+      { "texte": "Activision Blizzard", "points": 2 },
+      { "texte": "Rockstar Games", "points": 5 },
+      { "texte": "Bandai Namco", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 marques de motos",
+    "reponses": [
+      { "texte": "Harley-Davidson", "points": 1 },
+      { "texte": "Honda", "points": 1 },
+      { "texte": "Yamaha", "points": 1 },
+      { "texte": "Kawasaki", "points": 1 },
+      { "texte": "Suzuki", "points": 1 },
+      { "texte": "BMW", "points": 2 },
+      { "texte": "Ducati", "points": 2 },
+      { "texte": "Triumph", "points": 2 },
+      { "texte": "KTM", "points": 2 },
+      { "texte": "Aprilia", "points": 2 },
+      { "texte": "Indian", "points": 5 },
+      { "texte": "Husqvarna", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 marques de rhum",
+    "reponses": [
+      { "texte": "Bacardi", "points": 1 },
+      { "texte": "Havana Club", "points": 1 },
+      { "texte": "Captain Morgan", "points": 1 },
+      { "texte": "Negrita", "points": 1 },
+      { "texte": "Old Nick", "points": 1 },
+      { "texte": "Charrette", "points": 2 },
+      { "texte": "Dillon", "points": 2 },
+      { "texte": "Damoiseau", "points": 2 },
+      { "texte": "Trois Rivières", "points": 2 },
+      { "texte": "Clément", "points": 2 },
+      { "texte": "Don Papa", "points": 5 },
+      { "texte": "Zacapa", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 marques de téléviseurs",
+    "reponses": [
+      { "texte": "Samsung", "points": 1 },
+      { "texte": "LG", "points": 1 },
+      { "texte": "Sony", "points": 1 },
+      { "texte": "Philips", "points": 1 },
+      { "texte": "Panasonic", "points": 1 },
+      { "texte": "TCL", "points": 2 },
+      { "texte": "Hisense", "points": 2 },
+      { "texte": "Sharp", "points": 2 },
+      { "texte": "Toshiba", "points": 2 },
+      { "texte": "Thomson", "points": 2 },
+      { "texte": "Grundig", "points": 5 },
+      { "texte": "Loewe", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 marques d'électroménager",
+    "reponses": [
+      { "texte": "Bosch", "points": 1 },
+      { "texte": "Siemens", "points": 1 },
+      { "texte": "Miele", "points": 1 },
+      { "texte": "Whirlpool", "points": 1 },
+      { "texte": "Electrolux", "points": 1 },
+      { "texte": "Samsung", "points": 2 },
+      { "texte": "LG", "points": 2 },
+      { "texte": "Moulinex", "points": 2 },
+      { "texte": "SEB", "points": 2 },
+      { "texte": "Rowenta", "points": 2 },
+      { "texte": "KitchenAid", "points": 5 },
+      { "texte": "Smeg", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 marques de vodka",
+    "reponses": [
+      { "texte": "Absolut", "points": 1 },
+      { "texte": "Smirnoff", "points": 1 },
+      { "texte": "Grey Goose", "points": 1 },
+      { "texte": "Belvedere", "points": 1 },
+      { "texte": "Stolichnaya", "points": 1 },
+      { "texte": "Finlandia", "points": 2 },
+      { "texte": "Skyy", "points": 2 },
+      { "texte": "Cîroc", "points": 2 },
+      { "texte": "Ketel One", "points": 2 },
+      { "texte": "Russian Standard", "points": 2 },
+      { "texte": "Zubrowka", "points": 5 },
+      { "texte": "Reyka", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 marques de glaces",
+    "reponses": [
+      { "texte": "Magnum", "points": 1 },
+      { "texte": "Carte d'Or", "points": 1 },
+      { "texte": "Häagen-Dazs", "points": 1 },
+      { "texte": "Ben & Jerry's", "points": 1 },
+      { "texte": "Miko", "points": 1 },
+      { "texte": "Cornetto", "points": 2 },
+      { "texte": "Solero", "points": 2 },
+      { "texte": "Viennetta", "points": 2 },
+      { "texte": "Extrême", "points": 2 },
+      { "texte": "La Laitière", "points": 2 },
+      { "texte": "Mövenpick", "points": 5 },
+      { "texte": "Grom", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 marques de lessives",
+    "reponses": [
+      { "texte": "Ariel", "points": 1 },
+      { "texte": "Skip", "points": 1 },
+      { "texte": "Dash", "points": 1 },
+      { "texte": "Le Chat", "points": 1 },
+      { "texte": "Persil", "points": 1 },
+      { "texte": "Omo", "points": 2 },
+      { "texte": "X-tra", "points": 2 },
+      { "texte": "Vizir", "points": 2 },
+      { "texte": "Rainett", "points": 2 },
+      { "texte": "Formil", "points": 2 },
+      { "texte": "Ecover", "points": 5 },
+      { "texte": "Maison Verte", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 marques de dentifrice",
+    "reponses": [
+      { "texte": "Colgate", "points": 1 },
+      { "texte": "Signal", "points": 1 },
+      { "texte": "Elmex", "points": 1 },
+      { "texte": "Aquafresh", "points": 1 },
+      { "texte": "Sensodyne", "points": 1 },
+      { "texte": "Parodontax", "points": 2 },
+      { "texte": "Fluocaril", "points": 2 },
+      { "texte": "Sanogyl", "points": 2 },
+      { "texte": "Email Diamant", "points": 2 },
+      { "texte": "Zendium", "points": 2 },
+      { "texte": "Tonigencyl", "points": 5 },
+      { "texte": "Arthrodont", "points": 5 }
+    ],
+    "bombe": "Listerine",
+    "difficulte": 3
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 marques de casques audio",
+    "reponses": [
+      { "texte": "Bose", "points": 1 },
+      { "texte": "Sony", "points": 1 },
+      { "texte": "JBL", "points": 1 },
+      { "texte": "Beats", "points": 1 },
+      { "texte": "Sennheiser", "points": 1 },
+      { "texte": "Marshall", "points": 2 },
+      { "texte": "Audio-Technica", "points": 2 },
+      { "texte": "Bang & Olufsen", "points": 2 },
+      { "texte": "AKG", "points": 2 },
+      { "texte": "Plantronics", "points": 2 },
+      { "texte": "Focal", "points": 5 },
+      { "texte": "Audeze", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 marques d'ordinateurs",
+    "reponses": [
+      { "texte": "Apple", "points": 1 },
+      { "texte": "HP", "points": 1 },
+      { "texte": "Dell", "points": 1 },
+      { "texte": "Lenovo", "points": 1 },
+      { "texte": "Asus", "points": 1 },
+      { "texte": "Acer", "points": 2 },
+      { "texte": "MSI", "points": 2 },
+      { "texte": "Microsoft", "points": 2 },
+      { "texte": "Samsung", "points": 2 },
+      { "texte": "Toshiba", "points": 2 },
+      { "texte": "Razer", "points": 5 },
+      { "texte": "Fujitsu", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "marques",
+    "question": "Cite 9 marques de voitures italiennes",
+    "reponses": [
+      { "texte": "Ferrari", "points": 1 },
+      { "texte": "Lamborghini", "points": 1 },
+      { "texte": "Fiat", "points": 1 },
+      { "texte": "Alfa Romeo", "points": 1 },
+      { "texte": "Maserati", "points": 1 },
+      { "texte": "Lancia", "points": 2 },
+      { "texte": "Pagani", "points": 2 },
+      { "texte": "Abarth", "points": 2 },
+      { "texte": "Dallara", "points": 2 },
+      { "texte": "De Tomaso", "points": 2 },
+      { "texte": "Iso", "points": 5 },
+      { "texte": "Cisitalia", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
   }
 ]

@@ -20,6 +20,7 @@ const THEMES = {
 const TEAM_COLORS = ["#16c9b9", "#ffcb47", "#ff6b8b", "#6fc3ff"];
 const TURN_SECONDS = 60;
 const BOMB_POINTS = -5;
+const SOLO_START = 60; // Mode solo : chrono global en secondes
 const HOME_SVG = `<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg>`;
 const NEXT_SVG = `<svg viewBox="0 0 44 24" fill="#fff"><path d="M4 3l14 9-14 9z"/><path d="M20 3l14 9-14 9z"/><rect x="36" y="3" width="4" height="18" rx="1.5"/></svg>`;
 const BONUS_DEFS = [
@@ -39,6 +40,43 @@ const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&
 const shuffle = (arr) => { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const displayQuestion = (q) => String(q).replace(/^Cite\b/i, "Citez");
 
+// Normalisation d'une réponse tapée : minuscules, sans accents, sans ponctuation,
+// apostrophes → espaces, articles/particules (le, la, les, l', un, une, du, de, des, d') retirés.
+function normalizeAnswer(s) {
+  return String(s).toLowerCase().normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[’'`´]/g, " ")
+    .replace(/[^a-z0-9 ]/g, " ")
+    .replace(/\b(le|la|les|l|un|une|du|de|des|d)\b/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function levenshtein(a, b) {
+  const m = a.length, n = b.length;
+  if (!m) return n;
+  if (!n) return m;
+  let prev = new Array(n + 1), cur = new Array(n + 1);
+  for (let j = 0; j <= n; j++) prev[j] = j;
+  for (let i = 1; i <= m; i++) {
+    cur[0] = i;
+    for (let j = 1; j <= n; j++) {
+      cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    }
+    [prev, cur] = [cur, prev];
+  }
+  return prev[n];
+}
+
+// Correspondance tolérante : égalité stricte ou distance de Levenshtein ≤ tolérance (1 à 2).
+function answerMatches(guess, target) {
+  const g = normalizeAnswer(guess), t = normalizeAnswer(target);
+  if (!g) return false;
+  if (g === t) return true;
+  const tol = Math.min(2, Math.floor(t.length / 5));
+  return g.length >= Math.max(3, t.length - tol) && levenshtein(g, t) <= tol;
+}
+
 const save = {
   get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
@@ -51,11 +89,15 @@ const S = {
   rounds: 5,
   teams: [],        // {name, color, score, bonuses:{x2, plus2, change}}
   round: 0,
+  starter: 0,       // index de l'équipe qui commence chaque manche (tirage aléatoire)
   turnIndex: 0,
   deck: [],         // questions mélangées
+  usedQuestions: new Set(), // textes de questions déjà posées cette partie (aucune répétition)
   turn: null,       // voir nextTurn()
   lastTurn: null,
   timerId: null,
+  stats: null,      // statistiques de fin de partie (voir startGame)
+  solo: null,       // état du mode solo (voir startSolo)
 };
 
 /* ---------------- rendu ---------------- */
@@ -68,11 +110,13 @@ function render() {
   const screens = {
     home: screenHome, rules: screenRules, setup: screenSetup, handoff: screenHandoff,
     play: screenPlay, result: screenResult, scores: screenScores, final: screenFinal,
+    soloIntro: screenSoloIntro, soloPlay: screenSoloPlay, soloFinal: screenSoloFinal,
   };
   app.appendChild(screens[S.screen]());
 }
 
 function beep(freq, ms = 80, vol = 0.1) {
+  if (save.get("dn_muted", false)) return; // son coupé
   try {
     S.ac = S.ac || new (window.AudioContext || window.webkitAudioContext)();
     if (S.ac.state === "suspended") S.ac.resume();
@@ -85,6 +129,24 @@ function beep(freq, ms = 80, vol = 0.1) {
   } catch {}
 }
 
+// Vibration (indépendante du son). No-op si le navigateur ne le supporte pas.
+function vibrate(pattern) {
+  try { if (navigator.vibrate) navigator.vibrate(pattern); } catch {}
+}
+
+// Bascule 🔊/🔇 en place (sans re-render, pour préserver l'état en cours).
+function wireMute(btn) {
+  const muted = save.get("dn_muted", false);
+  btn.textContent = muted ? "🔇" : "🔊";
+  btn.setAttribute("aria-pressed", String(muted));
+  btn.onclick = () => {
+    const m = !save.get("dn_muted", false);
+    save.set("dn_muted", m);
+    btn.textContent = m ? "🔇" : "🔊";
+    btn.setAttribute("aria-pressed", String(m));
+  };
+}
+
 function banner(text) {
   return `<div class="topbar"><span></span><div class="banner">${esc(text)}</div><span></span></div>`;
 }
@@ -94,11 +156,15 @@ function screenHome() {
   const el = document.createElement("div");
   el.className = "screen";
   const best = save.get("dn_best", null);
+  const bestSolo = save.get("dn_best_solo", null);
   el.innerHTML = `
+    <div class="home-mute"><button class="mute-btn" id="btn-mute-home" aria-label="Son" aria-pressed="false">🔊</button></div>
     <div class="logo">Devine <span class="nine">Neuf</span></div>
     <p class="tagline">Le quiz de soirée à deviner entre amis<br>9 réponses · 60 secondes · gare à la bombe 💣</p>
     <div class="stack grow">
-      <button class="primary menu-btn" id="btn-play">Jouer</button>
+      <button class="primary menu-btn" id="btn-play">Jouer à plusieurs</button>
+      <button class="ghost menu-btn" id="btn-solo">👤 Mode solo</button>
+      ${bestSolo ? `<p class="center muted">Record solo : ${bestSolo.score} pts · ${bestSolo.questions} question${bestSolo.questions === 1 ? "" : "s"}</p>` : ""}
       <button class="ghost menu-btn" id="btn-rules">Règles</button>
       ${best ? `<p class="center muted">Meilleur score : <b>${esc(best.name)}</b> — ${best.score} pts</p>` : ""}
     </div>
@@ -107,7 +173,9 @@ function screenHome() {
     </div>
     <footer class="center muted small">${QUESTIONS.length} questions · aucune connexion requise</footer>`;
   el.querySelector("#btn-play").onclick = () => { S.screen = "setup"; render(); };
+  el.querySelector("#btn-solo").onclick = () => { S.screen = "soloIntro"; render(); };
   el.querySelector("#btn-rules").onclick = () => { S.screen = "rules"; render(); };
+  wireMute(el.querySelector("#btn-mute-home"));
   return el;
 }
 
@@ -124,7 +192,7 @@ function screenRules() {
         <li>Chaque réponse a une valeur selon sa rareté : <b>1 pt</b> (commune), <b>2 pts</b> (moyenne), <b>5 pts</b> (rare).</li>
         <li>💣 Parfois, une <b>bombe</b> se cache en bas de la liste : si l'adversaire la coche, c'est <b>${BOMB_POINTS} pts</b>.</li>
         <li>🎁 Chaque équipe dispose de <b>3 bonus</b>, chacun utilisable <b>une seule fois par partie</b>, proposés à l'apparition de chaque question : <b>x2</b> (toutes les cartes doublées, bombe incluse), <b>+2</b> (chaque réponse gagne 2 pts, la bombe reste à ${BOMB_POINTS}), <b>change</b> (nouvelle question, chrono remis à 60 s).</li>
-        <li>On sélectionne un bonus puis on <b>confirme</b> : x2, +2 ou aucun bonus lancent le chrono ; avec change, la question change et on peut encore choisir x2, +2 (ou rien). <b>Jamais x2 et +2 sur la même question.</b></li>
+        <li>On sélectionne un bonus puis on <b>confirme</b> : x2, +2 ou aucun bonus lancent le chrono ; avec change, la question change et on peut encore choisir x2, +2 (ou rien). <b>Un seul bonus de score (x2 ou +2) par question</b>, et chaque bonus ne sert qu'une fois par partie.</li>
         <li>Quand le temps est écoulé, on reste sur l'écran : on peut encore <b>cocher ou décocher</b>, puis valider avec <b>⏭</b>. Le bouton <b>⏭</b> permet aussi de valider avant la fin du chrono.</li>
         <li>Après chaque manche, <b>tableau des scores</b> ; après ${"<span id=\"r-n\"></span>"} manches, l'équipe en tête gagne 🏆.</li>
       </ol>
@@ -190,7 +258,21 @@ function screenSetup() {
 /* ---------------- tirage & tours ---------------- */
 function startGame() {
   S.teams.slice(0, S.teamCount).forEach((t) => { t.score = 0; t.bonuses = newBonuses(); });
-  S.round = 0; S.turnIndex = 0;
+  S.round = 0;
+  S.starter = Math.floor(Math.random() * S.teamCount); // équipe de départ aléatoire
+  S.turnIndex = S.starter;
+  S.usedQuestions = new Set();
+  S.stats = {
+    turns: 0,
+    found: 0,
+    possible: 0,
+    perfect: 0,
+    bombsShown: 0,
+    bombsTriggered: 0,
+    best: null, // { team, pts, question }
+    bonusesUsed: 0,
+    bonusesTotal: S.teamCount * 3,
+  };
   buildDeck();
   nextTurn();
 }
@@ -228,8 +310,21 @@ function setupTurnQuestion(t, q) {
   t.timeUp = false;
 }
 
+// Tire une question non encore utilisée cette partie. Si la pioche est vide,
+// on la reconstruit à partir des questions restantes (jamais de question répétée).
+function drawQuestion() {
+  if (!S.deck.length) {
+    const unused = QUESTIONS.filter((q) => !S.usedQuestions.has(q.question));
+    if (unused.length) S.deck = shuffle(unused);
+    else { S.usedQuestions.clear(); S.deck = shuffle(QUESTIONS); } // cas extrême : tout a déjà été vu
+  }
+  const q = S.deck.shift();
+  if (q) S.usedQuestions.add(q.question);
+  return q;
+}
+
 function nextTurn() {
-  const q = S.deck.shift() || shuffle(QUESTIONS)[0];
+  const q = drawQuestion();
   S.turn = {
     teamIdx: S.turnIndex,
     q: null, items: [], bomb: null,
@@ -259,7 +354,8 @@ function confirmBonus() {
   if (sel === "change") {
     team.bonuses.change = false;
     t.selectedBonus = null;
-    const q = S.deck.shift() || shuffle(QUESTIONS)[0];
+    S.stats.bonusesUsed++;
+    const q = drawQuestion();      // jamais la même question qu'un tour précédent
     setupTurnQuestion(t, q);      // nouvelle question, chrono à 60 s, phase bonus conservée
     beep(440, 70, 0.07);
     render();
@@ -267,11 +363,13 @@ function confirmBonus() {
   }
   if (sel === "x2") {
     team.bonuses.x2 = false;
+    S.stats.bonusesUsed++;
     t.items.forEach((it) => { it.points *= 2; });
     if (t.bomb) t.bomb.points *= 2;   // x2 s'applique aussi à la bombe (-5 → -10)
     t.bonus = "x2";
   } else if (sel === "plus2") {
     team.bonuses.plus2 = false;
+    S.stats.bonusesUsed++;
     t.items.forEach((it) => { it.points += 2; });   // +2 sur chaque carte réponse, pas sur la bombe
     t.bonus = "plus2";
   }
@@ -318,7 +416,7 @@ function screenPlay() {
   const bonusPanel = isBonus ? `
       <div class="bonus-panel" id="bonus-panel">
         <p class="bonus-title">Choisis un bonus pour <b>${esc(team.name)}</b></p>
-        <p class="bonus-note">un seul par question · chaque bonus une seule fois par partie</p>
+        <p class="bonus-note">un seul bonus de score (x2 ou +2) par question · chaque bonus une seule fois par partie</p>
         <div class="bonus-list" role="group" aria-label="Bonus">
           ${BONUS_DEFS.map((b) => {
             const ok = team.bonuses[b.id];
@@ -348,7 +446,7 @@ function screenPlay() {
     <div class="topbar">
       <button class="home-btn" id="btn-home" aria-label="Quitter la partie">${HOME_SVG}</button>
       <div class="banner">${esc(team.name)}</div>
-      <span></span>
+      <button class="mute-btn" id="btn-mute" aria-label="Son" aria-pressed="false">🔊</button>
     </div>
     <div class="board" id="board">
       <div class="q-block">
@@ -367,6 +465,9 @@ function screenPlay() {
   el.querySelector("#btn-home").onclick = () => {
     if (window.confirm("Quitter la partie en cours ?")) { stopTimer(); S.screen = "home"; render(); }
   };
+
+  // Coupure du son : on ne relance PAS render() (on perdrait la sélection en cours).
+  wireMute(el.querySelector("#btn-mute"));
 
   /* ----- phase bonus : sélection d'un bonus puis confirmation ----- */
   if (isBonus) {
@@ -422,6 +523,7 @@ function screenPlay() {
   } else {
     t.deadline = Date.now() + t.timeLeft * 1000;
     let lastBeep = null;
+    let lastLeft = Math.ceil(t.timeLeft);
     const tick = () => {
       if (t.over) return;
       t.timeLeft = Math.max(0, (t.deadline - Date.now()) / 1000);
@@ -431,6 +533,11 @@ function screenPlay() {
       const low = t.timeLeft <= 10;
       timerEl.classList.toggle("low", low);
       timerBar.classList.toggle("low", low);
+      if (left !== lastLeft) { // vibration seulement au franchissement de certains seuils
+        lastLeft = left;
+        if (left === 30) vibrate(40);
+        else if (left === 10 || left === 9 || left === 8) vibrate(25);
+      }
       if (low && left !== lastBeep && left > 0) { lastBeep = left; beep(880, 50, 0.06); }
       if (t.timeLeft <= 0) timeUpUi();
     };
@@ -449,6 +556,18 @@ function endTurn() {
   t.pts = computeTurnPoints(t);
   S.teams[t.teamIdx].score += t.pts;
   S.lastTurn = t;
+
+  // Statistiques de fin de partie.
+  const found = t.items.filter((it) => it.selected).length;
+  S.stats.turns++;
+  S.stats.found += found;
+  S.stats.possible += t.items.length;
+  if (found === t.items.length) S.stats.perfect++;
+  if (t.bomb) { S.stats.bombsShown++; if (t.bomb.selected) S.stats.bombsTriggered++; }
+  if (!S.stats.best || t.pts > S.stats.best.pts) {
+    S.stats.best = { team: S.teams[t.teamIdx].name, pts: t.pts, question: t.q.question };
+  }
+
   S.screen = "result";
   render();
 }
@@ -463,7 +582,7 @@ function screenResult() {
   const t = S.lastTurn, team = S.teams[t.teamIdx];
   const rows = t.items.map((it) => resultRow(it, false)).join("") + (t.bomb ? resultRow(t.bomb, true) : "");
   const nextIdx = (t.teamIdx + 1) % S.teamCount;
-  const roundOver = nextIdx === 0;
+  const roundOver = nextIdx === S.starter;   // la manche se termine quand on revient à l'équipe de départ
   const last = S.round === S.rounds - 1;
   const label = !roundOver ? "Équipe suivante ▶" : last ? "Résultats finaux 🏆" : "Tableau des scores ▶";
   const bonusTag = t.bonus ? `<span class="tag self-center">Bonus ${t.bonus === "x2" ? "x2 — bombe incluse" : "+2 — réponses seulement"}</span>` : "";
@@ -484,7 +603,7 @@ function screenResult() {
       S.turnIndex = nextIdx;
       nextTurn();
     } else {
-      S.turnIndex = 0;
+      S.turnIndex = S.starter;   // la manche suivante repart à l'équipe de départ
       if (last) { saveScores(); S.screen = "final"; render(); }
       else { S.screen = "scores"; render(); }
     }
@@ -495,7 +614,14 @@ function screenResult() {
 /* ---------------- scores & fin ---------------- */
 function sortedTeams() { return S.teams.slice(0, S.teamCount).sort((a, b) => b.score - a.score); }
 
-function rankRow(t, i, final, maxPts) {
+// Pastilles des 3 bonus restants de l'équipe : en couleur si dispo, grisée si utilisée.
+function bonusChips(t) {
+  return `<div class="rank-bonuses">
+    ${BONUS_DEFS.map((b) => `<span class="cbonus ${t.bonuses[b.id] ? "on" : "off"}">${b.label}</span>`).join("")}
+  </div>`;
+}
+
+function rankRow(t, i, final, maxPts, withBonuses = false) {
   const medals = ["🥇", "🥈", "🥉", "4️⃣"];
   const pct = Math.max(0, t.score) / maxPts * 100;
   return `<div class="rank-row${i === 0 ? " leader" : ""}">
@@ -506,6 +632,7 @@ function rankRow(t, i, final, maxPts) {
         <span class="rank-name">${esc(t.name)}</span>
         ${i === 0 ? `<span class="crown" aria-hidden="true">👑</span>` : ""}
       </div>
+      ${withBonuses ? bonusChips(t) : ""}
       <div class="rank-bar"><i style="width:${pct}%; background:${t.color}"></i></div>
     </div>
     <span class="rank-pts">${t.score}<small> pts</small></span>
@@ -515,7 +642,7 @@ function rankRow(t, i, final, maxPts) {
 function rankRows(final) {
   const sorted = sortedTeams();
   const maxPts = Math.max(1, ...sorted.map((t) => t.score));
-  return sorted.map((t, i) => rankRow(t, i, final, maxPts)).join("");
+  return sorted.map((t, i) => rankRow(t, i, final, maxPts, true)).join("");
 }
 
 function screenScores() {
@@ -526,8 +653,31 @@ function screenScores() {
     <p class="center muted">Après la manche ${S.round + 1} / ${S.rounds}</p>
     <div class="card rank-card">${rankRows(false)}</div>
     <button class="primary menu-btn" id="btn-next">Manche suivante ▶</button>`;
-  el.querySelector("#btn-next").onclick = () => { S.round++; S.turnIndex = 0; nextTurn(); };
+  el.querySelector("#btn-next").onclick = () => { S.round++; S.turnIndex = S.starter; nextTurn(); };
   return el;
+}
+
+// Carte « Stats de la partie » : petites tuiles de stats de fin.
+function statsCard() {
+  const st = S.stats;
+  if (!st || !st.turns) return "";
+  const best = st.best
+    ? `<div class="stat stat-best">
+         <span class="stat-l">Meilleur tour</span>
+         <span class="stat-v">${esc(st.best.team)} · ${st.best.pts > 0 ? "+" : ""}${st.best.pts}</span>
+         <span class="stat-q">${esc(displayQuestion(st.best.question))}</span>
+       </div>`
+    : "";
+  return `<div class="card stats-card">
+    <h3 class="stats-title">Stats de la partie</h3>
+    <div class="stats-grid">
+      <div class="stat"><span class="stat-l">Réponses trouvées</span><span class="stat-v">${st.found} / ${st.possible}</span></div>
+      <div class="stat"><span class="stat-l">Tours parfaits 9/9</span><span class="stat-v">${st.perfect}</span></div>
+      <div class="stat"><span class="stat-l">Bombes déclenchées</span><span class="stat-v">${st.bombsTriggered} / ${st.bombsShown}</span></div>
+      <div class="stat"><span class="stat-l">Bonus utilisés</span><span class="stat-v">${st.bonusesUsed} / ${st.bonusesTotal}</span></div>
+      ${best}
+    </div>
+  </div>`;
 }
 
 function screenFinal() {
@@ -552,9 +702,12 @@ function screenFinal() {
     </div>
     <div class="podium-stage">${podium}</div>
     ${sorted.length > 3 ? `<div class="card rank-card">${rankRow(sorted[3], 3, true, maxPts)}</div>` : ""}
-    <button class="primary menu-btn" id="btn-again">Rejouer</button>
+    ${statsCard()}
+    <button class="primary menu-btn" id="btn-rematch">🔁 Revanche</button>
+    <button class="ghost menu-btn" id="btn-new">Nouvelle partie</button>
     <button class="ghost menu-btn" id="btn-home">Accueil</button>`;
-  el.querySelector("#btn-again").onclick = () => { S.screen = "setup"; render(); };
+  el.querySelector("#btn-rematch").onclick = () => { startGame(); };
+  el.querySelector("#btn-new").onclick = () => { S.screen = "setup"; render(); };
   el.querySelector("#btn-home").onclick = () => { S.screen = "home"; render(); };
   return el;
 }
@@ -563,6 +716,225 @@ function saveScores() {
   const best = save.get("dn_best", null);
   const top = sortedTeams()[0];
   if (!best || top.score > best.score) save.set("dn_best", { name: top.name, score: top.score });
+}
+
+/* ---------------- mode solo ---------------- */
+function screenSoloIntro() {
+  const el = document.createElement("div");
+  el.className = "screen";
+  const best = save.get("dn_best_solo", null);
+  el.innerHTML = `
+    ${banner("Mode solo")}
+    <div class="card rules">
+      <p>Trouve les 9 réponses en tapant au clavier (accents, majuscules et petites fautes sont tolérés). Chaque bonne réponse rapporte ses points — 1, 2 ou 5 — et +2 s. Quand tu as trouvé les 9 : +20 pts et +10 s, puis nouvelle question. Si tu tapes la réponse piège 💣 : -5 pts et -5 s. Le chrono démarre à 60 s ; la partie s'arrête quand il tombe à 0.</p>
+    </div>
+    ${best ? `<p class="center muted">Record solo : ${best.score} pts · ${best.questions} question${best.questions === 1 ? "" : "s"}</p>` : ""}
+    <button class="primary menu-btn" id="btn-solo-go">C'est parti !</button>
+    <button class="ghost menu-btn" id="btn-solo-back">Retour</button>`;
+  el.querySelector("#btn-solo-go").onclick = startSolo;
+  el.querySelector("#btn-solo-back").onclick = () => { S.screen = "home"; render(); };
+  return el;
+}
+
+function startSolo() {
+  S.usedQuestions = new Set();
+  S.deck = shuffle(QUESTIONS);
+  S.solo = {
+    score: 0, questionsDone: 0, totalFound: 0, over: false,
+    deadline: Date.now() + SOLO_START * 1000, timeLeft: SOLO_START,
+  };
+  soloNextQuestion();
+}
+
+function soloNextQuestion() {
+  const q = drawQuestion();
+  S.solo.q = q;
+  S.solo.accepted = q.reponses;   // les 12 réponses acceptées { texte, points }
+  S.solo.found = [];
+  S.solo.bombHit = false;
+  S.solo.bomb = q.bombe || null;
+  S.screen = "soloPlay";
+  render();
+}
+
+function screenSoloPlay() {
+  const so = S.solo;
+  const el = document.createElement("div");
+  el.className = "screen play";
+  el.innerHTML = `
+    <div class="topbar">
+      <button class="home-btn" id="btn-solo-quit" aria-label="Quitter la partie">${HOME_SVG}</button>
+      <div class="banner">Solo</div>
+      <button class="mute-btn" id="btn-mute" aria-label="Son" aria-pressed="false">🔊</button>
+    </div>
+    <div class="board" id="board">
+      <div class="q-block">
+        <h2 class="question">${esc(displayQuestion(so.q.question))}</h2>
+      </div>
+      <div class="solo-chips">
+        <span class="solo-chip">Score : <b id="solo-score">${so.score}</b> pts</span>
+        <span class="solo-chip">Questions : <b id="solo-questions">${so.questionsDone}</b></span>
+        <span class="solo-chip">Trouvées : <b id="solo-found">${so.found.length}/9</b></span>
+      </div>
+      <div class="timer-row">
+        <span class="timer-num" id="timer">${Math.ceil(Math.max(0, (so.deadline - Date.now()) / 1000))}</span>
+        <div class="timerbar" id="timerbar"><i id="timerfill"></i></div>
+      </div>
+      <div class="solo-grid" id="solo-grid">${Array.from({ length: 9 }, () => `<div class="slot"></div>`).join("")}</div>
+      <form class="guessform" id="solo-form">
+        <input class="inp" type="text" id="solo-guess" autocomplete="off" autocapitalize="words" placeholder="Tape une réponse…" enterkeyhint="send" aria-label="Ta réponse">
+        <button type="submit" class="primary">OK</button>
+      </form>
+      <div class="feedback" id="solo-feedback" aria-live="polite"></div>
+    </div>`;
+
+  el.querySelector("#btn-solo-quit").onclick = () => {
+    if (window.confirm("Quitter la partie en cours ?")) { stopTimer(); S.screen = "home"; render(); }
+  };
+  wireMute(el.querySelector("#btn-mute"));
+
+  const form = el.querySelector("#solo-form");
+  const input = el.querySelector("#solo-guess");
+  const grid = el.querySelector("#solo-grid");
+  const scoreChip = el.querySelector("#solo-score");
+  const questionsChip = el.querySelector("#solo-questions");
+  const foundChip = el.querySelector("#solo-found");
+  const feedbackEl = el.querySelector("#solo-feedback");
+  const timerEl = el.querySelector("#timer");
+  const timerBar = el.querySelector("#timerbar");
+  const timerFill = el.querySelector("#timerfill");
+
+  const updateChips = () => {
+    scoreChip.textContent = so.score;
+    questionsChip.textContent = so.questionsDone;
+    foundChip.textContent = so.found.length + "/9";
+  };
+  const setFeedback = (cls, msg) => {
+    feedbackEl.className = "feedback " + cls;
+    feedbackEl.textContent = msg;
+  };
+
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    if (so.over || input.disabled) return;
+    const guess = input.value.trim();
+    if (!guess) return;
+
+    // 1. déjà trouvée ?
+    const already = so.found.find((a) => answerMatches(guess, a.texte));
+    if (already) { setFeedback("bad", "Déjà trouvé !"); beep(220, 120); input.value = ""; input.focus(); return; }
+
+    // 2. bonne réponse (non encore trouvée)
+    const a = so.accepted.find((x) => !so.found.includes(x) && answerMatches(guess, x.texte));
+    if (a) {
+      so.found.push(a);
+      so.totalFound++;
+      so.score += a.points;
+      so.deadline += 2000;
+      beep(660, 80);
+      setFeedback("ok", `✔ ${a.texte} · +${a.points} pt${a.points > 1 ? "s" : ""} · +2 s`);
+      const slot = grid.children[so.found.length - 1];
+      slot.textContent = a.texte;
+      slot.classList.add("found");
+      updateChips();
+      if (so.found.length >= 9) {
+        so.score += 20;
+        so.deadline += 10000;
+        so.questionsDone++;
+        setFeedback("ok", "🎉 Les 9 trouvées ! +20 pts · +10 s");
+        beep(880, 120);
+        input.disabled = true;
+        updateChips();
+        const qAtEnd = so.q;
+        setTimeout(() => {
+          if (so.over || S.screen !== "soloPlay" || so.q !== qAtEnd) return;
+          soloNextQuestion();
+        }, 900);
+      }
+      input.value = "";
+      input.focus();
+      return;
+    }
+
+    // 3. réponse piège 💣 (une fois par question)
+    if (so.bomb && !so.bombHit && answerMatches(guess, so.bomb)) {
+      so.bombHit = true;
+      so.score -= 5;
+      so.deadline -= 5000;
+      beep(110, 350, 0.2);
+      setFeedback("bad", `💣 BOMBE ! « ${so.bomb} » — -5 pts et -5 s`);
+      updateChips();
+      input.value = "";
+      input.focus();
+      return;
+    }
+
+    // 4. raté
+    setFeedback("bad", "✖ Raté…");
+    beep(220, 120);
+    input.value = "";
+    input.focus();
+  });
+
+  input.focus();
+
+  let lastBeep = null;
+  let lastLeft = Math.ceil(Math.max(0, (so.deadline - Date.now()) / 1000));
+  const tick = () => {
+    if (so.over) return;
+    so.timeLeft = Math.max(0, (so.deadline - Date.now()) / 1000);
+    const left = Math.ceil(so.timeLeft);
+    timerEl.textContent = left;
+    timerFill.style.width = Math.min(100, so.timeLeft / SOLO_START * 100) + "%";
+    const low = so.timeLeft <= 10;
+    timerEl.classList.toggle("low", low);
+    timerBar.classList.toggle("low", low);
+    if (left !== lastLeft) {
+      lastLeft = left;
+      if (left === 30) vibrate(40);
+      else if (left === 10 || left === 9 || left === 8) vibrate(25);
+    }
+    if (low && left !== lastBeep && left > 0) { lastBeep = left; beep(880, 50, 0.06); }
+    if (so.timeLeft <= 0) { soloEnd(); return; }
+  };
+  S.timerId = setInterval(tick, 100);
+  tick();
+
+  return el;
+}
+
+function soloEnd() {
+  if (S.solo.over) return;
+  S.solo.over = true;
+  stopTimer();
+  const best = save.get("dn_best_solo", null);
+  const isRecord = !best || S.solo.score > best.score;
+  if (isRecord) save.set("dn_best_solo", { score: S.solo.score, questions: S.solo.questionsDone });
+  S.solo.best = isRecord ? S.solo.score : (best ? best.score : S.solo.score);
+  S.solo.isRecord = isRecord;
+  S.screen = "soloFinal";
+  render();
+}
+
+function screenSoloFinal() {
+  const so = S.solo;
+  const el = document.createElement("div");
+  el.className = "screen";
+  el.innerHTML = `
+    ${banner("Solo")}
+    <div class="result-total${so.score < 0 ? " neg" : ""}">${so.score} pts</div>
+    <div class="card stats-card">
+      <div class="stats-grid">
+        <div class="stat"><span class="stat-l">Questions terminées</span><span class="stat-v">${so.questionsDone}</span></div>
+        <div class="stat"><span class="stat-l">Réponses trouvées</span><span class="stat-v">${so.totalFound}</span></div>
+        <div class="stat stat-best"><span class="stat-l">Record</span><span class="stat-v">${so.best} pts</span>${so.isRecord ? `<span class="stat-q">🏆 Nouveau record !</span>` : ""}</div>
+      </div>
+    </div>
+    <button class="primary menu-btn" id="btn-solo-again">Rejouer</button>
+    <button class="ghost menu-btn" id="btn-solo-home">Accueil</button>`;
+  el.querySelector("#btn-solo-again").onclick = startSolo;
+  el.querySelector("#btn-solo-home").onclick = () => { S.screen = "home"; render(); };
+  return el;
 }
 
 /* ---------------- démarrage ---------------- */

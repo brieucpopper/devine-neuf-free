@@ -398,5 +398,405 @@
     ],
     "bombe": null,
     "difficulte": 3
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 métiers de l'alimentation",
+    "reponses": [
+      { "texte": "Boulanger", "points": 1 },
+      { "texte": "Boucher", "points": 1 },
+      { "texte": "Pâtissier", "points": 1 },
+      { "texte": "Poissonnier", "points": 1 },
+      { "texte": "Cuisinier", "points": 1 },
+      { "texte": "Fromager", "points": 2 },
+      { "texte": "Charcutier", "points": 2 },
+      { "texte": "Épicier", "points": 2 },
+      { "texte": "Sommelier", "points": 2 },
+      { "texte": "Meunier", "points": 5 },
+      { "texte": "Œnologue", "points": 5 },
+      { "texte": "Glacier", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 pièces d'une maison",
+    "reponses": [
+      { "texte": "Cuisine", "points": 1 },
+      { "texte": "Chambre", "points": 1 },
+      { "texte": "Salon", "points": 1 },
+      { "texte": "Salle de bain", "points": 1 },
+      { "texte": "Salle à manger", "points": 1 },
+      { "texte": "Garage", "points": 2 },
+      { "texte": "Grenier", "points": 2 },
+      { "texte": "Cave", "points": 2 },
+      { "texte": "Bureau", "points": 2 },
+      { "texte": "Buanderie", "points": 5 },
+      { "texte": "Cellier", "points": 5 },
+      { "texte": "Véranda", "points": 5 }
+    ],
+    "bombe": "Jardin",
+    "difficulte": 1
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 meubles",
+    "reponses": [
+      { "texte": "Table", "points": 1 },
+      { "texte": "Chaise", "points": 1 },
+      { "texte": "Lit", "points": 1 },
+      { "texte": "Canapé", "points": 1 },
+      { "texte": "Armoire", "points": 1 },
+      { "texte": "Fauteuil", "points": 2 },
+      { "texte": "Commode", "points": 2 },
+      { "texte": "Bureau", "points": 2 },
+      { "texte": "Bibliothèque", "points": 2 },
+      { "texte": "Vaisselier", "points": 5 },
+      { "texte": "Buffet", "points": 5 },
+      { "texte": "Coiffeuse", "points": 5 }
+    ],
+    "bombe": "Fenêtre",
+    "difficulte": 1
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 ustensiles de cuisine",
+    "reponses": [
+      { "texte": "Couteau", "points": 1 },
+      { "texte": "Casserole", "points": 1 },
+      { "texte": "Poêle", "points": 1 },
+      { "texte": "Marmite", "points": 1 },
+      { "texte": "Spatule", "points": 1 },
+      { "texte": "Fouet", "points": 2 },
+      { "texte": "Passoire", "points": 2 },
+      { "texte": "Râpe", "points": 2 },
+      { "texte": "Louche", "points": 2 },
+      { "texte": "Entonnoir", "points": 5 },
+      { "texte": "Planche à découper", "points": 5 },
+      { "texte": "Presse-ail", "points": 5 }
+    ],
+    "bombe": "Lave-vaisselle",
+    "difficulte": 1
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 animaux de compagnie",
+    "reponses": [
+      { "texte": "Chien", "points": 1 },
+      { "texte": "Chat", "points": 1 },
+      { "texte": "Poisson rouge", "points": 1 },
+      { "texte": "Lapin", "points": 1 },
+      { "texte": "Hamster", "points": 1 },
+      { "texte": "Tortue", "points": 2 },
+      { "texte": "Perruche", "points": 2 },
+      { "texte": "Furet", "points": 2 },
+      { "texte": "Cochon d'Inde", "points": 2 },
+      { "texte": "Chinchilla", "points": 5 },
+      { "texte": "Gecko", "points": 5 },
+      { "texte": "Octodon", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 émotions",
+    "reponses": [
+      { "texte": "Joie", "points": 1 },
+      { "texte": "Tristesse", "points": 1 },
+      { "texte": "Colère", "points": 1 },
+      { "texte": "Peur", "points": 1 },
+      { "texte": "Amour", "points": 1 },
+      { "texte": "Surprise", "points": 2 },
+      { "texte": "Dégoût", "points": 2 },
+      { "texte": "Jalousie", "points": 2 },
+      { "texte": "Honte", "points": 2 },
+      { "texte": "Ennui", "points": 5 },
+      { "texte": "Mépris", "points": 5 },
+      { "texte": "Nostalgie", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 outils de bricolage",
+    "reponses": [
+      { "texte": "Marteau", "points": 1 },
+      { "texte": "Tournevis", "points": 1 },
+      { "texte": "Scie", "points": 1 },
+      { "texte": "Perceuse", "points": 1 },
+      { "texte": "Pince", "points": 1 },
+      { "texte": "Clé à molette", "points": 2 },
+      { "texte": "Niveau", "points": 2 },
+      { "texte": "Mètre ruban", "points": 2 },
+      { "texte": "Visseuse", "points": 2 },
+      { "texte": "Burin", "points": 5 },
+      { "texte": "Rabot", "points": 5 },
+      { "texte": "Lime", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 genres littéraires",
+    "reponses": [
+      { "texte": "Roman", "points": 1 },
+      { "texte": "Poésie", "points": 1 },
+      { "texte": "Théâtre", "points": 1 },
+      { "texte": "Nouvelle", "points": 1 },
+      { "texte": "Bande dessinée", "points": 1 },
+      { "texte": "Conte", "points": 2 },
+      { "texte": "Essai", "points": 2 },
+      { "texte": "Biographie", "points": 2 },
+      { "texte": "Science-fiction", "points": 2 },
+      { "texte": "Policier", "points": 2 },
+      { "texte": "Autobiographie", "points": 5 },
+      { "texte": "Tragédie", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 personnages de contes de fées",
+    "reponses": [
+      { "texte": "Cendrillon", "points": 1 },
+      { "texte": "Blanche-Neige", "points": 1 },
+      { "texte": "Pinocchio", "points": 1 },
+      { "texte": "Le Petit Chaperon rouge", "points": 1 },
+      { "texte": "Le Petit Poucet", "points": 1 },
+      { "texte": "Boucle d'or", "points": 2 },
+      { "texte": "Le Chat botté", "points": 2 },
+      { "texte": "Barbe-Bleue", "points": 2 },
+      { "texte": "Peau d'Âne", "points": 2 },
+      { "texte": "Riquet à la houppe", "points": 5 },
+      { "texte": "La Fée Carabosse", "points": 5 },
+      { "texte": "Ali Baba", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 jouets d'enfant",
+    "reponses": [
+      { "texte": "Poupée", "points": 1 },
+      { "texte": "Voiture", "points": 1 },
+      { "texte": "Ballon", "points": 1 },
+      { "texte": "Puzzle", "points": 1 },
+      { "texte": "Cube", "points": 1 },
+      { "texte": "Toupie", "points": 2 },
+      { "texte": "Cerf-volant", "points": 2 },
+      { "texte": "Peluche", "points": 2 },
+      { "texte": "Billes", "points": 2 },
+      { "texte": "Diabolo", "points": 5 },
+      { "texte": "Yo-yo", "points": 5 },
+      { "texte": "Dînette", "points": 5 }
+    ],
+    "bombe": "Tétine",
+    "difficulte": 2
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 couvre-chefs",
+    "reponses": [
+      { "texte": "Casquette", "points": 1 },
+      { "texte": "Bonnet", "points": 1 },
+      { "texte": "Béret", "points": 1 },
+      { "texte": "Chapeau de paille", "points": 1 },
+      { "texte": "Chapeau melon", "points": 1 },
+      { "texte": "Haut-de-forme", "points": 2 },
+      { "texte": "Canotier", "points": 2 },
+      { "texte": "Casque", "points": 2 },
+      { "texte": "Sombrero", "points": 2 },
+      { "texte": "Kippa", "points": 5 },
+      { "texte": "Turban", "points": 5 },
+      { "texte": "Bicorne", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 fournitures scolaires",
+    "reponses": [
+      { "texte": "Cahier", "points": 1 },
+      { "texte": "Stylo", "points": 1 },
+      { "texte": "Crayon", "points": 1 },
+      { "texte": "Gomme", "points": 1 },
+      { "texte": "Règle", "points": 1 },
+      { "texte": "Trousse", "points": 2 },
+      { "texte": "Cartable", "points": 2 },
+      { "texte": "Ciseaux", "points": 2 },
+      { "texte": "Colle", "points": 2 },
+      { "texte": "Compas", "points": 5 },
+      { "texte": "Équerre", "points": 5 },
+      { "texte": "Rapporteur", "points": 5 }
+    ],
+    "bombe": "Téléphone",
+    "difficulte": 2
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 métiers du spectacle",
+    "reponses": [
+      { "texte": "Acteur", "points": 1 },
+      { "texte": "Chanteur", "points": 1 },
+      { "texte": "Danseur", "points": 1 },
+      { "texte": "Musicien", "points": 1 },
+      { "texte": "Magicien", "points": 1 },
+      { "texte": "Clown", "points": 2 },
+      { "texte": "Metteur en scène", "points": 2 },
+      { "texte": "Humoriste", "points": 2 },
+      { "texte": "Acrobate", "points": 2 },
+      { "texte": "Marionnettiste", "points": 5 },
+      { "texte": "Bruiteur", "points": 5 },
+      { "texte": "Souffleur", "points": 5 }
+    ],
+    "bombe": "Spectateur",
+    "difficulte": 2
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 matières textiles",
+    "reponses": [
+      { "texte": "Coton", "points": 1 },
+      { "texte": "Laine", "points": 1 },
+      { "texte": "Soie", "points": 1 },
+      { "texte": "Lin", "points": 1 },
+      { "texte": "Velours", "points": 1 },
+      { "texte": "Polyester", "points": 2 },
+      { "texte": "Nylon", "points": 2 },
+      { "texte": "Satin", "points": 2 },
+      { "texte": "Dentelle", "points": 2 },
+      { "texte": "Tweed", "points": 5 },
+      { "texte": "Mousseline", "points": 5 },
+      { "texte": "Cachemire", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 dieux de la mythologie nordique",
+    "reponses": [
+      { "texte": "Odin", "points": 1 },
+      { "texte": "Thor", "points": 1 },
+      { "texte": "Loki", "points": 1 },
+      { "texte": "Freya", "points": 1 },
+      { "texte": "Frigg", "points": 2 },
+      { "texte": "Heimdall", "points": 2 },
+      { "texte": "Tyr", "points": 2 },
+      { "texte": "Balder", "points": 2 },
+      { "texte": "Njörd", "points": 2 },
+      { "texte": "Hel", "points": 5 },
+      { "texte": "Freyr", "points": 5 },
+      { "texte": "Skadi", "points": 5 }
+    ],
+    "bombe": "Zeus",
+    "difficulte": 3
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 lettres de l'alphabet grec",
+    "reponses": [
+      { "texte": "Alpha", "points": 1 },
+      { "texte": "Bêta", "points": 1 },
+      { "texte": "Gamma", "points": 1 },
+      { "texte": "Delta", "points": 1 },
+      { "texte": "Oméga", "points": 1 },
+      { "texte": "Epsilon", "points": 2 },
+      { "texte": "Zêta", "points": 2 },
+      { "texte": "Thêta", "points": 2 },
+      { "texte": "Lambda", "points": 2 },
+      { "texte": "Upsilon", "points": 5 },
+      { "texte": "Xi", "points": 5 },
+      { "texte": "Phi", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 instruments de mesure",
+    "reponses": [
+      { "texte": "Thermomètre", "points": 1 },
+      { "texte": "Balance", "points": 1 },
+      { "texte": "Règle", "points": 1 },
+      { "texte": "Chronomètre", "points": 1 },
+      { "texte": "Mètre ruban", "points": 1 },
+      { "texte": "Baromètre", "points": 2 },
+      { "texte": "Niveau à bulle", "points": 2 },
+      { "texte": "Voltmètre", "points": 2 },
+      { "texte": "Ampèremètre", "points": 2 },
+      { "texte": "Hygromètre", "points": 5 },
+      { "texte": "Anémomètre", "points": 5 },
+      { "texte": "Luxmètre", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 figures de style",
+    "reponses": [
+      { "texte": "Métaphore", "points": 1 },
+      { "texte": "Comparaison", "points": 1 },
+      { "texte": "Hyperbole", "points": 1 },
+      { "texte": "Personnification", "points": 1 },
+      { "texte": "Énumération", "points": 1 },
+      { "texte": "Antithèse", "points": 2 },
+      { "texte": "Oxymore", "points": 2 },
+      { "texte": "Litote", "points": 2 },
+      { "texte": "Allitération", "points": 2 },
+      { "texte": "Anaphore", "points": 5 },
+      { "texte": "Métonymie", "points": 5 },
+      { "texte": "Synecdoque", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 temps ou modes de la conjugaison française",
+    "reponses": [
+      { "texte": "Présent", "points": 1 },
+      { "texte": "Imparfait", "points": 1 },
+      { "texte": "Passé composé", "points": 1 },
+      { "texte": "Passé simple", "points": 1 },
+      { "texte": "Futur simple", "points": 1 },
+      { "texte": "Conditionnel", "points": 2 },
+      { "texte": "Subjonctif", "points": 2 },
+      { "texte": "Impératif", "points": 2 },
+      { "texte": "Plus-que-parfait", "points": 2 },
+      { "texte": "Passé antérieur", "points": 5 },
+      { "texte": "Futur antérieur", "points": 5 },
+      { "texte": "Gérondif", "points": 5 }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 monstres ou créatures de la mythologie grecque",
+    "reponses": [
+      { "texte": "Minotaure", "points": 1 },
+      { "texte": "Méduse", "points": 1 },
+      { "texte": "Cyclope", "points": 1 },
+      { "texte": "Hydre", "points": 1 },
+      { "texte": "Cerbère", "points": 1 },
+      { "texte": "Chimère", "points": 2 },
+      { "texte": "Sphinx", "points": 2 },
+      { "texte": "Centaure", "points": 2 },
+      { "texte": "Pégase", "points": 2 },
+      { "texte": "Harpie", "points": 5 },
+      { "texte": "Griffon", "points": 5 },
+      { "texte": "Typhon", "points": 5 }
+    ],
+    "bombe": "Ulysse",
+    "difficulte": 3
   }
 ]
