@@ -67,6 +67,8 @@ async function main() {
   await ev(`(() => { const i = document.querySelectorAll("#teams-list input")[0]; i.value = "Les Champions"; i.dispatchEvent(new Event("input")); })()`);
   check("setup : 3 équipes", await ev(`document.querySelectorAll("#teams-list .team-row").length === 3`));
   await click("#btn-start");
+  // Force une question avec bombe pour couvrir ce cas de manière déterministe.
+  await ev(`if (!S.turn.bomb) { S.deck.unshift(QUESTIONS.find(q => q.bombe)); nextTurn(); }`);
 
   /* ---------- 3. passation ---------- */
   check("handoff : équipe qui devine", (await text(".big-team")) === "Les Champions");
@@ -93,7 +95,9 @@ async function main() {
   check("bombe en bas (si présente) avec -5", await ev(`(() => {
     const rows = [...document.querySelectorAll(".ans")];
     const last = rows[rows.length - 1];
-    return S.turn.bomb ? (last.classList.contains("bomb") && last.querySelector(".pts").textContent === "-5" && S.turn.bomb.texte.toUpperCase() === last.querySelector(".txt").textContent) : !last.classList.contains("bomb");
+    return last.classList.contains("bomb") && last.querySelector(".pts").textContent === "-5" &&
+      last.querySelector(".txt").textContent === S.turn.bomb.texte &&
+      getComputedStyle(last.querySelector(".txt")).textTransform === "uppercase";
   })()`));
   check("chrono démarré (60 visible)", (await text("#timer")) === "60");
   check("barre de temps présente", await ev(`!!document.querySelector(".timerbar > i")`));
@@ -107,8 +111,10 @@ async function main() {
   check("re-clic : réponse désélectionnée", await ev(`!document.querySelectorAll(".ans")[0].classList.contains("selected")`));
   if (await ev(`!!S.turn.bomb`)) {
     await click(`.ans.bomb`);
+    await sleep(220);
     check("bombe cochéable (rouge)", await ev(`(() => { const b = document.querySelector(".ans.bomb"); return b.classList.contains("selected") && getComputedStyle(b).backgroundColor === "rgb(255, 77, 109)"; })()`));
     await click(`.ans.bomb`);
+    await sleep(50);
     check("bombe décochéable", await ev(`!document.querySelector(".ans.bomb").classList.contains("selected")`));
   }
 
