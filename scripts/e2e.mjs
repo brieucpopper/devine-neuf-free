@@ -54,10 +54,16 @@ async function main() {
   /* ---------- 1. accueil + banque de questions ---------- */
   check("accueil", await ev(`!!document.querySelector(".logo")`));
   check("banque >= 200 questions", await ev(`window.DEVINE_NEUF_QUESTIONS.length >= 200`), String(await ev(`window.DEVINE_NEUF_QUESTIONS.length`)));
-  check("banque divisible par 20", await ev(`window.DEVINE_NEUF_QUESTIONS.length % 20 === 0`));
   const themeCounts = await ev(`(() => { const c = {}; window.DEVINE_NEUF_QUESTIONS.forEach(q => { c[q.theme] = (c[q.theme] || 0) + 1; }); return c; })()`);
   const themes = Object.keys(themeCounts);
-  check("10 thèmes, comptes égaux", themes.length === 10 && Object.values(themeCounts).every((n) => n === themeCounts[themes[0]]), JSON.stringify(themeCounts));
+  const sportCount = themeCounts.sport || 0;
+  const nonSportCounts = themes.filter((t) => t !== "sport").map((t) => themeCounts[t]);
+  const commonCount = nonSportCounts[0] || 0;
+  check("10 thèmes présents", themes.length === 10, JSON.stringify(themeCounts));
+  check("chaque thème >= 40 questions", Object.values(themeCounts).every((n) => n >= 40), JSON.stringify(themeCounts));
+  check("chaque compte est un multiple de 10", Object.values(themeCounts).every((n) => n % 10 === 0), JSON.stringify(themeCounts));
+  check("thèmes non-sport : même nombre de questions", nonSportCounts.every((n) => n === commonCount), JSON.stringify(themeCounts));
+  check("sport >= nombre commun (40 ou 70)", sportCount >= commonCount, `sport=${sportCount}, autres=${commonCount}`);
   check("banque pondérée valide (12 réponses, points 1/2/5)", await ev(`window.DEVINE_NEUF_QUESTIONS.every(q => Array.isArray(q.reponses) && q.reponses.length === 12 &&
       q.reponses.every(r => typeof r.texte === "string" && r.texte.length > 0 && [1,2,5].includes(r.points)) &&
       q.reponses.some(r => r.points === 1) && q.reponses.some(r => r.points === 5))`));
@@ -408,6 +414,57 @@ async function main() {
   check("solo : re-fin → soloFinal", await ev(`S.screen === "soloFinal"`));
   await click("#btn-solo-home");
   check("solo : accueil affiche « Record solo »", await ev(`S.screen === "home" && document.body.textContent.includes("Record solo : " + ${bestSolo.score} + " pts · " + ${bestSolo.questions} + " question" + (${bestSolo.questions} === 1 ? "" : "s"))`));
+
+  /* ---------- 17. Mode « Spécial sport » ---------- */
+  // Collecteur des questions montrées pendant le test sport (texte + thème).
+  await ev(`(() => { window.__sportShown = []; const _s = setupTurnQuestion; setupTurnQuestion = function (t, q) { window.__sportShown.push({ q: q.question, theme: q.theme }); return _s(t, q); }; })()`);
+  check("sport : bouton #btn-sport sur l'accueil", await ev(`!!document.querySelector("#btn-sport")`));
+  await click("#btn-sport");
+  check("sport : #btn-sport → setup + theme=sport", await ev(`S.screen === "setup" && S.theme === "sport"`));
+  check("sport : seg-theme[sport] actif, seg-theme[all] inactif", await ev(`document.querySelector('#seg-theme [data-theme="sport"]').classList.contains("on") && !document.querySelector('#seg-theme [data-theme="all"]').classList.contains("on")`));
+  check("sport : bannière « Spécial sport »", await ev(`(document.querySelector(".banner").textContent || "").toLowerCase().includes("sport")`));
+
+  await click("#btn-start");
+  check("sport : deck 100 % sport", await ev(`S.deck.length > 0 && S.deck.every(q => q.theme === "sport")`));
+  await ev(`S.starter = 0; S.turnIndex = 0; nextTurn()`);
+  check("sport : question courante = sport", await ev(`S.turn.q && S.turn.q.theme === "sport"`));
+
+  // Tour 1 (équipe 1) : bonus « change » → la question de remplacement doit rester sport.
+  await click("#btn-go");
+  await click(`.bonus-btn[data-b="change"]`);
+  await click("#confirm");
+  check("sport : change → remplacement toujours sport", await ev(`S.turn.phase === "bonus" && S.turn.q.theme === "sport"`));
+  await click("#confirm");
+  await click("#next");
+  await click("#btn-next");
+
+  // Tour 2 (équipe 2)
+  await click("#btn-go");
+  await click("#confirm");
+  await click("#next");
+  await click("#btn-next");
+
+  // Tour 3 (équipe 3) → fin de manche
+  await click("#btn-go");
+  await click("#confirm");
+  await click("#next");
+  await click("#btn-next");
+  check("sport : manche terminée → scores", await ev(`S.screen === "scores"`));
+  check("sport : toutes les questions vues sont du sport", await ev(`window.__sportShown.length >= 4 && window.__sportShown.every(x => x.theme === "sport")`), JSON.stringify(await ev(`window.__sportShown.map(x => x.theme)`)));
+
+  // Retour accueil → #btn-play doit repartir sur « tous les thèmes ».
+  await ev(`S.screen = "home"; render()`);
+  await click("#btn-play");
+  check("sport : #btn-play → setup + theme=all", await ev(`S.screen === "setup" && S.theme === "all"`));
+  await click("#btn-start");
+  check("sport : deck multi-thèmes après #btn-play", await ev(`new Set(S.deck.map(q => q.theme)).size > 1`));
+
+  // Le mode solo ignore S.theme : même après un état « sport », il puise dans toutes les questions.
+  await ev(`S.theme = "sport"; S.screen = "home"; render()`);
+  await click("#btn-solo");
+  await click("#btn-solo-go");
+  check("sport : solo ignore le thème (deck multi-thèmes)", await ev(`S.theme === "sport" && S.solo && new Set(S.deck.map(q => q.theme)).size > 1`));
+  await ev(`S.screen = "home"; render()`);
 
   check("aucune erreur JS dans la page", pageErrors.length === 0, pageErrors.length ? "→ " + pageErrors.join(" | ") : "");
 

@@ -41,6 +41,10 @@ Un mode à un seul joueur, sur le même appareil : tu **tape les réponses au cl
 - Les **accents, majuscules et petites fautes** sont tolérés dans la saisie.
 - Le **record est enregistré localement** (score + nombre de questions terminées) et affiché sur l'accueil.
 
+## Mode sport ⚽
+
+Un mode « à plusieurs » restreint au thème **Sport**. On y entre depuis l'accueil avec le bouton **« ⚽ Spécial sport »**, ou depuis l'écran de réglage avec le sélecteur **« Thèmes »** (Tous les thèmes / ⚽ Sport uniquement). Les règles d'équipe sont identiques (bonus x2/+2/change, bombe, 60 secondes) : seules les questions tirées changent — uniquement des questions de sport.
+
 ## Développement
 
 ```

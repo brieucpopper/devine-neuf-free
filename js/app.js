@@ -85,6 +85,7 @@ const save = {
 /* ---------------- état ---------------- */
 const S = {
   screen: "home",
+  theme: "all",     // "all" | "sport" (mode « Spécial sport »)
   teamCount: 2,
   rounds: 5,
   teams: [],        // {name, color, score, bonuses:{x2, plus2, change}}
@@ -151,6 +152,11 @@ function banner(text) {
   return `<div class="topbar"><span></span><div class="banner">${esc(text)}</div><span></span></div>`;
 }
 
+// Pioche de questions selon le thème sélectionné (mode « Spécial sport » ou tous).
+function questionPool() {
+  return S.theme === "sport" ? QUESTIONS.filter((q) => q.theme === "sport") : QUESTIONS;
+}
+
 /* ---------------- accueil ---------------- */
 function screenHome() {
   const el = document.createElement("div");
@@ -164,6 +170,7 @@ function screenHome() {
     <div class="stack grow">
       <button class="primary menu-btn" id="btn-play">Jouer à plusieurs</button>
       <button class="ghost menu-btn" id="btn-solo">👤 Mode solo</button>
+      <button class="ghost menu-btn" id="btn-sport">⚽ Spécial sport</button>
       ${bestSolo ? `<p class="center muted">Record solo : ${bestSolo.score} pts · ${bestSolo.questions} question${bestSolo.questions === 1 ? "" : "s"}</p>` : ""}
       <button class="ghost menu-btn" id="btn-rules">Règles</button>
       ${best ? `<p class="center muted">Meilleur score : <b>${esc(best.name)}</b> — ${best.score} pts</p>` : ""}
@@ -172,8 +179,9 @@ function screenHome() {
       <span class="badge">📴 100 % hors-ligne</span><span class="badge">🚫 sans pub</span><span class="badge">🪶 ultra léger</span>
     </div>
     <footer class="center muted small">${QUESTIONS.length} questions · aucune connexion requise</footer>`;
-  el.querySelector("#btn-play").onclick = () => { S.screen = "setup"; render(); };
+  el.querySelector("#btn-play").onclick = () => { S.theme = "all"; S.screen = "setup"; render(); };
   el.querySelector("#btn-solo").onclick = () => { S.screen = "soloIntro"; render(); };
+  el.querySelector("#btn-sport").onclick = () => { S.theme = "sport"; S.screen = "setup"; render(); };
   el.querySelector("#btn-rules").onclick = () => { S.screen = "rules"; render(); };
   wireMute(el.querySelector("#btn-mute-home"));
   return el;
@@ -212,8 +220,13 @@ function screenSetup() {
     S.teams = [1, 2, 3, 4].map((i) => ({ name: "Équipe " + i, color: TEAM_COLORS[i - 1], score: 0, bonuses: newBonuses() }));
   }
   el.innerHTML = `
-    ${banner("Nouvelle partie")}
+    ${banner(S.theme === "sport" ? "Spécial sport ⚽" : "Nouvelle partie")}
     <div class="card stack">
+      <div>
+        <label class="label">Thèmes</label>
+        <div class="seg" id="seg-theme"></div>
+        ${S.theme === "sport" ? `<p class="seg-note">Seules les questions ⚽ sport seront tirées.</p>` : ""}
+      </div>
       <div>
         <label class="label">Nombre d'équipes</label>
         <div class="seg" id="seg-teams"></div>
@@ -239,6 +252,16 @@ function screenSetup() {
   };
   drawSeg(el.querySelector("#seg-teams"), [2, 3, 4], S.teamCount, (v) => { S.teamCount = v; });
   drawSeg(el.querySelector("#seg-rounds"), [3, 5, 7], S.rounds, (v) => { S.rounds = v; });
+
+  const themeSeg = el.querySelector("#seg-theme");
+  [["all", "Tous les thèmes"], ["sport", "⚽ Sport uniquement"]].forEach(([val, label]) => {
+    const b = document.createElement("button");
+    b.textContent = label;
+    b.dataset.theme = val;
+    if (S.theme === val) b.classList.add("on");
+    b.onclick = () => { S.theme = val; render(); };
+    themeSeg.appendChild(b);
+  });
 
   const list = el.querySelector("#teams-list");
   for (let i = 0; i < S.teamCount; i++) {
@@ -278,6 +301,10 @@ function startGame() {
 }
 
 function buildDeck() {
+  if (S.theme === "sport") {
+    S.deck = shuffle(questionPool());
+    return;
+  }
   // Tirage équilibré : on mélange chaque thème puis on alterne les thèmes.
   const byTheme = {};
   Object.keys(THEMES).forEach((t) => {
@@ -310,13 +337,14 @@ function setupTurnQuestion(t, q) {
   t.timeUp = false;
 }
 
-// Tire une question non encore utilisée cette partie. Si la pioche est vide,
-// on la reconstruit à partir des questions restantes (jamais de question répétée).
-function drawQuestion() {
+// Tire une question non encore utilisée cette partie depuis `pool` (par défaut la
+// pioche du thème courant). Si la pioche est vide, on la reconstruit à partir des
+// questions restantes du pool (jamais de question répétée, jamais hors-thème).
+function drawQuestion(pool = questionPool()) {
   if (!S.deck.length) {
-    const unused = QUESTIONS.filter((q) => !S.usedQuestions.has(q.question));
+    const unused = pool.filter((q) => !S.usedQuestions.has(q.question));
     if (unused.length) S.deck = shuffle(unused);
-    else { S.usedQuestions.clear(); S.deck = shuffle(QUESTIONS); } // cas extrême : tout a déjà été vu
+    else { S.usedQuestions.clear(); S.deck = shuffle(pool); } // cas extrême : tout a déjà été vu
   }
   const q = S.deck.shift();
   if (q) S.usedQuestions.add(q.question);
@@ -747,7 +775,7 @@ function startSolo() {
 }
 
 function soloNextQuestion() {
-  const q = drawQuestion();
+  const q = drawQuestion(QUESTIONS);   // le mode solo reste sur toutes les questions
   S.solo.q = q;
   S.solo.accepted = q.reponses;   // les 12 réponses acceptées { texte, points }
   S.solo.found = [];

@@ -54,6 +54,7 @@ button.ghost { background: rgba(255, 255, 255, .16); border: 1.5px solid rgba(25
 .seg { display: flex; gap: 8px; }
 .seg button { flex: 1; padding: 11px 0; border-radius: 12px; background: #efe9fb; color: var(--ink); border: 2px solid transparent; font-weight: 800; }
 .seg button.on { background: var(--teal); color: #fff; }
+.seg-note { font-size: 12px; font-weight: 600; color: #6d6290; margin: 6px 0 0; }
 .inp { width: 100%; font: inherit; font-weight: 700; color: var(--ink); background: #f1ecfb; border: 2px solid #e2d8f6; border-radius: 12px; padding: 11px 12px; }
 .inp:focus { outline: none; border-color: var(--teal); }
 .team-row { display: flex; align-items: center; gap: 10px; }

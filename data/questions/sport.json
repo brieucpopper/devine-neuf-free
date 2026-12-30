@@ -3,18 +3,54 @@
     "theme": "sport",
     "question": "Cite 9 pays ayant accueilli la Coupe du monde de football",
     "reponses": [
-      { "texte": "Uruguay", "points": 5 },
-      { "texte": "Italie", "points": 1 },
-      { "texte": "France", "points": 1 },
-      { "texte": "Brésil", "points": 1 },
-      { "texte": "Angleterre", "points": 2 },
-      { "texte": "Allemagne", "points": 1 },
-      { "texte": "Argentine", "points": 2 },
-      { "texte": "Espagne", "points": 1 },
-      { "texte": "Mexique", "points": 5 },
-      { "texte": "Japon", "points": 2 },
-      { "texte": "Afrique du Sud", "points": 5 },
-      { "texte": "Russie", "points": 2 }
+      {
+        "texte": "Uruguay",
+        "points": 5
+      },
+      {
+        "texte": "Italie",
+        "points": 1
+      },
+      {
+        "texte": "France",
+        "points": 1
+      },
+      {
+        "texte": "Brésil",
+        "points": 1
+      },
+      {
+        "texte": "Angleterre",
+        "points": 2
+      },
+      {
+        "texte": "Allemagne",
+        "points": 1
+      },
+      {
+        "texte": "Argentine",
+        "points": 2
+      },
+      {
+        "texte": "Espagne",
+        "points": 1
+      },
+      {
+        "texte": "Mexique",
+        "points": 5
+      },
+      {
+        "texte": "Japon",
+        "points": 2
+      },
+      {
+        "texte": "Afrique du Sud",
+        "points": 5
+      },
+      {
+        "texte": "Russie",
+        "points": 2
+      }
     ],
     "bombe": "Portugal",
     "difficulte": 1
@@ -23,18 +59,54 @@
     "theme": "sport",
     "question": "Cite 9 membres de l'équipe de France championne du monde 1998",
     "reponses": [
-      { "texte": "Barthez", "points": 1 },
-      { "texte": "Thuram", "points": 1 },
-      { "texte": "Desailly", "points": 2 },
-      { "texte": "Blanc", "points": 2 },
-      { "texte": "Lizarazu", "points": 2 },
-      { "texte": "Karembeu", "points": 5 },
-      { "texte": "Deschamps", "points": 1 },
-      { "texte": "Vieira", "points": 2 },
-      { "texte": "Petit", "points": 5 },
-      { "texte": "Zidane", "points": 1 },
-      { "texte": "Djorkaeff", "points": 5 },
-      { "texte": "Henry", "points": 1 }
+      {
+        "texte": "Barthez",
+        "points": 1
+      },
+      {
+        "texte": "Thuram",
+        "points": 1
+      },
+      {
+        "texte": "Desailly",
+        "points": 2
+      },
+      {
+        "texte": "Blanc",
+        "points": 2
+      },
+      {
+        "texte": "Lizarazu",
+        "points": 2
+      },
+      {
+        "texte": "Karembeu",
+        "points": 5
+      },
+      {
+        "texte": "Deschamps",
+        "points": 1
+      },
+      {
+        "texte": "Vieira",
+        "points": 2
+      },
+      {
+        "texte": "Petit",
+        "points": 5
+      },
+      {
+        "texte": "Zidane",
+        "points": 1
+      },
+      {
+        "texte": "Djorkaeff",
+        "points": 5
+      },
+      {
+        "texte": "Henry",
+        "points": 1
+      }
     ],
     "bombe": "Ginola",
     "difficulte": 1
@@ -43,18 +115,54 @@
     "theme": "sport",
     "question": "Cite 9 équipes ayant remporté le titre NBA",
     "reponses": [
-      { "texte": "Lakers", "points": 1 },
-      { "texte": "Celtics", "points": 1 },
-      { "texte": "Bulls", "points": 1 },
-      { "texte": "Warriors", "points": 1 },
-      { "texte": "Spurs", "points": 2 },
-      { "texte": "Heat", "points": 1 },
-      { "texte": "Pistons", "points": 2 },
-      { "texte": "Rockets", "points": 2 },
-      { "texte": "Knicks", "points": 5 },
-      { "texte": "76ers", "points": 5 },
-      { "texte": "Bucks", "points": 5 },
-      { "texte": "Cavaliers", "points": 2 }
+      {
+        "texte": "Lakers",
+        "points": 1
+      },
+      {
+        "texte": "Celtics",
+        "points": 1
+      },
+      {
+        "texte": "Bulls",
+        "points": 1
+      },
+      {
+        "texte": "Warriors",
+        "points": 1
+      },
+      {
+        "texte": "Spurs",
+        "points": 2
+      },
+      {
+        "texte": "Heat",
+        "points": 1
+      },
+      {
+        "texte": "Pistons",
+        "points": 2
+      },
+      {
+        "texte": "Rockets",
+        "points": 2
+      },
+      {
+        "texte": "Knicks",
+        "points": 5
+      },
+      {
+        "texte": "76ers",
+        "points": 5
+      },
+      {
+        "texte": "Bucks",
+        "points": 5
+      },
+      {
+        "texte": "Cavaliers",
+        "points": 2
+      }
     ],
     "bombe": null,
     "difficulte": 1
@@ -63,18 +171,54 @@
     "theme": "sport",
     "question": "Cite 9 vainqueurs du Ballon d'or masculin",
     "reponses": [
-      { "texte": "Messi", "points": 1 },
-      { "texte": "Cristiano Ronaldo", "points": 1 },
-      { "texte": "Ronaldo", "points": 2 },
-      { "texte": "Platini", "points": 1 },
-      { "texte": "Cruyff", "points": 2 },
-      { "texte": "Beckenbauer", "points": 5 },
-      { "texte": "Kaká", "points": 2 },
-      { "texte": "Ronaldinho", "points": 1 },
-      { "texte": "Modrić", "points": 2 },
-      { "texte": "Benzema", "points": 1 },
-      { "texte": "Papin", "points": 5 },
-      { "texte": "Cannavaro", "points": 5 }
+      {
+        "texte": "Messi",
+        "points": 1
+      },
+      {
+        "texte": "Cristiano Ronaldo",
+        "points": 1
+      },
+      {
+        "texte": "Ronaldo",
+        "points": 2
+      },
+      {
+        "texte": "Platini",
+        "points": 1
+      },
+      {
+        "texte": "Cruyff",
+        "points": 2
+      },
+      {
+        "texte": "Beckenbauer",
+        "points": 5
+      },
+      {
+        "texte": "Kaká",
+        "points": 2
+      },
+      {
+        "texte": "Ronaldinho",
+        "points": 1
+      },
+      {
+        "texte": "Modrić",
+        "points": 2
+      },
+      {
+        "texte": "Benzema",
+        "points": 1
+      },
+      {
+        "texte": "Papin",
+        "points": 5
+      },
+      {
+        "texte": "Cannavaro",
+        "points": 5
+      }
     ],
     "bombe": "Neymar",
     "difficulte": 2
@@ -83,18 +227,54 @@
     "theme": "sport",
     "question": "Cite 9 clubs ayant gagné la Ligue des champions (ou Coupe d'Europe)",
     "reponses": [
-      { "texte": "Real Madrid", "points": 1 },
-      { "texte": "Barcelone", "points": 1 },
-      { "texte": "Liverpool", "points": 1 },
-      { "texte": "Milan", "points": 2 },
-      { "texte": "Bayern Munich", "points": 1 },
-      { "texte": "Manchester United", "points": 1 },
-      { "texte": "Juventus", "points": 2 },
-      { "texte": "Porto", "points": 5 },
-      { "texte": "Chelsea", "points": 2 },
-      { "texte": "Inter Milan", "points": 2 },
-      { "texte": "Ajax Amsterdam", "points": 5 },
-      { "texte": "Borussia Dortmund", "points": 5 }
+      {
+        "texte": "Real Madrid",
+        "points": 1
+      },
+      {
+        "texte": "Barcelone",
+        "points": 1
+      },
+      {
+        "texte": "Liverpool",
+        "points": 1
+      },
+      {
+        "texte": "Milan",
+        "points": 2
+      },
+      {
+        "texte": "Bayern Munich",
+        "points": 1
+      },
+      {
+        "texte": "Manchester United",
+        "points": 1
+      },
+      {
+        "texte": "Juventus",
+        "points": 2
+      },
+      {
+        "texte": "Porto",
+        "points": 5
+      },
+      {
+        "texte": "Chelsea",
+        "points": 2
+      },
+      {
+        "texte": "Inter Milan",
+        "points": 2
+      },
+      {
+        "texte": "Ajax Amsterdam",
+        "points": 5
+      },
+      {
+        "texte": "Borussia Dortmund",
+        "points": 5
+      }
     ],
     "bombe": "Arsenal",
     "difficulte": 2
@@ -103,18 +283,54 @@
     "theme": "sport",
     "question": "Cite 9 pays ayant accueilli les Jeux olympiques d'été",
     "reponses": [
-      { "texte": "Grèce", "points": 1 },
-      { "texte": "France", "points": 1 },
-      { "texte": "États-Unis", "points": 1 },
-      { "texte": "Allemagne", "points": 2 },
-      { "texte": "Australie", "points": 2 },
-      { "texte": "Chine", "points": 1 },
-      { "texte": "Brésil", "points": 2 },
-      { "texte": "Japon", "points": 1 },
-      { "texte": "Mexique", "points": 5 },
-      { "texte": "Canada", "points": 2 },
-      { "texte": "Espagne", "points": 2 },
-      { "texte": "Corée du Sud", "points": 5 }
+      {
+        "texte": "Grèce",
+        "points": 1
+      },
+      {
+        "texte": "France",
+        "points": 1
+      },
+      {
+        "texte": "États-Unis",
+        "points": 1
+      },
+      {
+        "texte": "Allemagne",
+        "points": 2
+      },
+      {
+        "texte": "Australie",
+        "points": 2
+      },
+      {
+        "texte": "Chine",
+        "points": 1
+      },
+      {
+        "texte": "Brésil",
+        "points": 2
+      },
+      {
+        "texte": "Japon",
+        "points": 1
+      },
+      {
+        "texte": "Mexique",
+        "points": 5
+      },
+      {
+        "texte": "Canada",
+        "points": 2
+      },
+      {
+        "texte": "Espagne",
+        "points": 2
+      },
+      {
+        "texte": "Corée du Sud",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -123,18 +339,54 @@
     "theme": "sport",
     "question": "Cite 9 joueurs ayant été désignés MVP de la saison régulière NBA",
     "reponses": [
-      { "texte": "Michael Jordan", "points": 1 },
-      { "texte": "LeBron James", "points": 1 },
-      { "texte": "Kareem Abdul-Jabbar", "points": 2 },
-      { "texte": "Wilt Chamberlain", "points": 5 },
-      { "texte": "Magic Johnson", "points": 1 },
-      { "texte": "Larry Bird", "points": 1 },
-      { "texte": "Shaquille O'Neal", "points": 1 },
-      { "texte": "Tim Duncan", "points": 2 },
-      { "texte": "Steve Nash", "points": 5 },
-      { "texte": "Dirk Nowitzki", "points": 5 },
-      { "texte": "Kevin Durant", "points": 2 },
-      { "texte": "Giannis Antetokounmpo", "points": 2 }
+      {
+        "texte": "Michael Jordan",
+        "points": 1
+      },
+      {
+        "texte": "LeBron James",
+        "points": 1
+      },
+      {
+        "texte": "Kareem Abdul-Jabbar",
+        "points": 2
+      },
+      {
+        "texte": "Wilt Chamberlain",
+        "points": 5
+      },
+      {
+        "texte": "Magic Johnson",
+        "points": 1
+      },
+      {
+        "texte": "Larry Bird",
+        "points": 1
+      },
+      {
+        "texte": "Shaquille O'Neal",
+        "points": 1
+      },
+      {
+        "texte": "Tim Duncan",
+        "points": 2
+      },
+      {
+        "texte": "Steve Nash",
+        "points": 5
+      },
+      {
+        "texte": "Dirk Nowitzki",
+        "points": 5
+      },
+      {
+        "texte": "Kevin Durant",
+        "points": 2
+      },
+      {
+        "texte": "Giannis Antetokounmpo",
+        "points": 2
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -143,18 +395,54 @@
     "theme": "sport",
     "question": "Cite 9 joueurs ayant remporté Roland-Garros dans l'ère open",
     "reponses": [
-      { "texte": "Nadal", "points": 1 },
-      { "texte": "Djokovic", "points": 1 },
-      { "texte": "Federer", "points": 1 },
-      { "texte": "Borg", "points": 2 },
-      { "texte": "Wilander", "points": 2 },
-      { "texte": "Lendl", "points": 2 },
-      { "texte": "Agassi", "points": 2 },
-      { "texte": "Kuerten", "points": 5 },
-      { "texte": "Muster", "points": 5 },
-      { "texte": "Kafelnikov", "points": 5 },
-      { "texte": "Wawrinka", "points": 2 },
-      { "texte": "Murray", "points": 1 }
+      {
+        "texte": "Nadal",
+        "points": 1
+      },
+      {
+        "texte": "Djokovic",
+        "points": 1
+      },
+      {
+        "texte": "Federer",
+        "points": 1
+      },
+      {
+        "texte": "Borg",
+        "points": 2
+      },
+      {
+        "texte": "Wilander",
+        "points": 2
+      },
+      {
+        "texte": "Lendl",
+        "points": 2
+      },
+      {
+        "texte": "Agassi",
+        "points": 2
+      },
+      {
+        "texte": "Kuerten",
+        "points": 5
+      },
+      {
+        "texte": "Muster",
+        "points": 5
+      },
+      {
+        "texte": "Kafelnikov",
+        "points": 5
+      },
+      {
+        "texte": "Wawrinka",
+        "points": 2
+      },
+      {
+        "texte": "Murray",
+        "points": 1
+      }
     ],
     "bombe": null,
     "difficulte": 3
@@ -163,18 +451,54 @@
     "theme": "sport",
     "question": "Cite 9 pilotes champions du monde de Formule 1",
     "reponses": [
-      { "texte": "Michael Schumacher", "points": 1 },
-      { "texte": "Hamilton", "points": 1 },
-      { "texte": "Senna", "points": 1 },
-      { "texte": "Prost", "points": 1 },
-      { "texte": "Fangio", "points": 2 },
-      { "texte": "Vettel", "points": 2 },
-      { "texte": "Lauda", "points": 2 },
-      { "texte": "Clark", "points": 5 },
-      { "texte": "Stewart", "points": 5 },
-      { "texte": "Piquet", "points": 5 },
-      { "texte": "Häkkinen", "points": 2 },
-      { "texte": "Alonso", "points": 1 }
+      {
+        "texte": "Michael Schumacher",
+        "points": 1
+      },
+      {
+        "texte": "Hamilton",
+        "points": 1
+      },
+      {
+        "texte": "Senna",
+        "points": 1
+      },
+      {
+        "texte": "Prost",
+        "points": 1
+      },
+      {
+        "texte": "Fangio",
+        "points": 2
+      },
+      {
+        "texte": "Vettel",
+        "points": 2
+      },
+      {
+        "texte": "Lauda",
+        "points": 2
+      },
+      {
+        "texte": "Clark",
+        "points": 5
+      },
+      {
+        "texte": "Stewart",
+        "points": 5
+      },
+      {
+        "texte": "Piquet",
+        "points": 5
+      },
+      {
+        "texte": "Häkkinen",
+        "points": 2
+      },
+      {
+        "texte": "Alonso",
+        "points": 1
+      }
     ],
     "bombe": null,
     "difficulte": 3
@@ -183,39 +507,110 @@
     "theme": "sport",
     "question": "Cite 9 joueuses ayant remporté le tournoi de Wimbledon",
     "reponses": [
-      { "texte": "Navratilova", "points": 2 },
-      { "texte": "Evert", "points": 2 },
-      { "texte": "Graf", "points": 1 },
-      { "texte": "Venus Williams", "points": 1 },
-      { "texte": "Serena Williams", "points": 1 },
-      { "texte": "Sharapova", "points": 1 },
-      { "texte": "Kvitova", "points": 2 },
-      { "texte": "Muguruza", "points": 5 },
-      { "texte": "Bartoli", "points": 1 },
-      { "texte": "Kerber", "points": 5 },
-      { "texte": "Rybakina", "points": 5 },
-      { "texte": "Mauresmo", "points": 2 }
+      {
+        "texte": "Navratilova",
+        "points": 2
+      },
+      {
+        "texte": "Evert",
+        "points": 2
+      },
+      {
+        "texte": "Graf",
+        "points": 1
+      },
+      {
+        "texte": "Venus Williams",
+        "points": 1
+      },
+      {
+        "texte": "Serena Williams",
+        "points": 1
+      },
+      {
+        "texte": "Sharapova",
+        "points": 1
+      },
+      {
+        "texte": "Kvitova",
+        "points": 2
+      },
+      {
+        "texte": "Muguruza",
+        "points": 5
+      },
+      {
+        "texte": "Bartoli",
+        "points": 1
+      },
+      {
+        "texte": "Kerber",
+        "points": 5
+      },
+      {
+        "texte": "Rybakina",
+        "points": 5
+      },
+      {
+        "texte": "Mauresmo",
+        "points": 2
+      }
     ],
     "bombe": null,
     "difficulte": 3
-  }
-,
+  },
   {
     "theme": "sport",
     "question": "Cite 9 vainqueurs du Tour de France",
     "reponses": [
-      { "texte": "Anquetil", "points": 1 },
-      { "texte": "Merckx", "points": 1 },
-      { "texte": "Hinault", "points": 1 },
-      { "texte": "Indurain", "points": 1 },
-      { "texte": "Pogačar", "points": 1 },
-      { "texte": "Fignon", "points": 2 },
-      { "texte": "LeMond", "points": 2 },
-      { "texte": "Bobet", "points": 2 },
-      { "texte": "Contador", "points": 2 },
-      { "texte": "Vingegaard", "points": 2 },
-      { "texte": "Coppi", "points": 5 },
-      { "texte": "Sastre", "points": 5 }
+      {
+        "texte": "Anquetil",
+        "points": 1
+      },
+      {
+        "texte": "Merckx",
+        "points": 1
+      },
+      {
+        "texte": "Hinault",
+        "points": 1
+      },
+      {
+        "texte": "Indurain",
+        "points": 1
+      },
+      {
+        "texte": "Pogačar",
+        "points": 1
+      },
+      {
+        "texte": "Fignon",
+        "points": 2
+      },
+      {
+        "texte": "LeMond",
+        "points": 2
+      },
+      {
+        "texte": "Bobet",
+        "points": 2
+      },
+      {
+        "texte": "Contador",
+        "points": 2
+      },
+      {
+        "texte": "Vingegaard",
+        "points": 2
+      },
+      {
+        "texte": "Coppi",
+        "points": 5
+      },
+      {
+        "texte": "Sastre",
+        "points": 5
+      }
     ],
     "bombe": "Lance Armstrong",
     "difficulte": 2
@@ -224,18 +619,54 @@
     "theme": "sport",
     "question": "Cite 9 disciplines des Jeux olympiques d'hiver",
     "reponses": [
-      { "texte": "Ski alpin", "points": 1 },
-      { "texte": "Biathlon", "points": 1 },
-      { "texte": "Patinage artistique", "points": 1 },
-      { "texte": "Hockey sur glace", "points": 1 },
-      { "texte": "Ski de fond", "points": 1 },
-      { "texte": "Saut à ski", "points": 2 },
-      { "texte": "Bobsleigh", "points": 2 },
-      { "texte": "Luge", "points": 2 },
-      { "texte": "Snowboard", "points": 2 },
-      { "texte": "Curling", "points": 2 },
-      { "texte": "Skeleton", "points": 5 },
-      { "texte": "Combiné nordique", "points": 5 }
+      {
+        "texte": "Ski alpin",
+        "points": 1
+      },
+      {
+        "texte": "Biathlon",
+        "points": 1
+      },
+      {
+        "texte": "Patinage artistique",
+        "points": 1
+      },
+      {
+        "texte": "Hockey sur glace",
+        "points": 1
+      },
+      {
+        "texte": "Ski de fond",
+        "points": 1
+      },
+      {
+        "texte": "Saut à ski",
+        "points": 2
+      },
+      {
+        "texte": "Bobsleigh",
+        "points": 2
+      },
+      {
+        "texte": "Luge",
+        "points": 2
+      },
+      {
+        "texte": "Snowboard",
+        "points": 2
+      },
+      {
+        "texte": "Curling",
+        "points": 2
+      },
+      {
+        "texte": "Skeleton",
+        "points": 5
+      },
+      {
+        "texte": "Combiné nordique",
+        "points": 5
+      }
     ],
     "bombe": "Natation",
     "difficulte": 1
@@ -244,18 +675,54 @@
     "theme": "sport",
     "question": "Cite 9 sports collectifs",
     "reponses": [
-      { "texte": "Football", "points": 1 },
-      { "texte": "Basketball", "points": 1 },
-      { "texte": "Rugby", "points": 1 },
-      { "texte": "Handball", "points": 1 },
-      { "texte": "Volley-ball", "points": 1 },
-      { "texte": "Hockey sur glace", "points": 2 },
-      { "texte": "Baseball", "points": 2 },
-      { "texte": "Water-polo", "points": 2 },
-      { "texte": "Hockey sur gazon", "points": 2 },
-      { "texte": "Cricket", "points": 2 },
-      { "texte": "Ultimate", "points": 5 },
-      { "texte": "Polo", "points": 5 }
+      {
+        "texte": "Football",
+        "points": 1
+      },
+      {
+        "texte": "Basketball",
+        "points": 1
+      },
+      {
+        "texte": "Rugby",
+        "points": 1
+      },
+      {
+        "texte": "Handball",
+        "points": 1
+      },
+      {
+        "texte": "Volley-ball",
+        "points": 1
+      },
+      {
+        "texte": "Hockey sur glace",
+        "points": 2
+      },
+      {
+        "texte": "Baseball",
+        "points": 2
+      },
+      {
+        "texte": "Water-polo",
+        "points": 2
+      },
+      {
+        "texte": "Hockey sur gazon",
+        "points": 2
+      },
+      {
+        "texte": "Cricket",
+        "points": 2
+      },
+      {
+        "texte": "Ultimate",
+        "points": 5
+      },
+      {
+        "texte": "Polo",
+        "points": 5
+      }
     ],
     "bombe": "Tennis",
     "difficulte": 1
@@ -264,18 +731,54 @@
     "theme": "sport",
     "question": "Cite 9 écuries ayant remporté le championnat du monde des constructeurs de F1",
     "reponses": [
-      { "texte": "Ferrari", "points": 1 },
-      { "texte": "McLaren", "points": 1 },
-      { "texte": "Williams", "points": 1 },
-      { "texte": "Mercedes", "points": 1 },
-      { "texte": "Red Bull", "points": 1 },
-      { "texte": "Lotus", "points": 2 },
-      { "texte": "Renault", "points": 2 },
-      { "texte": "Benetton", "points": 2 },
-      { "texte": "Brabham", "points": 2 },
-      { "texte": "Tyrrell", "points": 2 },
-      { "texte": "Cooper", "points": 5 },
-      { "texte": "Matra", "points": 5 }
+      {
+        "texte": "Ferrari",
+        "points": 1
+      },
+      {
+        "texte": "McLaren",
+        "points": 1
+      },
+      {
+        "texte": "Williams",
+        "points": 1
+      },
+      {
+        "texte": "Mercedes",
+        "points": 1
+      },
+      {
+        "texte": "Red Bull",
+        "points": 1
+      },
+      {
+        "texte": "Lotus",
+        "points": 2
+      },
+      {
+        "texte": "Renault",
+        "points": 2
+      },
+      {
+        "texte": "Benetton",
+        "points": 2
+      },
+      {
+        "texte": "Brabham",
+        "points": 2
+      },
+      {
+        "texte": "Tyrrell",
+        "points": 2
+      },
+      {
+        "texte": "Cooper",
+        "points": 5
+      },
+      {
+        "texte": "Matra",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 3
@@ -284,18 +787,54 @@
     "theme": "sport",
     "question": "Cite 9 clubs ayant remporté la Ligue Europa (ou la Coupe UEFA)",
     "reponses": [
-      { "texte": "Séville", "points": 1 },
-      { "texte": "Liverpool", "points": 1 },
-      { "texte": "Manchester United", "points": 1 },
-      { "texte": "Chelsea", "points": 1 },
-      { "texte": "Inter Milan", "points": 1 },
-      { "texte": "Juventus", "points": 2 },
-      { "texte": "Ajax", "points": 2 },
-      { "texte": "Porto", "points": 2 },
-      { "texte": "Atlético Madrid", "points": 2 },
-      { "texte": "Tottenham", "points": 2 },
-      { "texte": "Parme", "points": 5 },
-      { "texte": "Galatasaray", "points": 5 }
+      {
+        "texte": "Séville",
+        "points": 1
+      },
+      {
+        "texte": "Liverpool",
+        "points": 1
+      },
+      {
+        "texte": "Manchester United",
+        "points": 1
+      },
+      {
+        "texte": "Chelsea",
+        "points": 1
+      },
+      {
+        "texte": "Inter Milan",
+        "points": 1
+      },
+      {
+        "texte": "Juventus",
+        "points": 2
+      },
+      {
+        "texte": "Ajax",
+        "points": 2
+      },
+      {
+        "texte": "Porto",
+        "points": 2
+      },
+      {
+        "texte": "Atlético Madrid",
+        "points": 2
+      },
+      {
+        "texte": "Tottenham",
+        "points": 2
+      },
+      {
+        "texte": "Parme",
+        "points": 5
+      },
+      {
+        "texte": "Galatasaray",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 3
@@ -304,18 +843,54 @@
     "theme": "sport",
     "question": "Cite 9 pays ayant remporté au moins une médaille d'or aux Jeux olympiques d'hiver",
     "reponses": [
-      { "texte": "Norvège", "points": 1 },
-      { "texte": "États-Unis", "points": 1 },
-      { "texte": "Allemagne", "points": 1 },
-      { "texte": "Canada", "points": 1 },
-      { "texte": "Autriche", "points": 1 },
-      { "texte": "France", "points": 2 },
-      { "texte": "Suède", "points": 2 },
-      { "texte": "Suisse", "points": 2 },
-      { "texte": "Pays-Bas", "points": 2 },
-      { "texte": "Italie", "points": 2 },
-      { "texte": "Finlande", "points": 5 },
-      { "texte": "Japon", "points": 5 }
+      {
+        "texte": "Norvège",
+        "points": 1
+      },
+      {
+        "texte": "États-Unis",
+        "points": 1
+      },
+      {
+        "texte": "Allemagne",
+        "points": 1
+      },
+      {
+        "texte": "Canada",
+        "points": 1
+      },
+      {
+        "texte": "Autriche",
+        "points": 1
+      },
+      {
+        "texte": "France",
+        "points": 2
+      },
+      {
+        "texte": "Suède",
+        "points": 2
+      },
+      {
+        "texte": "Suisse",
+        "points": 2
+      },
+      {
+        "texte": "Pays-Bas",
+        "points": 2
+      },
+      {
+        "texte": "Italie",
+        "points": 2
+      },
+      {
+        "texte": "Finlande",
+        "points": 5
+      },
+      {
+        "texte": "Japon",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -324,18 +899,54 @@
     "theme": "sport",
     "question": "Cite 9 franchises ayant remporté le Super Bowl",
     "reponses": [
-      { "texte": "Patriots", "points": 1 },
-      { "texte": "Cowboys", "points": 1 },
-      { "texte": "49ers", "points": 1 },
-      { "texte": "Steelers", "points": 1 },
-      { "texte": "Packers", "points": 1 },
-      { "texte": "Giants", "points": 2 },
-      { "texte": "Chiefs", "points": 2 },
-      { "texte": "Broncos", "points": 2 },
-      { "texte": "Raiders", "points": 2 },
-      { "texte": "Dolphins", "points": 2 },
-      { "texte": "Jets", "points": 5 },
-      { "texte": "Ravens", "points": 5 }
+      {
+        "texte": "Patriots",
+        "points": 1
+      },
+      {
+        "texte": "Cowboys",
+        "points": 1
+      },
+      {
+        "texte": "49ers",
+        "points": 1
+      },
+      {
+        "texte": "Steelers",
+        "points": 1
+      },
+      {
+        "texte": "Packers",
+        "points": 1
+      },
+      {
+        "texte": "Giants",
+        "points": 2
+      },
+      {
+        "texte": "Chiefs",
+        "points": 2
+      },
+      {
+        "texte": "Broncos",
+        "points": 2
+      },
+      {
+        "texte": "Raiders",
+        "points": 2
+      },
+      {
+        "texte": "Dolphins",
+        "points": 2
+      },
+      {
+        "texte": "Jets",
+        "points": 5
+      },
+      {
+        "texte": "Ravens",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 3
@@ -344,18 +955,54 @@
     "theme": "sport",
     "question": "Cite 9 joueurs ayant remporté l'US Open de tennis (messieurs)",
     "reponses": [
-      { "texte": "Federer", "points": 1 },
-      { "texte": "Nadal", "points": 1 },
-      { "texte": "Djokovic", "points": 1 },
-      { "texte": "Sampras", "points": 1 },
-      { "texte": "Agassi", "points": 1 },
-      { "texte": "McEnroe", "points": 2 },
-      { "texte": "Connors", "points": 2 },
-      { "texte": "Lendl", "points": 2 },
-      { "texte": "Becker", "points": 2 },
-      { "texte": "Murray", "points": 2 },
-      { "texte": "Edberg", "points": 5 },
-      { "texte": "Del Potro", "points": 5 }
+      {
+        "texte": "Federer",
+        "points": 1
+      },
+      {
+        "texte": "Nadal",
+        "points": 1
+      },
+      {
+        "texte": "Djokovic",
+        "points": 1
+      },
+      {
+        "texte": "Sampras",
+        "points": 1
+      },
+      {
+        "texte": "Agassi",
+        "points": 1
+      },
+      {
+        "texte": "McEnroe",
+        "points": 2
+      },
+      {
+        "texte": "Connors",
+        "points": 2
+      },
+      {
+        "texte": "Lendl",
+        "points": 2
+      },
+      {
+        "texte": "Becker",
+        "points": 2
+      },
+      {
+        "texte": "Murray",
+        "points": 2
+      },
+      {
+        "texte": "Edberg",
+        "points": 5
+      },
+      {
+        "texte": "Del Potro",
+        "points": 5
+      }
     ],
     "bombe": "Björn Borg",
     "difficulte": 2
@@ -364,18 +1011,54 @@
     "theme": "sport",
     "question": "Cite 9 champions du monde de MotoGP (ou 500 cm³)",
     "reponses": [
-      { "texte": "Rossi", "points": 1 },
-      { "texte": "Márquez", "points": 1 },
-      { "texte": "Doohan", "points": 1 },
-      { "texte": "Agostini", "points": 1 },
-      { "texte": "Lorenzo", "points": 1 },
-      { "texte": "Stoner", "points": 2 },
-      { "texte": "Hayden", "points": 2 },
-      { "texte": "Roberts", "points": 2 },
-      { "texte": "Lawson", "points": 2 },
-      { "texte": "Quartararo", "points": 2 },
-      { "texte": "Schwantz", "points": 5 },
-      { "texte": "Gardner", "points": 5 }
+      {
+        "texte": "Rossi",
+        "points": 1
+      },
+      {
+        "texte": "Márquez",
+        "points": 1
+      },
+      {
+        "texte": "Doohan",
+        "points": 1
+      },
+      {
+        "texte": "Agostini",
+        "points": 1
+      },
+      {
+        "texte": "Lorenzo",
+        "points": 1
+      },
+      {
+        "texte": "Stoner",
+        "points": 2
+      },
+      {
+        "texte": "Hayden",
+        "points": 2
+      },
+      {
+        "texte": "Roberts",
+        "points": 2
+      },
+      {
+        "texte": "Lawson",
+        "points": 2
+      },
+      {
+        "texte": "Quartararo",
+        "points": 2
+      },
+      {
+        "texte": "Schwantz",
+        "points": 5
+      },
+      {
+        "texte": "Gardner",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -384,18 +1067,54 @@
     "theme": "sport",
     "question": "Cite 9 sports de combat",
     "reponses": [
-      { "texte": "Boxe", "points": 1 },
-      { "texte": "Lutte", "points": 1 },
-      { "texte": "Judo", "points": 1 },
-      { "texte": "Karaté", "points": 1 },
-      { "texte": "Taekwondo", "points": 1 },
-      { "texte": "MMA", "points": 2 },
-      { "texte": "Kickboxing", "points": 2 },
-      { "texte": "Muay-thaï", "points": 2 },
-      { "texte": "Savate", "points": 2 },
-      { "texte": "Sumo", "points": 2 },
-      { "texte": "Sambo", "points": 5 },
-      { "texte": "Jiu-jitsu brésilien", "points": 5 }
+      {
+        "texte": "Boxe",
+        "points": 1
+      },
+      {
+        "texte": "Lutte",
+        "points": 1
+      },
+      {
+        "texte": "Judo",
+        "points": 1
+      },
+      {
+        "texte": "Karaté",
+        "points": 1
+      },
+      {
+        "texte": "Taekwondo",
+        "points": 1
+      },
+      {
+        "texte": "MMA",
+        "points": 2
+      },
+      {
+        "texte": "Kickboxing",
+        "points": 2
+      },
+      {
+        "texte": "Muay-thaï",
+        "points": 2
+      },
+      {
+        "texte": "Savate",
+        "points": 2
+      },
+      {
+        "texte": "Sumo",
+        "points": 2
+      },
+      {
+        "texte": "Sambo",
+        "points": 5
+      },
+      {
+        "texte": "Jiu-jitsu brésilien",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 1
@@ -404,18 +1123,54 @@
     "theme": "sport",
     "question": "Cite 9 joueurs ayant remporté la Coupe du monde de football",
     "reponses": [
-      { "texte": "Pelé", "points": 1 },
-      { "texte": "Maradona", "points": 1 },
-      { "texte": "Zidane", "points": 1 },
-      { "texte": "Ronaldo", "points": 1 },
-      { "texte": "Messi", "points": 1 },
-      { "texte": "Mbappé", "points": 2 },
-      { "texte": "Iniesta", "points": 2 },
-      { "texte": "Beckenbauer", "points": 2 },
-      { "texte": "Buffon", "points": 2 },
-      { "texte": "Cafu", "points": 2 },
-      { "texte": "Kempes", "points": 5 },
-      { "texte": "Garrincha", "points": 5 }
+      {
+        "texte": "Pelé",
+        "points": 1
+      },
+      {
+        "texte": "Maradona",
+        "points": 1
+      },
+      {
+        "texte": "Zidane",
+        "points": 1
+      },
+      {
+        "texte": "Ronaldo",
+        "points": 1
+      },
+      {
+        "texte": "Messi",
+        "points": 1
+      },
+      {
+        "texte": "Mbappé",
+        "points": 2
+      },
+      {
+        "texte": "Iniesta",
+        "points": 2
+      },
+      {
+        "texte": "Beckenbauer",
+        "points": 2
+      },
+      {
+        "texte": "Buffon",
+        "points": 2
+      },
+      {
+        "texte": "Cafu",
+        "points": 2
+      },
+      {
+        "texte": "Kempes",
+        "points": 5
+      },
+      {
+        "texte": "Garrincha",
+        "points": 5
+      }
     ],
     "bombe": "Neymar",
     "difficulte": 1
@@ -424,18 +1179,54 @@
     "theme": "sport",
     "question": "Cite 9 villes ayant accueilli les Jeux olympiques d'été",
     "reponses": [
-      { "texte": "Paris", "points": 1 },
-      { "texte": "Athènes", "points": 1 },
-      { "texte": "Londres", "points": 1 },
-      { "texte": "Tokyo", "points": 1 },
-      { "texte": "Sydney", "points": 1 },
-      { "texte": "Berlin", "points": 2 },
-      { "texte": "Rome", "points": 2 },
-      { "texte": "Pékin", "points": 2 },
-      { "texte": "Barcelone", "points": 2 },
-      { "texte": "Melbourne", "points": 5 },
-      { "texte": "Helsinki", "points": 5 },
-      { "texte": "Stockholm", "points": 5 }
+      {
+        "texte": "Paris",
+        "points": 1
+      },
+      {
+        "texte": "Athènes",
+        "points": 1
+      },
+      {
+        "texte": "Londres",
+        "points": 1
+      },
+      {
+        "texte": "Tokyo",
+        "points": 1
+      },
+      {
+        "texte": "Sydney",
+        "points": 1
+      },
+      {
+        "texte": "Berlin",
+        "points": 2
+      },
+      {
+        "texte": "Rome",
+        "points": 2
+      },
+      {
+        "texte": "Pékin",
+        "points": 2
+      },
+      {
+        "texte": "Barcelone",
+        "points": 2
+      },
+      {
+        "texte": "Melbourne",
+        "points": 5
+      },
+      {
+        "texte": "Helsinki",
+        "points": 5
+      },
+      {
+        "texte": "Stockholm",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -444,18 +1235,54 @@
     "theme": "sport",
     "question": "Cite 9 clubs ayant remporté le championnat de France de football",
     "reponses": [
-      { "texte": "PSG", "points": 1 },
-      { "texte": "Marseille", "points": 1 },
-      { "texte": "Lyon", "points": 1 },
-      { "texte": "Saint-Étienne", "points": 1 },
-      { "texte": "Nantes", "points": 1 },
-      { "texte": "Monaco", "points": 2 },
-      { "texte": "Bordeaux", "points": 2 },
-      { "texte": "Lille", "points": 2 },
-      { "texte": "Reims", "points": 2 },
-      { "texte": "Auxerre", "points": 2 },
-      { "texte": "Sochaux", "points": 5 },
-      { "texte": "Sète", "points": 5 }
+      {
+        "texte": "PSG",
+        "points": 1
+      },
+      {
+        "texte": "Marseille",
+        "points": 1
+      },
+      {
+        "texte": "Lyon",
+        "points": 1
+      },
+      {
+        "texte": "Saint-Étienne",
+        "points": 1
+      },
+      {
+        "texte": "Nantes",
+        "points": 1
+      },
+      {
+        "texte": "Monaco",
+        "points": 2
+      },
+      {
+        "texte": "Bordeaux",
+        "points": 2
+      },
+      {
+        "texte": "Lille",
+        "points": 2
+      },
+      {
+        "texte": "Reims",
+        "points": 2
+      },
+      {
+        "texte": "Auxerre",
+        "points": 2
+      },
+      {
+        "texte": "Sochaux",
+        "points": 5
+      },
+      {
+        "texte": "Sète",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -464,18 +1291,54 @@
     "theme": "sport",
     "question": "Cite 9 joueurs ayant été classés numéro 1 mondial au tennis",
     "reponses": [
-      { "texte": "Federer", "points": 1 },
-      { "texte": "Nadal", "points": 1 },
-      { "texte": "Djokovic", "points": 1 },
-      { "texte": "Sampras", "points": 1 },
-      { "texte": "Agassi", "points": 1 },
-      { "texte": "McEnroe", "points": 2 },
-      { "texte": "Borg", "points": 2 },
-      { "texte": "Lendl", "points": 2 },
-      { "texte": "Murray", "points": 2 },
-      { "texte": "Alcaraz", "points": 2 },
-      { "texte": "Kuerten", "points": 5 },
-      { "texte": "Muster", "points": 5 }
+      {
+        "texte": "Federer",
+        "points": 1
+      },
+      {
+        "texte": "Nadal",
+        "points": 1
+      },
+      {
+        "texte": "Djokovic",
+        "points": 1
+      },
+      {
+        "texte": "Sampras",
+        "points": 1
+      },
+      {
+        "texte": "Agassi",
+        "points": 1
+      },
+      {
+        "texte": "McEnroe",
+        "points": 2
+      },
+      {
+        "texte": "Borg",
+        "points": 2
+      },
+      {
+        "texte": "Lendl",
+        "points": 2
+      },
+      {
+        "texte": "Murray",
+        "points": 2
+      },
+      {
+        "texte": "Alcaraz",
+        "points": 2
+      },
+      {
+        "texte": "Kuerten",
+        "points": 5
+      },
+      {
+        "texte": "Muster",
+        "points": 5
+      }
     ],
     "bombe": "Boris Becker",
     "difficulte": 3
@@ -484,18 +1347,54 @@
     "theme": "sport",
     "question": "Cite 9 clubs ayant remporté le championnat de France de rugby à XV",
     "reponses": [
-      { "texte": "Toulouse", "points": 1 },
-      { "texte": "Stade Français", "points": 1 },
-      { "texte": "Perpignan", "points": 1 },
-      { "texte": "Biarritz", "points": 1 },
-      { "texte": "Castres", "points": 1 },
-      { "texte": "Clermont", "points": 2 },
-      { "texte": "Racing 92", "points": 2 },
-      { "texte": "Montpellier", "points": 2 },
-      { "texte": "Pau", "points": 2 },
-      { "texte": "Agen", "points": 2 },
-      { "texte": "Béziers", "points": 5 },
-      { "texte": "Lourdes", "points": 5 }
+      {
+        "texte": "Toulouse",
+        "points": 1
+      },
+      {
+        "texte": "Stade Français",
+        "points": 1
+      },
+      {
+        "texte": "Perpignan",
+        "points": 1
+      },
+      {
+        "texte": "Biarritz",
+        "points": 1
+      },
+      {
+        "texte": "Castres",
+        "points": 1
+      },
+      {
+        "texte": "Clermont",
+        "points": 2
+      },
+      {
+        "texte": "Racing 92",
+        "points": 2
+      },
+      {
+        "texte": "Montpellier",
+        "points": 2
+      },
+      {
+        "texte": "Pau",
+        "points": 2
+      },
+      {
+        "texte": "Agen",
+        "points": 2
+      },
+      {
+        "texte": "Béziers",
+        "points": 5
+      },
+      {
+        "texte": "Lourdes",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 3
@@ -504,18 +1403,54 @@
     "theme": "sport",
     "question": "Cite 9 épreuves d'athlétisme",
     "reponses": [
-      { "texte": "100 mètres", "points": 1 },
-      { "texte": "Marathon", "points": 1 },
-      { "texte": "Saut en hauteur", "points": 1 },
-      { "texte": "Saut à la perche", "points": 1 },
-      { "texte": "Saut en longueur", "points": 1 },
-      { "texte": "200 mètres", "points": 2 },
-      { "texte": "400 mètres", "points": 2 },
-      { "texte": "110 mètres haies", "points": 2 },
-      { "texte": "Lancer du javelot", "points": 2 },
-      { "texte": "Lancer du disque", "points": 2 },
-      { "texte": "Lancer du marteau", "points": 5 },
-      { "texte": "3 000 mètres steeple", "points": 5 }
+      {
+        "texte": "100 mètres",
+        "points": 1
+      },
+      {
+        "texte": "Marathon",
+        "points": 1
+      },
+      {
+        "texte": "Saut en hauteur",
+        "points": 1
+      },
+      {
+        "texte": "Saut à la perche",
+        "points": 1
+      },
+      {
+        "texte": "Saut en longueur",
+        "points": 1
+      },
+      {
+        "texte": "200 mètres",
+        "points": 2
+      },
+      {
+        "texte": "400 mètres",
+        "points": 2
+      },
+      {
+        "texte": "110 mètres haies",
+        "points": 2
+      },
+      {
+        "texte": "Lancer du javelot",
+        "points": 2
+      },
+      {
+        "texte": "Lancer du disque",
+        "points": 2
+      },
+      {
+        "texte": "Lancer du marteau",
+        "points": 5
+      },
+      {
+        "texte": "3 000 mètres steeple",
+        "points": 5
+      }
     ],
     "bombe": "Natation",
     "difficulte": 1
@@ -524,18 +1459,54 @@
     "theme": "sport",
     "question": "Cite 9 clubs de basket-ball ayant remporté l'Euroligue (ou la Coupe des clubs champions)",
     "reponses": [
-      { "texte": "Real Madrid", "points": 1 },
-      { "texte": "Maccabi Tel-Aviv", "points": 1 },
-      { "texte": "CSKA Moscou", "points": 1 },
-      { "texte": "Panathinaïkos", "points": 1 },
-      { "texte": "Barcelone", "points": 1 },
-      { "texte": "Olympiakos", "points": 2 },
-      { "texte": "Olimpia Milan", "points": 2 },
-      { "texte": "Fenerbahçe", "points": 2 },
-      { "texte": "Anadolu Efes", "points": 2 },
-      { "texte": "Žalgiris Kaunas", "points": 2 },
-      { "texte": "Virtus Bologne", "points": 5 },
-      { "texte": "Limoges", "points": 5 }
+      {
+        "texte": "Real Madrid",
+        "points": 1
+      },
+      {
+        "texte": "Maccabi Tel-Aviv",
+        "points": 1
+      },
+      {
+        "texte": "CSKA Moscou",
+        "points": 1
+      },
+      {
+        "texte": "Panathinaïkos",
+        "points": 1
+      },
+      {
+        "texte": "Barcelone",
+        "points": 1
+      },
+      {
+        "texte": "Olympiakos",
+        "points": 2
+      },
+      {
+        "texte": "Olimpia Milan",
+        "points": 2
+      },
+      {
+        "texte": "Fenerbahçe",
+        "points": 2
+      },
+      {
+        "texte": "Anadolu Efes",
+        "points": 2
+      },
+      {
+        "texte": "Žalgiris Kaunas",
+        "points": 2
+      },
+      {
+        "texte": "Virtus Bologne",
+        "points": 5
+      },
+      {
+        "texte": "Limoges",
+        "points": 5
+      }
     ],
     "bombe": "Lakers",
     "difficulte": 3
@@ -544,18 +1515,54 @@
     "theme": "sport",
     "question": "Cite 9 villes ayant accueilli les Jeux olympiques d'hiver",
     "reponses": [
-      { "texte": "Chamonix", "points": 1 },
-      { "texte": "Albertville", "points": 1 },
-      { "texte": "Grenoble", "points": 1 },
-      { "texte": "Sotchi", "points": 1 },
-      { "texte": "Vancouver", "points": 1 },
-      { "texte": "Saint-Moritz", "points": 2 },
-      { "texte": "Lake Placid", "points": 2 },
-      { "texte": "Sapporo", "points": 2 },
-      { "texte": "Nagano", "points": 2 },
-      { "texte": "Garmisch-Partenkirchen", "points": 5 },
-      { "texte": "Squaw Valley", "points": 5 },
-      { "texte": "Cortina d'Ampezzo", "points": 5 }
+      {
+        "texte": "Chamonix",
+        "points": 1
+      },
+      {
+        "texte": "Albertville",
+        "points": 1
+      },
+      {
+        "texte": "Grenoble",
+        "points": 1
+      },
+      {
+        "texte": "Sotchi",
+        "points": 1
+      },
+      {
+        "texte": "Vancouver",
+        "points": 1
+      },
+      {
+        "texte": "Saint-Moritz",
+        "points": 2
+      },
+      {
+        "texte": "Lake Placid",
+        "points": 2
+      },
+      {
+        "texte": "Sapporo",
+        "points": 2
+      },
+      {
+        "texte": "Nagano",
+        "points": 2
+      },
+      {
+        "texte": "Garmisch-Partenkirchen",
+        "points": 5
+      },
+      {
+        "texte": "Squaw Valley",
+        "points": 5
+      },
+      {
+        "texte": "Cortina d'Ampezzo",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -564,18 +1571,54 @@
     "theme": "sport",
     "question": "Cite 9 sportifs français champions olympiques",
     "reponses": [
-      { "texte": "Teddy Riner", "points": 1 },
-      { "texte": "Marie-José Pérec", "points": 1 },
-      { "texte": "Laure Manaudou", "points": 1 },
-      { "texte": "Martin Fourcade", "points": 1 },
-      { "texte": "David Douillet", "points": 1 },
-      { "texte": "Renaud Lavillenie", "points": 2 },
-      { "texte": "Tony Estanguet", "points": 2 },
-      { "texte": "Florent Manaudou", "points": 2 },
-      { "texte": "Clarisse Agbegnenou", "points": 2 },
-      { "texte": "Alain Bernard", "points": 2 },
-      { "texte": "Guy Drut", "points": 5 },
-      { "texte": "Jean-Claude Killy", "points": 5 }
+      {
+        "texte": "Teddy Riner",
+        "points": 1
+      },
+      {
+        "texte": "Marie-José Pérec",
+        "points": 1
+      },
+      {
+        "texte": "Laure Manaudou",
+        "points": 1
+      },
+      {
+        "texte": "Martin Fourcade",
+        "points": 1
+      },
+      {
+        "texte": "David Douillet",
+        "points": 1
+      },
+      {
+        "texte": "Renaud Lavillenie",
+        "points": 2
+      },
+      {
+        "texte": "Tony Estanguet",
+        "points": 2
+      },
+      {
+        "texte": "Florent Manaudou",
+        "points": 2
+      },
+      {
+        "texte": "Clarisse Agbegnenou",
+        "points": 2
+      },
+      {
+        "texte": "Alain Bernard",
+        "points": 2
+      },
+      {
+        "texte": "Guy Drut",
+        "points": 5
+      },
+      {
+        "texte": "Jean-Claude Killy",
+        "points": 5
+      }
     ],
     "bombe": "Zinédine Zidane",
     "difficulte": 1
@@ -584,18 +1627,54 @@
     "theme": "sport",
     "question": "Cite 9 pays ayant remporté la Coupe d'Afrique des nations",
     "reponses": [
-      { "texte": "Égypte", "points": 1 },
-      { "texte": "Cameroun", "points": 1 },
-      { "texte": "Côte d'Ivoire", "points": 1 },
-      { "texte": "Sénégal", "points": 1 },
-      { "texte": "Algérie", "points": 1 },
-      { "texte": "Ghana", "points": 2 },
-      { "texte": "Nigeria", "points": 2 },
-      { "texte": "Tunisie", "points": 2 },
-      { "texte": "Maroc", "points": 2 },
-      { "texte": "Afrique du Sud", "points": 2 },
-      { "texte": "Zambie", "points": 5 },
-      { "texte": "Éthiopie", "points": 5 }
+      {
+        "texte": "Égypte",
+        "points": 1
+      },
+      {
+        "texte": "Cameroun",
+        "points": 1
+      },
+      {
+        "texte": "Côte d'Ivoire",
+        "points": 1
+      },
+      {
+        "texte": "Sénégal",
+        "points": 1
+      },
+      {
+        "texte": "Algérie",
+        "points": 1
+      },
+      {
+        "texte": "Ghana",
+        "points": 2
+      },
+      {
+        "texte": "Nigeria",
+        "points": 2
+      },
+      {
+        "texte": "Tunisie",
+        "points": 2
+      },
+      {
+        "texte": "Maroc",
+        "points": 2
+      },
+      {
+        "texte": "Afrique du Sud",
+        "points": 2
+      },
+      {
+        "texte": "Zambie",
+        "points": 5
+      },
+      {
+        "texte": "Éthiopie",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -604,18 +1683,54 @@
     "theme": "sport",
     "question": "Cite 9 stades de football européens",
     "reponses": [
-      { "texte": "Camp Nou", "points": 1 },
-      { "texte": "Santiago Bernabéu", "points": 1 },
-      { "texte": "Old Trafford", "points": 1 },
-      { "texte": "Anfield", "points": 1 },
-      { "texte": "Wembley", "points": 1 },
-      { "texte": "San Siro", "points": 2 },
-      { "texte": "Allianz Arena", "points": 2 },
-      { "texte": "Parc des Princes", "points": 2 },
-      { "texte": "Stade Vélodrome", "points": 2 },
-      { "texte": "Signal Iduna Park", "points": 2 },
-      { "texte": "Mestalla", "points": 5 },
-      { "texte": "Ibrox", "points": 5 }
+      {
+        "texte": "Camp Nou",
+        "points": 1
+      },
+      {
+        "texte": "Santiago Bernabéu",
+        "points": 1
+      },
+      {
+        "texte": "Old Trafford",
+        "points": 1
+      },
+      {
+        "texte": "Anfield",
+        "points": 1
+      },
+      {
+        "texte": "Wembley",
+        "points": 1
+      },
+      {
+        "texte": "San Siro",
+        "points": 2
+      },
+      {
+        "texte": "Allianz Arena",
+        "points": 2
+      },
+      {
+        "texte": "Parc des Princes",
+        "points": 2
+      },
+      {
+        "texte": "Stade Vélodrome",
+        "points": 2
+      },
+      {
+        "texte": "Signal Iduna Park",
+        "points": 2
+      },
+      {
+        "texte": "Mestalla",
+        "points": 5
+      },
+      {
+        "texte": "Ibrox",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 1
@@ -624,18 +1739,54 @@
     "theme": "sport",
     "question": "Cite 9 équipes de la Ligue majeure de baseball (MLB)",
     "reponses": [
-      { "texte": "Yankees", "points": 1 },
-      { "texte": "Red Sox", "points": 1 },
-      { "texte": "Dodgers", "points": 1 },
-      { "texte": "Cubs", "points": 1 },
-      { "texte": "Mets", "points": 1 },
-      { "texte": "Giants", "points": 2 },
-      { "texte": "Cardinals", "points": 2 },
-      { "texte": "Braves", "points": 2 },
-      { "texte": "Astros", "points": 2 },
-      { "texte": "Athletics", "points": 2 },
-      { "texte": "Mariners", "points": 5 },
-      { "texte": "Padres", "points": 5 }
+      {
+        "texte": "Yankees",
+        "points": 1
+      },
+      {
+        "texte": "Red Sox",
+        "points": 1
+      },
+      {
+        "texte": "Dodgers",
+        "points": 1
+      },
+      {
+        "texte": "Cubs",
+        "points": 1
+      },
+      {
+        "texte": "Mets",
+        "points": 1
+      },
+      {
+        "texte": "Giants",
+        "points": 2
+      },
+      {
+        "texte": "Cardinals",
+        "points": 2
+      },
+      {
+        "texte": "Braves",
+        "points": 2
+      },
+      {
+        "texte": "Astros",
+        "points": 2
+      },
+      {
+        "texte": "Athletics",
+        "points": 2
+      },
+      {
+        "texte": "Mariners",
+        "points": 5
+      },
+      {
+        "texte": "Padres",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -644,18 +1795,54 @@
     "theme": "sport",
     "question": "Cite 9 pays ayant atteint la finale de la Coupe du monde de football",
     "reponses": [
-      { "texte": "Brésil", "points": 1 },
-      { "texte": "Allemagne", "points": 1 },
-      { "texte": "Italie", "points": 1 },
-      { "texte": "Argentine", "points": 1 },
-      { "texte": "France", "points": 1 },
-      { "texte": "Angleterre", "points": 2 },
-      { "texte": "Espagne", "points": 2 },
-      { "texte": "Pays-Bas", "points": 2 },
-      { "texte": "Croatie", "points": 2 },
-      { "texte": "Uruguay", "points": 2 },
-      { "texte": "Hongrie", "points": 5 },
-      { "texte": "Suède", "points": 5 }
+      {
+        "texte": "Brésil",
+        "points": 1
+      },
+      {
+        "texte": "Allemagne",
+        "points": 1
+      },
+      {
+        "texte": "Italie",
+        "points": 1
+      },
+      {
+        "texte": "Argentine",
+        "points": 1
+      },
+      {
+        "texte": "France",
+        "points": 1
+      },
+      {
+        "texte": "Angleterre",
+        "points": 2
+      },
+      {
+        "texte": "Espagne",
+        "points": 2
+      },
+      {
+        "texte": "Pays-Bas",
+        "points": 2
+      },
+      {
+        "texte": "Croatie",
+        "points": 2
+      },
+      {
+        "texte": "Uruguay",
+        "points": 2
+      },
+      {
+        "texte": "Hongrie",
+        "points": 5
+      },
+      {
+        "texte": "Suède",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -664,18 +1851,54 @@
     "theme": "sport",
     "question": "Cite 9 golfeurs vainqueurs d'un tournoi du Grand Chelem",
     "reponses": [
-      { "texte": "Tiger Woods", "points": 1 },
-      { "texte": "Jack Nicklaus", "points": 1 },
-      { "texte": "Arnold Palmer", "points": 1 },
-      { "texte": "Phil Mickelson", "points": 1 },
-      { "texte": "Rory McIlroy", "points": 1 },
-      { "texte": "Gary Player", "points": 2 },
-      { "texte": "Tom Watson", "points": 2 },
-      { "texte": "Seve Ballesteros", "points": 2 },
-      { "texte": "Nick Faldo", "points": 2 },
-      { "texte": "Dustin Johnson", "points": 2 },
-      { "texte": "Bobby Jones", "points": 5 },
-      { "texte": "Greg Norman", "points": 5 }
+      {
+        "texte": "Tiger Woods",
+        "points": 1
+      },
+      {
+        "texte": "Jack Nicklaus",
+        "points": 1
+      },
+      {
+        "texte": "Arnold Palmer",
+        "points": 1
+      },
+      {
+        "texte": "Phil Mickelson",
+        "points": 1
+      },
+      {
+        "texte": "Rory McIlroy",
+        "points": 1
+      },
+      {
+        "texte": "Gary Player",
+        "points": 2
+      },
+      {
+        "texte": "Tom Watson",
+        "points": 2
+      },
+      {
+        "texte": "Seve Ballesteros",
+        "points": 2
+      },
+      {
+        "texte": "Nick Faldo",
+        "points": 2
+      },
+      {
+        "texte": "Dustin Johnson",
+        "points": 2
+      },
+      {
+        "texte": "Bobby Jones",
+        "points": 5
+      },
+      {
+        "texte": "Greg Norman",
+        "points": 5
+      }
     ],
     "bombe": "Michael Jordan",
     "difficulte": 2
@@ -684,18 +1907,54 @@
     "theme": "sport",
     "question": "Cite 9 handballeurs français célèbres",
     "reponses": [
-      { "texte": "Nikola Karabatic", "points": 1 },
-      { "texte": "Thierry Omeyer", "points": 1 },
-      { "texte": "Luc Abalo", "points": 1 },
-      { "texte": "Michaël Guigou", "points": 1 },
-      { "texte": "Daniel Narcisse", "points": 1 },
-      { "texte": "Cédric Sorhaindo", "points": 2 },
-      { "texte": "Valentin Porte", "points": 2 },
-      { "texte": "Dika Mem", "points": 2 },
-      { "texte": "Nedim Remili", "points": 2 },
-      { "texte": "Luka Karabatic", "points": 2 },
-      { "texte": "Bertrand Gille", "points": 5 },
-      { "texte": "Jackson Richardson", "points": 5 }
+      {
+        "texte": "Nikola Karabatic",
+        "points": 1
+      },
+      {
+        "texte": "Thierry Omeyer",
+        "points": 1
+      },
+      {
+        "texte": "Luc Abalo",
+        "points": 1
+      },
+      {
+        "texte": "Michaël Guigou",
+        "points": 1
+      },
+      {
+        "texte": "Daniel Narcisse",
+        "points": 1
+      },
+      {
+        "texte": "Cédric Sorhaindo",
+        "points": 2
+      },
+      {
+        "texte": "Valentin Porte",
+        "points": 2
+      },
+      {
+        "texte": "Dika Mem",
+        "points": 2
+      },
+      {
+        "texte": "Nedim Remili",
+        "points": 2
+      },
+      {
+        "texte": "Luka Karabatic",
+        "points": 2
+      },
+      {
+        "texte": "Bertrand Gille",
+        "points": 5
+      },
+      {
+        "texte": "Jackson Richardson",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 1
@@ -704,18 +1963,54 @@
     "theme": "sport",
     "question": "Cite 9 courses cyclistes d'un jour (classiques)",
     "reponses": [
-      { "texte": "Paris-Roubaix", "points": 1 },
-      { "texte": "Milan-San Remo", "points": 1 },
-      { "texte": "Tour des Flandres", "points": 1 },
-      { "texte": "Liège-Bastogne-Liège", "points": 1 },
-      { "texte": "Tour de Lombardie", "points": 1 },
-      { "texte": "Amstel Gold Race", "points": 2 },
-      { "texte": "Flèche wallonne", "points": 2 },
-      { "texte": "Gand-Wevelgem", "points": 2 },
-      { "texte": "Paris-Tours", "points": 2 },
-      { "texte": "Strade Bianche", "points": 2 },
-      { "texte": "Tour de San Sebastián", "points": 5 },
-      { "texte": "Bretagne Classic", "points": 5 }
+      {
+        "texte": "Paris-Roubaix",
+        "points": 1
+      },
+      {
+        "texte": "Milan-San Remo",
+        "points": 1
+      },
+      {
+        "texte": "Tour des Flandres",
+        "points": 1
+      },
+      {
+        "texte": "Liège-Bastogne-Liège",
+        "points": 1
+      },
+      {
+        "texte": "Tour de Lombardie",
+        "points": 1
+      },
+      {
+        "texte": "Amstel Gold Race",
+        "points": 2
+      },
+      {
+        "texte": "Flèche wallonne",
+        "points": 2
+      },
+      {
+        "texte": "Gand-Wevelgem",
+        "points": 2
+      },
+      {
+        "texte": "Paris-Tours",
+        "points": 2
+      },
+      {
+        "texte": "Strade Bianche",
+        "points": 2
+      },
+      {
+        "texte": "Tour de San Sebastián",
+        "points": 5
+      },
+      {
+        "texte": "Bretagne Classic",
+        "points": 5
+      }
     ],
     "bombe": "Tour de France",
     "difficulte": 3
@@ -724,18 +2019,54 @@
     "theme": "sport",
     "question": "Cite 9 champions du monde de boxe",
     "reponses": [
-      { "texte": "Mohamed Ali", "points": 1 },
-      { "texte": "Mike Tyson", "points": 1 },
-      { "texte": "Floyd Mayweather", "points": 1 },
-      { "texte": "Manny Pacquiao", "points": 1 },
-      { "texte": "George Foreman", "points": 1 },
-      { "texte": "Joe Frazier", "points": 2 },
-      { "texte": "Sugar Ray Leonard", "points": 2 },
-      { "texte": "Roberto Durán", "points": 2 },
-      { "texte": "Evander Holyfield", "points": 2 },
-      { "texte": "Lennox Lewis", "points": 2 },
-      { "texte": "Marvin Hagler", "points": 5 },
-      { "texte": "Thomas Hearns", "points": 5 }
+      {
+        "texte": "Mohamed Ali",
+        "points": 1
+      },
+      {
+        "texte": "Mike Tyson",
+        "points": 1
+      },
+      {
+        "texte": "Floyd Mayweather",
+        "points": 1
+      },
+      {
+        "texte": "Manny Pacquiao",
+        "points": 1
+      },
+      {
+        "texte": "George Foreman",
+        "points": 1
+      },
+      {
+        "texte": "Joe Frazier",
+        "points": 2
+      },
+      {
+        "texte": "Sugar Ray Leonard",
+        "points": 2
+      },
+      {
+        "texte": "Roberto Durán",
+        "points": 2
+      },
+      {
+        "texte": "Evander Holyfield",
+        "points": 2
+      },
+      {
+        "texte": "Lennox Lewis",
+        "points": 2
+      },
+      {
+        "texte": "Marvin Hagler",
+        "points": 5
+      },
+      {
+        "texte": "Thomas Hearns",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 1
@@ -744,18 +2075,54 @@
     "theme": "sport",
     "question": "Cite 9 disciplines équestres",
     "reponses": [
-      { "texte": "Saut d'obstacles", "points": 1 },
-      { "texte": "Dressage", "points": 1 },
-      { "texte": "Concours complet", "points": 1 },
-      { "texte": "Polo", "points": 1 },
-      { "texte": "Attelage", "points": 1 },
-      { "texte": "Endurance", "points": 2 },
-      { "texte": "Voltige", "points": 2 },
-      { "texte": "Horse-ball", "points": 2 },
-      { "texte": "Reining", "points": 2 },
-      { "texte": "Working equitation", "points": 2 },
-      { "texte": "TREC", "points": 5 },
-      { "texte": "Doma vaquera", "points": 5 }
+      {
+        "texte": "Saut d'obstacles",
+        "points": 1
+      },
+      {
+        "texte": "Dressage",
+        "points": 1
+      },
+      {
+        "texte": "Concours complet",
+        "points": 1
+      },
+      {
+        "texte": "Polo",
+        "points": 1
+      },
+      {
+        "texte": "Attelage",
+        "points": 1
+      },
+      {
+        "texte": "Endurance",
+        "points": 2
+      },
+      {
+        "texte": "Voltige",
+        "points": 2
+      },
+      {
+        "texte": "Horse-ball",
+        "points": 2
+      },
+      {
+        "texte": "Reining",
+        "points": 2
+      },
+      {
+        "texte": "Working equitation",
+        "points": 2
+      },
+      {
+        "texte": "TREC",
+        "points": 5
+      },
+      {
+        "texte": "Doma vaquera",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 3
@@ -764,18 +2131,54 @@
     "theme": "sport",
     "question": "Cite 9 nageurs français célèbres",
     "reponses": [
-      { "texte": "Laure Manaudou", "points": 1 },
-      { "texte": "Florent Manaudou", "points": 1 },
-      { "texte": "Alain Bernard", "points": 1 },
-      { "texte": "Léon Marchand", "points": 1 },
-      { "texte": "Camille Lacourt", "points": 1 },
-      { "texte": "Yannick Agnel", "points": 2 },
-      { "texte": "Camille Muffat", "points": 2 },
-      { "texte": "Frédérick Bousquet", "points": 2 },
-      { "texte": "Amaury Leveaux", "points": 2 },
-      { "texte": "Marie Wattel", "points": 2 },
-      { "texte": "Jérémy Stravius", "points": 5 },
-      { "texte": "Charlotte Bonnet", "points": 5 }
+      {
+        "texte": "Laure Manaudou",
+        "points": 1
+      },
+      {
+        "texte": "Florent Manaudou",
+        "points": 1
+      },
+      {
+        "texte": "Alain Bernard",
+        "points": 1
+      },
+      {
+        "texte": "Léon Marchand",
+        "points": 1
+      },
+      {
+        "texte": "Camille Lacourt",
+        "points": 1
+      },
+      {
+        "texte": "Yannick Agnel",
+        "points": 2
+      },
+      {
+        "texte": "Camille Muffat",
+        "points": 2
+      },
+      {
+        "texte": "Frédérick Bousquet",
+        "points": 2
+      },
+      {
+        "texte": "Amaury Leveaux",
+        "points": 2
+      },
+      {
+        "texte": "Marie Wattel",
+        "points": 2
+      },
+      {
+        "texte": "Jérémy Stravius",
+        "points": 5
+      },
+      {
+        "texte": "Charlotte Bonnet",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -784,20 +2187,1736 @@
     "theme": "sport",
     "question": "Cite 9 nations ayant remporté le tournoi olympique de football masculin",
     "reponses": [
-      { "texte": "France", "points": 1 },
-      { "texte": "Brésil", "points": 1 },
-      { "texte": "Argentine", "points": 1 },
-      { "texte": "Espagne", "points": 1 },
-      { "texte": "Italie", "points": 1 },
-      { "texte": "Uruguay", "points": 2 },
-      { "texte": "Hongrie", "points": 2 },
-      { "texte": "Allemagne de l'Est", "points": 2 },
-      { "texte": "Yougoslavie", "points": 2 },
-      { "texte": "Mexique", "points": 2 },
-      { "texte": "Nigéria", "points": 5 },
-      { "texte": "Cameroun", "points": 5 }
+      {
+        "texte": "France",
+        "points": 1
+      },
+      {
+        "texte": "Brésil",
+        "points": 1
+      },
+      {
+        "texte": "Argentine",
+        "points": 1
+      },
+      {
+        "texte": "Espagne",
+        "points": 1
+      },
+      {
+        "texte": "Italie",
+        "points": 1
+      },
+      {
+        "texte": "Uruguay",
+        "points": 2
+      },
+      {
+        "texte": "Hongrie",
+        "points": 2
+      },
+      {
+        "texte": "Allemagne de l'Est",
+        "points": 2
+      },
+      {
+        "texte": "Yougoslavie",
+        "points": 2
+      },
+      {
+        "texte": "Mexique",
+        "points": 2
+      },
+      {
+        "texte": "Nigéria",
+        "points": 5
+      },
+      {
+        "texte": "Cameroun",
+        "points": 5
+      }
     ],
     "bombe": "Pays-Bas",
     "difficulte": 3
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 joueurs ayant porté le maillot du PSG",
+    "reponses": [
+      {
+        "texte": "Zlatan Ibrahimović",
+        "points": 1
+      },
+      {
+        "texte": "Kylian Mbappé",
+        "points": 1
+      },
+      {
+        "texte": "Neymar",
+        "points": 1
+      },
+      {
+        "texte": "Lionel Messi",
+        "points": 1
+      },
+      {
+        "texte": "Marco Verratti",
+        "points": 1
+      },
+      {
+        "texte": "Ronaldinho",
+        "points": 2
+      },
+      {
+        "texte": "Edinson Cavani",
+        "points": 2
+      },
+      {
+        "texte": "Raí",
+        "points": 2
+      },
+      {
+        "texte": "Thiago Silva",
+        "points": 2
+      },
+      {
+        "texte": "Pauleta",
+        "points": 2
+      },
+      {
+        "texte": "David Beckham",
+        "points": 5
+      },
+      {
+        "texte": "George Weah",
+        "points": 5
+      }
+    ],
+    "bombe": "Cristiano Ronaldo",
+    "difficulte": 1
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 cyclistes français célèbres",
+    "reponses": [
+      {
+        "texte": "Bernard Hinault",
+        "points": 1
+      },
+      {
+        "texte": "Jacques Anquetil",
+        "points": 1
+      },
+      {
+        "texte": "Raymond Poulidor",
+        "points": 1
+      },
+      {
+        "texte": "Julian Alaphilippe",
+        "points": 1
+      },
+      {
+        "texte": "Thibaut Pinot",
+        "points": 1
+      },
+      {
+        "texte": "Laurent Fignon",
+        "points": 2
+      },
+      {
+        "texte": "Louison Bobet",
+        "points": 2
+      },
+      {
+        "texte": "Laurent Jalabert",
+        "points": 2
+      },
+      {
+        "texte": "Richard Virenque",
+        "points": 2
+      },
+      {
+        "texte": "Romain Bardet",
+        "points": 2
+      },
+      {
+        "texte": "Bernard Thévenet",
+        "points": 5
+      },
+      {
+        "texte": "Charly Mottet",
+        "points": 5
+      }
+    ],
+    "bombe": "Eddy Merckx",
+    "difficulte": 1
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 joueurs de l'équipe de France championne du monde 2018",
+    "reponses": [
+      {
+        "texte": "Hugo Lloris",
+        "points": 1
+      },
+      {
+        "texte": "Kylian Mbappé",
+        "points": 1
+      },
+      {
+        "texte": "Antoine Griezmann",
+        "points": 1
+      },
+      {
+        "texte": "Paul Pogba",
+        "points": 1
+      },
+      {
+        "texte": "N'Golo Kanté",
+        "points": 1
+      },
+      {
+        "texte": "Raphaël Varane",
+        "points": 2
+      },
+      {
+        "texte": "Olivier Giroud",
+        "points": 2
+      },
+      {
+        "texte": "Blaise Matuidi",
+        "points": 2
+      },
+      {
+        "texte": "Benjamin Pavard",
+        "points": 2
+      },
+      {
+        "texte": "Lucas Hernandez",
+        "points": 2
+      },
+      {
+        "texte": "Samuel Umtiti",
+        "points": 5
+      },
+      {
+        "texte": "Steven Nzonzi",
+        "points": 5
+      }
+    ],
+    "bombe": "Karim Benzema",
+    "difficulte": 1
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 joueurs passés par le Stade Rennais",
+    "reponses": [
+      {
+        "texte": "Ousmane Dembélé",
+        "points": 1
+      },
+      {
+        "texte": "Eduardo Camavinga",
+        "points": 1
+      },
+      {
+        "texte": "Petr Čech",
+        "points": 1
+      },
+      {
+        "texte": "Yoann Gourcuff",
+        "points": 1
+      },
+      {
+        "texte": "Yann M'Vila",
+        "points": 1
+      },
+      {
+        "texte": "Sylvain Wiltord",
+        "points": 2
+      },
+      {
+        "texte": "Jimmy Briand",
+        "points": 2
+      },
+      {
+        "texte": "Mickaël Silvestre",
+        "points": 2
+      },
+      {
+        "texte": "Benoît Costil",
+        "points": 2
+      },
+      {
+        "texte": "Romain Danzé",
+        "points": 2
+      },
+      {
+        "texte": "Sylvain Marveaux",
+        "points": 5
+      },
+      {
+        "texte": "Nicolas Douchez",
+        "points": 5
+      }
+    ],
+    "bombe": "Hugo Lloris",
+    "difficulte": 2
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 entraîneurs ayant dirigé le Stade Rennais",
+    "reponses": [
+      {
+        "texte": "Julien Stéphan",
+        "points": 1
+      },
+      {
+        "texte": "Frédéric Antonetti",
+        "points": 1
+      },
+      {
+        "texte": "Christian Gourcuff",
+        "points": 1
+      },
+      {
+        "texte": "Philippe Montanier",
+        "points": 1
+      },
+      {
+        "texte": "Bruno Génésio",
+        "points": 1
+      },
+      {
+        "texte": "Paul Le Guen",
+        "points": 2
+      },
+      {
+        "texte": "Sabri Lamouchi",
+        "points": 2
+      },
+      {
+        "texte": "Guy Lacombe",
+        "points": 2
+      },
+      {
+        "texte": "László Bölöni",
+        "points": 2
+      },
+      {
+        "texte": "Rolland Courbis",
+        "points": 2
+      },
+      {
+        "texte": "Jorge Sampaoli",
+        "points": 5
+      },
+      {
+        "texte": "Jean Prouff",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 joueurs de l'équipe de France de rugby à XV",
+    "reponses": [
+      {
+        "texte": "Antoine Dupont",
+        "points": 1
+      },
+      {
+        "texte": "Romain Ntamack",
+        "points": 1
+      },
+      {
+        "texte": "Damian Penaud",
+        "points": 1
+      },
+      {
+        "texte": "Gaël Fickou",
+        "points": 1
+      },
+      {
+        "texte": "Jonathan Danty",
+        "points": 1
+      },
+      {
+        "texte": "Grégory Alldritt",
+        "points": 2
+      },
+      {
+        "texte": "Charles Ollivon",
+        "points": 2
+      },
+      {
+        "texte": "Matthieu Jalibert",
+        "points": 2
+      },
+      {
+        "texte": "Uini Atonio",
+        "points": 2
+      },
+      {
+        "texte": "Cameron Woki",
+        "points": 2
+      },
+      {
+        "texte": "Gabin Villière",
+        "points": 5
+      },
+      {
+        "texte": "Yoram Moefana",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 joueurs français ayant évolué en NBA",
+    "reponses": [
+      {
+        "texte": "Tony Parker",
+        "points": 1
+      },
+      {
+        "texte": "Rudy Gobert",
+        "points": 1
+      },
+      {
+        "texte": "Victor Wembanyama",
+        "points": 1
+      },
+      {
+        "texte": "Evan Fournier",
+        "points": 1
+      },
+      {
+        "texte": "Nicolas Batum",
+        "points": 1
+      },
+      {
+        "texte": "Boris Diaw",
+        "points": 2
+      },
+      {
+        "texte": "Joakim Noah",
+        "points": 2
+      },
+      {
+        "texte": "Mickaël Piétrus",
+        "points": 2
+      },
+      {
+        "texte": "Ronny Turiaf",
+        "points": 2
+      },
+      {
+        "texte": "Ian Mahinmi",
+        "points": 2
+      },
+      {
+        "texte": "Frank Ntilikina",
+        "points": 5
+      },
+      {
+        "texte": "Johan Petro",
+        "points": 5
+      }
+    ],
+    "bombe": "Thomas Heurtel",
+    "difficulte": 1
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 vainqueurs de l'Open d'Australie (simple messieurs)",
+    "reponses": [
+      {
+        "texte": "Novak Djokovic",
+        "points": 1
+      },
+      {
+        "texte": "Roger Federer",
+        "points": 1
+      },
+      {
+        "texte": "Rafael Nadal",
+        "points": 1
+      },
+      {
+        "texte": "Andre Agassi",
+        "points": 1
+      },
+      {
+        "texte": "Pete Sampras",
+        "points": 1
+      },
+      {
+        "texte": "Andy Murray",
+        "points": 2
+      },
+      {
+        "texte": "Mats Wilander",
+        "points": 2
+      },
+      {
+        "texte": "Ivan Lendl",
+        "points": 2
+      },
+      {
+        "texte": "Boris Becker",
+        "points": 2
+      },
+      {
+        "texte": "Stefan Edberg",
+        "points": 2
+      },
+      {
+        "texte": "Marat Safin",
+        "points": 5
+      },
+      {
+        "texte": "Thomas Johansson",
+        "points": 5
+      }
+    ],
+    "bombe": "Juan Martín del Potro",
+    "difficulte": 2
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 joueuses ayant remporté Roland-Garros (simple dames)",
+    "reponses": [
+      {
+        "texte": "Chris Evert",
+        "points": 1
+      },
+      {
+        "texte": "Steffi Graf",
+        "points": 1
+      },
+      {
+        "texte": "Justine Henin",
+        "points": 1
+      },
+      {
+        "texte": "Monica Seles",
+        "points": 1
+      },
+      {
+        "texte": "Serena Williams",
+        "points": 1
+      },
+      {
+        "texte": "Arantxa Sánchez Vicario",
+        "points": 2
+      },
+      {
+        "texte": "Martina Navratilova",
+        "points": 2
+      },
+      {
+        "texte": "Iga Świątek",
+        "points": 2
+      },
+      {
+        "texte": "Maria Sharapova",
+        "points": 2
+      },
+      {
+        "texte": "Simona Halep",
+        "points": 2
+      },
+      {
+        "texte": "Francesca Schiavone",
+        "points": 5
+      },
+      {
+        "texte": "Ana Ivanović",
+        "points": 5
+      }
+    ],
+    "bombe": "Amélie Mauresmo",
+    "difficulte": 2
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 joueurs français de tennis",
+    "reponses": [
+      {
+        "texte": "Yannick Noah",
+        "points": 1
+      },
+      {
+        "texte": "Henri Leconte",
+        "points": 1
+      },
+      {
+        "texte": "Jo-Wilfried Tsonga",
+        "points": 1
+      },
+      {
+        "texte": "Gaël Monfils",
+        "points": 1
+      },
+      {
+        "texte": "Richard Gasquet",
+        "points": 1
+      },
+      {
+        "texte": "Gilles Simon",
+        "points": 2
+      },
+      {
+        "texte": "Sébastien Grosjean",
+        "points": 2
+      },
+      {
+        "texte": "Fabrice Santoro",
+        "points": 2
+      },
+      {
+        "texte": "Cédric Pioline",
+        "points": 2
+      },
+      {
+        "texte": "Guy Forget",
+        "points": 2
+      },
+      {
+        "texte": "Nicolas Escudé",
+        "points": 5
+      },
+      {
+        "texte": "Henri Cochet",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 joueuses françaises de tennis",
+    "reponses": [
+      {
+        "texte": "Amélie Mauresmo",
+        "points": 1
+      },
+      {
+        "texte": "Marion Bartoli",
+        "points": 1
+      },
+      {
+        "texte": "Mary Pierce",
+        "points": 1
+      },
+      {
+        "texte": "Suzanne Lenglen",
+        "points": 1
+      },
+      {
+        "texte": "Caroline Garcia",
+        "points": 1
+      },
+      {
+        "texte": "Alizé Cornet",
+        "points": 2
+      },
+      {
+        "texte": "Kristina Mladenovic",
+        "points": 2
+      },
+      {
+        "texte": "Nathalie Tauziat",
+        "points": 2
+      },
+      {
+        "texte": "Françoise Dürr",
+        "points": 2
+      },
+      {
+        "texte": "Julie Halard-Decugis",
+        "points": 2
+      },
+      {
+        "texte": "Pauline Parmentier",
+        "points": 5
+      },
+      {
+        "texte": "Océane Dodin",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 clubs français de basket-ball",
+    "reponses": [
+      {
+        "texte": "ASVEL",
+        "points": 1
+      },
+      {
+        "texte": "Limoges CSP",
+        "points": 1
+      },
+      {
+        "texte": "Monaco",
+        "points": 1
+      },
+      {
+        "texte": "Paris Basketball",
+        "points": 1
+      },
+      {
+        "texte": "Strasbourg",
+        "points": 1
+      },
+      {
+        "texte": "Pau-Orthez",
+        "points": 2
+      },
+      {
+        "texte": "Le Mans",
+        "points": 2
+      },
+      {
+        "texte": "Dijon",
+        "points": 2
+      },
+      {
+        "texte": "Nancy",
+        "points": 2
+      },
+      {
+        "texte": "Bourg-en-Bresse",
+        "points": 2
+      },
+      {
+        "texte": "Cholet",
+        "points": 5
+      },
+      {
+        "texte": "Gravelines-Dunkerque",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 joueurs non-américains ayant brillé en NBA",
+    "reponses": [
+      {
+        "texte": "Dirk Nowitzki",
+        "points": 1
+      },
+      {
+        "texte": "Tony Parker",
+        "points": 1
+      },
+      {
+        "texte": "Giannis Antetokounmpo",
+        "points": 1
+      },
+      {
+        "texte": "Nikola Jokić",
+        "points": 1
+      },
+      {
+        "texte": "Luka Dončić",
+        "points": 1
+      },
+      {
+        "texte": "Pau Gasol",
+        "points": 2
+      },
+      {
+        "texte": "Manu Ginóbili",
+        "points": 2
+      },
+      {
+        "texte": "Yao Ming",
+        "points": 2
+      },
+      {
+        "texte": "Steve Nash",
+        "points": 2
+      },
+      {
+        "texte": "Rudy Gobert",
+        "points": 2
+      },
+      {
+        "texte": "Dražen Petrović",
+        "points": 5
+      },
+      {
+        "texte": "Marc Gasol",
+        "points": 5
+      }
+    ],
+    "bombe": "Shaquille O'Neal",
+    "difficulte": 3
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 joueurs de l'équipe de France de volley-ball",
+    "reponses": [
+      {
+        "texte": "Earvin Ngapeth",
+        "points": 1
+      },
+      {
+        "texte": "Jenia Grebennikov",
+        "points": 1
+      },
+      {
+        "texte": "Benjamin Toniutti",
+        "points": 1
+      },
+      {
+        "texte": "Jean Patry",
+        "points": 1
+      },
+      {
+        "texte": "Kévin Tillie",
+        "points": 1
+      },
+      {
+        "texte": "Antoine Brizard",
+        "points": 2
+      },
+      {
+        "texte": "Barthélémy Chinenyeze",
+        "points": 2
+      },
+      {
+        "texte": "Trévor Clévenot",
+        "points": 2
+      },
+      {
+        "texte": "Yacine Louati",
+        "points": 2
+      },
+      {
+        "texte": "Nicolas Le Goff",
+        "points": 2
+      },
+      {
+        "texte": "Stéphen Boyer",
+        "points": 5
+      },
+      {
+        "texte": "Quentin Jouffroy",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 clubs français de volley-ball",
+    "reponses": [
+      {
+        "texte": "Tours",
+        "points": 1
+      },
+      {
+        "texte": "Chaumont",
+        "points": 1
+      },
+      {
+        "texte": "Montpellier",
+        "points": 1
+      },
+      {
+        "texte": "Paris Volley",
+        "points": 1
+      },
+      {
+        "texte": "Nantes-Rezé",
+        "points": 1
+      },
+      {
+        "texte": "Poitiers",
+        "points": 2
+      },
+      {
+        "texte": "Tourcoing",
+        "points": 2
+      },
+      {
+        "texte": "Cannes",
+        "points": 2
+      },
+      {
+        "texte": "Sète",
+        "points": 2
+      },
+      {
+        "texte": "Toulouse",
+        "points": 2
+      },
+      {
+        "texte": "Nice",
+        "points": 5
+      },
+      {
+        "texte": "Saint-Nazaire",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 termes du volley-ball",
+    "reponses": [
+      {
+        "texte": "Smash",
+        "points": 1
+      },
+      {
+        "texte": "Contre",
+        "points": 1
+      },
+      {
+        "texte": "Service",
+        "points": 1
+      },
+      {
+        "texte": "Passe",
+        "points": 1
+      },
+      {
+        "texte": "Libéro",
+        "points": 1
+      },
+      {
+        "texte": "Manchette",
+        "points": 2
+      },
+      {
+        "texte": "Pointu",
+        "points": 2
+      },
+      {
+        "texte": "Central",
+        "points": 2
+      },
+      {
+        "texte": "Ace",
+        "points": 2
+      },
+      {
+        "texte": "Réceptionneur-attaquant",
+        "points": 2
+      },
+      {
+        "texte": "Tie-break",
+        "points": 5
+      },
+      {
+        "texte": "Rotation",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 pongistes français (tennis de table)",
+    "reponses": [
+      {
+        "texte": "Jean-Philippe Gatien",
+        "points": 1
+      },
+      {
+        "texte": "Jacques Secrétin",
+        "points": 1
+      },
+      {
+        "texte": "Félix Lebrun",
+        "points": 1
+      },
+      {
+        "texte": "Alexis Lebrun",
+        "points": 1
+      },
+      {
+        "texte": "Simon Gauzy",
+        "points": 1
+      },
+      {
+        "texte": "Emmanuel Lebesson",
+        "points": 2
+      },
+      {
+        "texte": "Patrick Chila",
+        "points": 2
+      },
+      {
+        "texte": "Damien Éloi",
+        "points": 2
+      },
+      {
+        "texte": "Tristan Flore",
+        "points": 2
+      },
+      {
+        "texte": "Adrien Mattenet",
+        "points": 2
+      },
+      {
+        "texte": "Christophe Legoût",
+        "points": 5
+      },
+      {
+        "texte": "Stéphane Ouaiche",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 termes du tennis de table",
+    "reponses": [
+      {
+        "texte": "Topspin",
+        "points": 1
+      },
+      {
+        "texte": "Smash",
+        "points": 1
+      },
+      {
+        "texte": "Service",
+        "points": 1
+      },
+      {
+        "texte": "Coup droit",
+        "points": 1
+      },
+      {
+        "texte": "Revers",
+        "points": 1
+      },
+      {
+        "texte": "Poussette",
+        "points": 2
+      },
+      {
+        "texte": "Bloc",
+        "points": 2
+      },
+      {
+        "texte": "Effet",
+        "points": 2
+      },
+      {
+        "texte": "Flanc",
+        "points": 2
+      },
+      {
+        "texte": "Flip",
+        "points": 2
+      },
+      {
+        "texte": "Lift",
+        "points": 5
+      },
+      {
+        "texte": "Contre-topspin",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 champions olympiques français de judo",
+    "reponses": [
+      {
+        "texte": "Teddy Riner",
+        "points": 1
+      },
+      {
+        "texte": "David Douillet",
+        "points": 1
+      },
+      {
+        "texte": "Clarisse Agbegnenou",
+        "points": 1
+      },
+      {
+        "texte": "Lucie Décosse",
+        "points": 1
+      },
+      {
+        "texte": "Émilie Andéol",
+        "points": 1
+      },
+      {
+        "texte": "Djamel Bouras",
+        "points": 2
+      },
+      {
+        "texte": "Larbi Benboudaoud",
+        "points": 2
+      },
+      {
+        "texte": "Frédéric Demontfaucon",
+        "points": 2
+      },
+      {
+        "texte": "Catherine Fleury",
+        "points": 2
+      },
+      {
+        "texte": "Marc Alexandre",
+        "points": 2
+      },
+      {
+        "texte": "Cécile Nowak",
+        "points": 5
+      },
+      {
+        "texte": "Thierry Rey",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 champions olympiques français des sports d'hiver",
+    "reponses": [
+      {
+        "texte": "Jean-Claude Killy",
+        "points": 1
+      },
+      {
+        "texte": "Marielle Goitschel",
+        "points": 1
+      },
+      {
+        "texte": "Martin Fourcade",
+        "points": 1
+      },
+      {
+        "texte": "Perrine Laffont",
+        "points": 1
+      },
+      {
+        "texte": "Pierre Vaultier",
+        "points": 1
+      },
+      {
+        "texte": "Antoine Deneriaz",
+        "points": 2
+      },
+      {
+        "texte": "Carole Montillet",
+        "points": 2
+      },
+      {
+        "texte": "Franck Piccard",
+        "points": 2
+      },
+      {
+        "texte": "Jean-Pierre Vidal",
+        "points": 2
+      },
+      {
+        "texte": "Vincent Jay",
+        "points": 2
+      },
+      {
+        "texte": "Florence Baverel-Robert",
+        "points": 5
+      },
+      {
+        "texte": "Marie Dorin-Habert",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 pays ayant accueilli les Jeux olympiques d'hiver",
+    "reponses": [
+      {
+        "texte": "France",
+        "points": 1
+      },
+      {
+        "texte": "États-Unis",
+        "points": 1
+      },
+      {
+        "texte": "Norvège",
+        "points": 1
+      },
+      {
+        "texte": "Italie",
+        "points": 1
+      },
+      {
+        "texte": "Canada",
+        "points": 1
+      },
+      {
+        "texte": "Suisse",
+        "points": 2
+      },
+      {
+        "texte": "Allemagne",
+        "points": 2
+      },
+      {
+        "texte": "Autriche",
+        "points": 2
+      },
+      {
+        "texte": "Japon",
+        "points": 2
+      },
+      {
+        "texte": "Russie",
+        "points": 2
+      },
+      {
+        "texte": "Yougoslavie",
+        "points": 5
+      },
+      {
+        "texte": "Corée du Sud",
+        "points": 5
+      }
+    ],
+    "bombe": "Suède",
+    "difficulte": 2
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 vainqueurs du tournoi de Wimbledon (simple messieurs)",
+    "reponses": [
+      {
+        "texte": "Roger Federer",
+        "points": 1
+      },
+      {
+        "texte": "Novak Djokovic",
+        "points": 1
+      },
+      {
+        "texte": "Rafael Nadal",
+        "points": 1
+      },
+      {
+        "texte": "Pete Sampras",
+        "points": 1
+      },
+      {
+        "texte": "Björn Borg",
+        "points": 1
+      },
+      {
+        "texte": "Andy Murray",
+        "points": 2
+      },
+      {
+        "texte": "Boris Becker",
+        "points": 2
+      },
+      {
+        "texte": "John McEnroe",
+        "points": 2
+      },
+      {
+        "texte": "Stefan Edberg",
+        "points": 2
+      },
+      {
+        "texte": "Andre Agassi",
+        "points": 2
+      },
+      {
+        "texte": "Goran Ivanišević",
+        "points": 5
+      },
+      {
+        "texte": "Lleyton Hewitt",
+        "points": 5
+      }
+    ],
+    "bombe": "Marat Safin",
+    "difficulte": 2
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 joueuses ayant remporté l'US Open (tennis)",
+    "reponses": [
+      {
+        "texte": "Serena Williams",
+        "points": 1
+      },
+      {
+        "texte": "Venus Williams",
+        "points": 1
+      },
+      {
+        "texte": "Steffi Graf",
+        "points": 1
+      },
+      {
+        "texte": "Chris Evert",
+        "points": 1
+      },
+      {
+        "texte": "Martina Navratilova",
+        "points": 1
+      },
+      {
+        "texte": "Monica Seles",
+        "points": 2
+      },
+      {
+        "texte": "Justine Henin",
+        "points": 2
+      },
+      {
+        "texte": "Maria Sharapova",
+        "points": 2
+      },
+      {
+        "texte": "Naomi Osaka",
+        "points": 2
+      },
+      {
+        "texte": "Kim Clijsters",
+        "points": 2
+      },
+      {
+        "texte": "Flavia Pennetta",
+        "points": 5
+      },
+      {
+        "texte": "Arantxa Sánchez Vicario",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 footballeurs français ayant remporté la Ligue des champions",
+    "reponses": [
+      {
+        "texte": "Karim Benzema",
+        "points": 1
+      },
+      {
+        "texte": "Zinédine Zidane",
+        "points": 1
+      },
+      {
+        "texte": "Thierry Henry",
+        "points": 1
+      },
+      {
+        "texte": "Bixente Lizarazu",
+        "points": 1
+      },
+      {
+        "texte": "N'Golo Kanté",
+        "points": 1
+      },
+      {
+        "texte": "Éric Abidal",
+        "points": 2
+      },
+      {
+        "texte": "Patrice Evra",
+        "points": 2
+      },
+      {
+        "texte": "Olivier Giroud",
+        "points": 2
+      },
+      {
+        "texte": "Kingsley Coman",
+        "points": 2
+      },
+      {
+        "texte": "Raphaël Varane",
+        "points": 2
+      },
+      {
+        "texte": "Didier Deschamps",
+        "points": 5
+      },
+      {
+        "texte": "Fabien Barthez",
+        "points": 5
+      }
+    ],
+    "bombe": "Antoine Griezmann",
+    "difficulte": 1
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 stades de football français",
+    "reponses": [
+      {
+        "texte": "Parc des Princes",
+        "points": 1
+      },
+      {
+        "texte": "Stade Vélodrome",
+        "points": 1
+      },
+      {
+        "texte": "Groupama Stadium",
+        "points": 1
+      },
+      {
+        "texte": "Stade de France",
+        "points": 1
+      },
+      {
+        "texte": "Stade Geoffroy-Guichard",
+        "points": 1
+      },
+      {
+        "texte": "Roazhon Park",
+        "points": 2
+      },
+      {
+        "texte": "Stade Bollaert-Delelis",
+        "points": 2
+      },
+      {
+        "texte": "Stade de la Beaujoire",
+        "points": 2
+      },
+      {
+        "texte": "Allianz Riviera",
+        "points": 2
+      },
+      {
+        "texte": "Stade Pierre-Mauroy",
+        "points": 2
+      },
+      {
+        "texte": "Matmut Atlantique",
+        "points": 5
+      },
+      {
+        "texte": "Stade de la Meinau",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 handballeuses françaises célèbres",
+    "reponses": [
+      {
+        "texte": "Allison Pineau",
+        "points": 1
+      },
+      {
+        "texte": "Siraba Dembélé-Pavlović",
+        "points": 1
+      },
+      {
+        "texte": "Cléopâtre Darleux",
+        "points": 1
+      },
+      {
+        "texte": "Pauletta Foppa",
+        "points": 1
+      },
+      {
+        "texte": "Amandine Leynaud",
+        "points": 1
+      },
+      {
+        "texte": "Grâce Zaadi",
+        "points": 2
+      },
+      {
+        "texte": "Estelle Nze Minko",
+        "points": 2
+      },
+      {
+        "texte": "Alexandra Lacrabère",
+        "points": 2
+      },
+      {
+        "texte": "Laura Flippes",
+        "points": 2
+      },
+      {
+        "texte": "Béatrice Edwige",
+        "points": 2
+      },
+      {
+        "texte": "Orlane Kanor",
+        "points": 5
+      },
+      {
+        "texte": "Méline Nocandy",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 pilotes français de Formule 1",
+    "reponses": [
+      {
+        "texte": "Alain Prost",
+        "points": 1
+      },
+      {
+        "texte": "Jean Alesi",
+        "points": 1
+      },
+      {
+        "texte": "Esteban Ocon",
+        "points": 1
+      },
+      {
+        "texte": "Pierre Gasly",
+        "points": 1
+      },
+      {
+        "texte": "Romain Grosjean",
+        "points": 1
+      },
+      {
+        "texte": "René Arnoux",
+        "points": 2
+      },
+      {
+        "texte": "Olivier Panis",
+        "points": 2
+      },
+      {
+        "texte": "Jacques Laffite",
+        "points": 2
+      },
+      {
+        "texte": "Patrick Tambay",
+        "points": 2
+      },
+      {
+        "texte": "Didier Pironi",
+        "points": 2
+      },
+      {
+        "texte": "François Cevert",
+        "points": 5
+      },
+      {
+        "texte": "Jean-Pierre Jabouille",
+        "points": 5
+      }
+    ],
+    "bombe": "Sébastien Loeb",
+    "difficulte": 2
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 patineurs artistiques français",
+    "reponses": [
+      {
+        "texte": "Surya Bonaly",
+        "points": 1
+      },
+      {
+        "texte": "Brian Joubert",
+        "points": 1
+      },
+      {
+        "texte": "Philippe Candeloro",
+        "points": 1
+      },
+      {
+        "texte": "Gabriella Papadakis",
+        "points": 1
+      },
+      {
+        "texte": "Guillaume Cizeron",
+        "points": 1
+      },
+      {
+        "texte": "Gwendal Peizerat",
+        "points": 2
+      },
+      {
+        "texte": "Marina Anissina",
+        "points": 2
+      },
+      {
+        "texte": "Florent Amodio",
+        "points": 2
+      },
+      {
+        "texte": "Vanessa James",
+        "points": 2
+      },
+      {
+        "texte": "Kévin Aymoz",
+        "points": 2
+      },
+      {
+        "texte": "Sarah Abitbol",
+        "points": 5
+      },
+      {
+        "texte": "Fabian Bourzat",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 joueurs français ayant évolué en Premier League",
+    "reponses": [
+      {
+        "texte": "Thierry Henry",
+        "points": 1
+      },
+      {
+        "texte": "Eric Cantona",
+        "points": 1
+      },
+      {
+        "texte": "Patrick Vieira",
+        "points": 1
+      },
+      {
+        "texte": "N'Golo Kanté",
+        "points": 1
+      },
+      {
+        "texte": "Olivier Giroud",
+        "points": 1
+      },
+      {
+        "texte": "Hugo Lloris",
+        "points": 2
+      },
+      {
+        "texte": "Paul Pogba",
+        "points": 2
+      },
+      {
+        "texte": "Claude Makélélé",
+        "points": 2
+      },
+      {
+        "texte": "Robert Pirès",
+        "points": 2
+      },
+      {
+        "texte": "Nicolas Anelka",
+        "points": 2
+      },
+      {
+        "texte": "Laurent Koscielny",
+        "points": 5
+      },
+      {
+        "texte": "Samir Nasri",
+        "points": 5
+      }
+    ],
+    "bombe": "Karim Benzema",
+    "difficulte": 3
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 épreuves de natation",
+    "reponses": [
+      {
+        "texte": "50 m nage libre",
+        "points": 1
+      },
+      {
+        "texte": "100 m nage libre",
+        "points": 1
+      },
+      {
+        "texte": "100 m dos",
+        "points": 1
+      },
+      {
+        "texte": "100 m brasse",
+        "points": 1
+      },
+      {
+        "texte": "100 m papillon",
+        "points": 1
+      },
+      {
+        "texte": "400 m nage libre",
+        "points": 2
+      },
+      {
+        "texte": "200 m 4 nages",
+        "points": 2
+      },
+      {
+        "texte": "Relais 4 x 100 m",
+        "points": 2
+      },
+      {
+        "texte": "800 m nage libre",
+        "points": 2
+      },
+      {
+        "texte": "1500 m nage libre",
+        "points": 2
+      },
+      {
+        "texte": "200 m papillon",
+        "points": 5
+      },
+      {
+        "texte": "400 m 4 nages",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 1
   }
 ]
