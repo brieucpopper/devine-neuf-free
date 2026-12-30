@@ -39,7 +39,8 @@ async function main() {
 
   await sleep(500);
   await send("Page.enable"); await send("Runtime.enable");
-  await send("Page.navigate", { url: "http://127.0.0.1:8642/index.html" });
+  const baseUrl = process.env.BASE_URL || "http://127.0.0.1:8642";
+  await send("Page.navigate", { url: baseUrl + "/index.html" });
   await sleep(1200);
 
   const results = [];

@@ -6,7 +6,9 @@ Le quiz de soirée **pass-and-play** en français : trouve les **9 réponses** e
 
 ## Jouer
 
-Le jeu est hébergé sur GitHub Pages : **https://brieucpopper.github.io/devine-neuf-free/**
+Le jeu est en ligne ici : **https://rising-forge-vg9c.here.now/**
+
+Cible GitHub Pages (dès que les runners Actions répondent) : https://brieucpopper.github.io/devine-neuf-free/
 
 Il suffit d'ouvrir la page sur un téléphone ou un ordinateur (une fois chargée, elle fonctionne même sans réseau). Tu peux aussi l'ajouter à ton écran d'accueil : elle s'installe comme une petite app.
 
