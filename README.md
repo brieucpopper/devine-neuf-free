@@ -34,11 +34,12 @@ Il suffit d'ouvrir la page sur un téléphone ou un ordinateur (une fois chargé
 
 Un mode à un seul joueur, sur le même appareil : tu **tape les réponses au clavier** au lieu de les cocher.
 
-- Un **chrono global de 60 s** pour toute la partie ; elle s'arrête quand il tombe à 0.
+- Un **chrono global de 60 s** pour toute la partie ; elle s'arrête quand il tombe à 0 (ou avec le bouton **🏳️ Abandonner**).
 - Chaque bonne réponse rapporte sa valeur de rareté (**1, 2 ou 5 pts**) **et ajoute +2 s**.
-- Quand les **9 réponses** d'une question sont trouvées : **+20 pts et +10 s**, puis passage automatique à la question suivante.
+- Une **barre de progression** suit les points de la question avec un **repère à 60 %** : dès que tu dépasses **60 % des points de la question** (strictement), c'est gagné — **+20 pts et +10 s**, puis passage automatique à la question suivante. Inutile de trouver les 9 réponses.
+- **Avance** : chaque point au-dessus de 60 % est divisé par deux et conservé comme points de départ de la question suivante (la barre redémarre avec cette avance).
 - Taper la **réponse piège 💣** coûte **-5 pts et -5 s** (une seule fois par question).
-- Les **accents, majuscules et petites fautes** sont tolérés dans la saisie.
+- La saisie est **très permissive** : accents, majuscules, petites fautes, et réponses partielles. Pour une réponse en plusieurs mots, un seul mot bien orthographié suffit (ex. « Obama » pour « Barack Obama »), à condition que ce mot pèse au moins 25 % de ce que tu as tapé.
 - Le **record est enregistré localement** (score + nombre de questions terminées) et affiché sur l'accueil.
 
 ## Mode sport ⚽

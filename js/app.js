@@ -68,13 +68,34 @@ function levenshtein(a, b) {
   return prev[n];
 }
 
-// Correspondance tolérante : égalité stricte ou distance de Levenshtein ≤ tolérance (1 à 2).
+// Tolérance de faute de frappe par mot : 0 pour ≤ 4 lettres, 1 jusqu'à 9, 2 au-delà.
+function wordTolerance(len) { return Math.min(2, Math.floor(len / 5)); }
+
+// Un mot tapé correspond-il à un mot attendu (égalité ou petite faute de frappe) ?
+function wordMatches(gWord, tWord) {
+  if (!gWord || !tWord) return false;
+  if (gWord === tWord) return true;
+  const tol = wordTolerance(tWord.length);
+  if (!tol) return false;
+  return gWord.length >= Math.max(3, tWord.length - tol) && levenshtein(gWord, tWord) <= tol;
+}
+
+// Correspondance permissive :
+//  - égalité (accents/casse/ponctuation/ articles ignorés) ou faute de frappe sur toute la réponse ;
+//  - réponse en plusieurs mots : au moins un mot tapé correspond à un mot attendu
+//    (ex. « Barack Obama » → « Obama »), à condition que ce mot pèse au moins 25 % du texte tapé ;
+//  - réponse en un seul mot : il suffit qu'il corresponde à un mot de la réponse attendue
+//    (ex. « Obama » pour « Barack Obama »).
 function answerMatches(guess, target) {
   const g = normalizeAnswer(guess), t = normalizeAnswer(target);
-  if (!g) return false;
+  if (!g || !t) return false;
   if (g === t) return true;
-  const tol = Math.min(2, Math.floor(t.length / 5));
-  return g.length >= Math.max(3, t.length - tol) && levenshtein(g, t) <= tol;
+  const tol = wordTolerance(t.length);
+  if (tol && g.length >= Math.max(3, t.length - tol) && levenshtein(g, t) <= tol) return true;
+  const gw = g.split(" "), tw = t.split(" ");
+  if (gw.length === 1) return tw.some((w) => wordMatches(gw[0], w));
+  const total = g.replace(/ /g, "").length;
+  return gw.some((w) => w.length >= 3 && w.length >= 0.25 * total && tw.some((x) => wordMatches(w, x)));
 }
 
 const save = {
@@ -754,7 +775,7 @@ function screenSoloIntro() {
   el.innerHTML = `
     ${banner("Mode solo")}
     <div class="card rules">
-      <p>Trouve les 9 réponses en tapant au clavier (accents, majuscules et petites fautes sont tolérés). Chaque bonne réponse rapporte ses points — 1, 2 ou 5 — et +2 s. Quand tu as trouvé les 9 : +20 pts et +10 s, puis nouvelle question. Si tu tapes la réponse piège 💣 : -5 pts et -5 s. Le chrono démarre à 60 s ; la partie s'arrête quand il tombe à 0.</p>
+      <p>Tape les réponses au clavier : accents, majuscules, petites fautes et réponses partielles sont tolérés (par exemple « Obama » pour « Barack Obama »). Chaque bonne réponse rapporte ses points — 1, 2 ou 5 — et +2 s. Dès que tu dépasses <b>60 % des points de la question</b> : +20 pts et +10 s, puis question suivante. Chaque point au-dessus de 60 % est divisé par deux et gardé comme avance pour la question suivante. Réponse piège 💣 : -5 pts et -5 s. Le chrono démarre à 60 s ; la partie s'arrête à 0 (ou si tu abandonnes).</p>
     </div>
     ${best ? `<p class="center muted">Record solo : ${best.score} pts · ${best.questions} question${best.questions === 1 ? "" : "s"}</p>` : ""}
     <button class="primary menu-btn" id="btn-solo-go">C'est parti !</button>
@@ -770,17 +791,28 @@ function startSolo() {
   S.solo = {
     score: 0, questionsDone: 0, totalFound: 0, over: false,
     deadline: Date.now() + SOLO_START * 1000, timeLeft: SOLO_START,
+    carry: 0,   // avance (en points) acquise à la question précédente
   };
   soloNextQuestion();
 }
 
+const fmtPts = (n) => Number.isInteger(n) ? String(n) : n.toFixed(1).replace(".", ",");
+
 function soloNextQuestion() {
+  const so = S.solo;
   const q = drawQuestion(QUESTIONS);   // le mode solo reste sur toutes les questions
-  S.solo.q = q;
-  S.solo.accepted = q.reponses;   // les 12 réponses acceptées { texte, points }
-  S.solo.found = [];
-  S.solo.bombHit = false;
-  S.solo.bomb = q.bombe || null;
+  so.q = q;
+  so.accepted = q.reponses;   // les 12 réponses acceptées { texte, points }
+  so.found = [];
+  so.bombHit = false;
+  so.bomb = q.bombe || null;
+  so.roundTotal = q.reponses.reduce((n, r) => n + r.points, 0);
+  so.threshold = so.roundTotal * 0.6;   // il faut STRICTEMENT plus de 60 % des points
+  so.headstart = so.carry || 0;         // avance conservée de la question précédente
+  so.carry = 0;
+  so.foundPts = 0;
+  so.progress = so.headstart;
+  so.completed = false;
   S.screen = "soloPlay";
   render();
 }
@@ -789,6 +821,10 @@ function screenSoloPlay() {
   const so = S.solo;
   const el = document.createElement("div");
   el.className = "screen play";
+  const initSlots = Math.max(9, so.found.length);
+  const initPct = Math.max(0, Math.min(100, so.progress / so.roundTotal * 100));
+  const initSub = `${fmtPts(so.progress)} / ${fmtPts(so.roundTotal)} pts` +
+    (so.headstart > 0 ? ` · dont ${fmtPts(so.headstart)} pt${so.headstart > 1 ? "s" : ""} d'avance` : ` · objectif ${fmtPts(so.threshold)} pts`);
   el.innerHTML = `
     <div class="topbar">
       <button class="home-btn" id="btn-solo-quit" aria-label="Quitter la partie">${HOME_SVG}</button>
@@ -802,13 +838,25 @@ function screenSoloPlay() {
       <div class="solo-chips">
         <span class="solo-chip">Score : <b id="solo-score">${so.score}</b> pts</span>
         <span class="solo-chip">Questions : <b id="solo-questions">${so.questionsDone}</b></span>
-        <span class="solo-chip">Trouvées : <b id="solo-found">${so.found.length}/9</b></span>
+        <span class="solo-chip">Trouvées : <b id="solo-found">${so.found.length}</b></span>
+        <button type="button" class="solo-chip solo-giveup" id="btn-solo-giveup">🏳️ Abandonner</button>
       </div>
       <div class="timer-row">
         <span class="timer-num" id="timer">${Math.ceil(Math.max(0, (so.deadline - Date.now()) / 1000))}</span>
         <div class="timerbar" id="timerbar"><i id="timerfill"></i></div>
       </div>
-      <div class="solo-grid" id="solo-grid">${Array.from({ length: 9 }, () => `<div class="slot"></div>`).join("")}</div>
+      <div class="solo-progress" id="solo-progress">
+        <div class="prog-head">
+          <span>Objectif : plus de 60 %</span>
+          <b id="solo-prog-pct">${Math.floor(initPct + 1e-9)} %</b>
+        </div>
+        <div class="prog-track" id="solo-prog-track">
+          <i class="prog-fill" id="solo-prog-fill" style="width:${initPct}%"></i>
+          <span class="prog-mark" aria-hidden="true"><em>60</em></span>
+        </div>
+        <div class="prog-sub" id="solo-prog-sub">${initSub}</div>
+      </div>
+      <div class="solo-grid${initSlots > 9 ? " many" : ""}" id="solo-grid">${Array.from({ length: initSlots }, () => `<div class="slot"></div>`).join("")}</div>
       <form class="guessform" id="solo-form">
         <input class="inp" type="text" id="solo-guess" autocomplete="off" autocapitalize="words" placeholder="Tape une réponse…" enterkeyhint="send" aria-label="Ta réponse">
         <button type="submit" class="primary">OK</button>
@@ -819,6 +867,7 @@ function screenSoloPlay() {
   el.querySelector("#btn-solo-quit").onclick = () => {
     if (window.confirm("Quitter la partie en cours ?")) { stopTimer(); S.screen = "home"; render(); }
   };
+  el.querySelector("#btn-solo-giveup").onclick = () => { soloEnd(); };
   wireMute(el.querySelector("#btn-mute"));
 
   const form = el.querySelector("#solo-form");
@@ -831,11 +880,26 @@ function screenSoloPlay() {
   const timerEl = el.querySelector("#timer");
   const timerBar = el.querySelector("#timerbar");
   const timerFill = el.querySelector("#timerfill");
+  const progFill = el.querySelector("#solo-prog-fill");
+  const progPct = el.querySelector("#solo-prog-pct");
+  const progSub = el.querySelector("#solo-prog-sub");
 
   const updateChips = () => {
     scoreChip.textContent = so.score;
     questionsChip.textContent = so.questionsDone;
-    foundChip.textContent = so.found.length + "/9";
+    foundChip.textContent = so.found.length;
+  };
+  const updateProgress = () => {
+    const pct = Math.max(0, Math.min(100, so.progress / so.roundTotal * 100));
+    progFill.style.width = pct + "%";
+    progFill.classList.toggle("over", so.progress > so.threshold);
+    progPct.textContent = Math.floor(pct + 1e-9) + " %";
+    const pl = (n) => n > 1 ? "s" : "";
+    progSub.textContent = `${fmtPts(so.progress)} / ${fmtPts(so.roundTotal)} pts` +
+      (so.headstart > 0 ? ` · dont ${fmtPts(so.headstart)} pt${pl(so.headstart)} d'avance` : "") +
+      (so.completed
+        ? ` · +${fmtPts(so.carry)} pt${pl(so.carry)} d'avance pour la suite`
+        : ` · objectif ${fmtPts(so.threshold)} pts`);
   };
   const setFeedback = (cls, msg) => {
     feedbackEl.className = "feedback " + cls;
@@ -848,36 +912,56 @@ function screenSoloPlay() {
     const guess = input.value.trim();
     if (!guess) return;
 
-    // 1. déjà trouvée ?
-    const already = so.found.find((a) => answerMatches(guess, a.texte));
+    // 1. résolution : égalité exacte d'abord (une nouvelle réponse exacte prime sur une
+    //    correspondance approximative avec une réponse déjà trouvée), puis tolérance.
+    const fresh = so.accepted.filter((x) => !so.found.includes(x));
+    const gExact = normalizeAnswer(guess);
+    let a = fresh.find((x) => normalizeAnswer(x.texte) === gExact) || null;
+    let already = a ? null : (so.found.find((x) => normalizeAnswer(x.texte) === gExact) || null);
+    if (!a && !already) {
+      a = fresh.find((x) => answerMatches(guess, x.texte)) || null;
+      if (!a) already = so.found.find((x) => answerMatches(guess, x.texte)) || null;
+    }
     if (already) { setFeedback("bad", "Déjà trouvé !"); beep(220, 120); input.value = ""; input.focus(); return; }
 
     // 2. bonne réponse (non encore trouvée)
-    const a = so.accepted.find((x) => !so.found.includes(x) && answerMatches(guess, x.texte));
     if (a) {
       so.found.push(a);
       so.totalFound++;
       so.score += a.points;
+      so.foundPts += a.points;
+      so.progress = so.headstart + so.foundPts;
       so.deadline += 2000;
       beep(660, 80);
       setFeedback("ok", `✔ ${a.texte} · +${a.points} pt${a.points > 1 ? "s" : ""} · +2 s`);
+      while (grid.children.length < Math.max(9, so.found.length)) {
+        const d = document.createElement("div");
+        d.className = "slot";
+        grid.appendChild(d);
+      }
+      if (grid.children.length > 9) grid.classList.add("many");
       const slot = grid.children[so.found.length - 1];
       slot.textContent = a.texte;
       slot.classList.add("found");
       updateChips();
-      if (so.found.length >= 9) {
+      updateProgress();
+      // Plus de 60 % des points de la question (strictement) : manche réussie.
+      if (so.progress > so.threshold) {
+        so.completed = true;
+        so.carry = Math.round((so.progress - so.threshold) * 5) / 10; // moitié de l'excédent, arrondi au dixième
         so.score += 20;
         so.deadline += 10000;
         so.questionsDone++;
-        setFeedback("ok", "🎉 Les 9 trouvées ! +20 pts · +10 s");
+        setFeedback("ok", `🎉 Plus de 60 % ! +20 pts · +10 s · +${fmtPts(so.carry)} pt${so.carry > 1 ? "s" : ""} d'avance`);
         beep(880, 120);
         input.disabled = true;
         updateChips();
+        updateProgress();
         const qAtEnd = so.q;
         setTimeout(() => {
           if (so.over || S.screen !== "soloPlay" || so.q !== qAtEnd) return;
           soloNextQuestion();
-        }, 900);
+        }, 1200);
       }
       input.value = "";
       input.focus();

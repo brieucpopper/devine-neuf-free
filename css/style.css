@@ -193,7 +193,22 @@ button.ans:active { filter: brightness(.95); }
 .solo-chip { background: #f1ecfb; color: var(--ink); border-radius: 999px; padding: 4px 12px; font-size: 12px; font-weight: 700; }
 .solo-chip b { font-weight: 900; color: var(--teal-d); font-variant-numeric: tabular-nums; }
 
+.solo-giveup { border: 0; cursor: pointer; background: #fff1f3; color: var(--red); font-family: inherit; }
+.solo-giveup:active { transform: scale(.96); }
+
+.solo-progress { flex: none; padding: 0 14px 10px; display: flex; flex-direction: column; gap: 4px; }
+.prog-head { display: flex; justify-content: space-between; align-items: baseline; font-size: 11px; font-weight: 800; color: #6d6290; letter-spacing: .2px; text-transform: uppercase; }
+.prog-head b { color: var(--teal-d); font-size: 13px; font-variant-numeric: tabular-nums; }
+.prog-track { position: relative; height: 14px; border-radius: 999px; background: #ece4fa; }
+.prog-fill { position: absolute; left: 0; top: 0; bottom: 0; width: 0; border-radius: 999px; background: linear-gradient(90deg, #7fe0d6, var(--teal)); transition: width .5s cubic-bezier(.22, 1, .36, 1), background .3s; }
+.prog-fill.over { background: linear-gradient(90deg, var(--teal), #ffcb47); }
+.prog-mark { position: absolute; left: 60%; top: -5px; bottom: -5px; width: 2px; margin-left: -1px; background: #6720c2; border-radius: 2px; }
+.prog-mark em { position: absolute; left: 50%; top: -12px; transform: translateX(-50%); font-style: normal; font-size: 9px; font-weight: 900; color: #6720c2; background: #fff; padding: 0 3px; border-radius: 4px; line-height: 1.2; }
+.prog-sub { font-size: 10.5px; font-weight: 700; color: #6d6290; text-align: center; font-variant-numeric: tabular-nums; }
+
 .solo-grid { flex: 1 1 0; min-height: 0; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(3, auto); gap: 10px; padding: 2px 12px; align-content: center; }
+.solo-grid.many { grid-template-rows: repeat(4, auto); gap: 6px; }
+.solo-grid.many .slot { min-height: 38px; font-size: 11px; }
 .slot { min-height: 54px; display: flex; align-items: center; justify-content: center; border-radius: 12px; background: transparent; border: 2px dashed #e2d8f6; color: transparent; text-align: center; font-weight: 800; font-size: 12.5px; line-height: 1.15; letter-spacing: 0; text-transform: uppercase; padding: 4px 5px; overflow: hidden; hyphens: auto; -webkit-hyphens: auto; overflow-wrap: normal; word-break: normal; }
 .slot.found { background: #dff8f5; color: #0b8f83; border-style: solid; border-color: transparent; }
 

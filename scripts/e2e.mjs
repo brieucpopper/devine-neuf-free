@@ -63,7 +63,7 @@ async function main() {
   check("chaque thème >= 40 questions", Object.values(themeCounts).every((n) => n >= 40), JSON.stringify(themeCounts));
   check("chaque compte est un multiple de 10", Object.values(themeCounts).every((n) => n % 10 === 0), JSON.stringify(themeCounts));
   check("thèmes non-sport : même nombre de questions", nonSportCounts.every((n) => n === commonCount), JSON.stringify(themeCounts));
-  check("sport >= nombre commun (40 ou 70)", sportCount >= commonCount, `sport=${sportCount}, autres=${commonCount}`);
+  check("sport >= nombre commun (50 ou 80)", sportCount >= commonCount, `sport=${sportCount}, autres=${commonCount}`);
   check("banque pondérée valide (12 réponses, points 1/2/5)", await ev(`window.DEVINE_NEUF_QUESTIONS.every(q => Array.isArray(q.reponses) && q.reponses.length === 12 &&
       q.reponses.every(r => typeof r.texte === "string" && r.texte.length > 0 && [1,2,5].includes(r.points)) &&
       q.reponses.some(r => r.points === 1) && q.reponses.some(r => r.points === 5))`));
@@ -366,18 +366,39 @@ async function main() {
     check("solo : faute de frappe (aucune réponse >= 8 → ignoré)", true);
   }
 
-  // Préparer une question avec bombe pour la suivante, puis terminer la question courante.
+  // Correspondance permissive (fonction pure).
+  check("solo : « Obama » accepté pour « Barack Obama »", await ev(`answerMatches("Obama", "Barack Obama") && answerMatches("barack obama", "Barack Obama") && answerMatches("Obama", "Barack Hussein Obama") && answerMatches("barack", "Barack Obama")`));
+  check("solo : plusieurs mots → un seul mot suffit (≥ 25 % du texte)", await ev(`answerMatches("le grand Barack Obama", "Barack Obama") && answerMatches("Barack Obama président", "Barack Obama")`));
+  check("solo : mot < 25 % du texte tapé refusé", await ev(`!answerMatches("je pense vraiment que c est obama", "Barack Obama") && !answerMatches("je ne sais pas qui est obama", "Barack Obama") && !answerMatches("zzzqqq", "Barack Obama")`));
+
+  // Préparer une question avec bombe pour la suivante, puis terminer la question courante (> 60 % des points).
   await ev(`(() => { const b = QUESTIONS.find(q => q.bombe && q.question !== S.solo.q.question && !S.usedQuestions.has(q.question)); if (b) S.deck.unshift(b); window.__soloBomb = b ? b.bombe : null; })()`);
   const bombTxt = await ev(`window.__soloBomb`);
-  const preComplete = await ev(`({ s: S.solo.score, n: S.solo.found.length, dl: S.solo.deadline, q: S.solo.questionsDone })`);
-  await ev(`(() => { const f = document.querySelector("#solo-form"); const i = document.querySelector("#solo-guess"); for (const a of S.solo.accepted) { if (S.solo.found.includes(a)) continue; if (S.solo.found.length >= 9) break; i.value = a.texte; f.dispatchEvent(new Event("submit", { cancelable: true })); } })()`);
-  const fillPts = await ev(`(() => { let add = 0; for (let k = ${preComplete.n}; k < S.solo.found.length; k++) add += S.solo.found[k].points; return add; })()`);
-  check("solo : 9/9 → +20 pts, +10 s, questionsDone", await ev(`S.solo.questionsDone === ${preComplete.q + 1} && S.solo.score === ${preComplete.s} + ${fillPts} + 20 && Math.abs(S.solo.deadline - (${preComplete.dl} + 2000 * (9 - ${preComplete.n}) + 10000)) < 500`), String(await ev(`JSON.stringify({s:S.solo.score, q:S.solo.questionsDone, dl:S.solo.deadline})`)));
-  check("solo : feedback « Les 9 trouvées »", await ev(`(document.querySelector("#solo-feedback").textContent || "").includes("Les 9 trouvées")`));
+  const preComplete = await ev(`({ s: S.solo.score, n: S.solo.found.length, dl: S.solo.deadline, q: S.solo.questionsDone, prog: S.solo.progress, thr: S.solo.threshold, total: S.solo.roundTotal })`);
+  check("solo : barre de progression + marque à 60 %", await ev(`(() => { const mark = document.querySelector(".prog-mark"), track = document.querySelector("#solo-prog-track"), fill = document.querySelector("#solo-prog-fill"); if (!fill || !mark || !track) return false; const r = track.getBoundingClientRect(), m = mark.getBoundingClientRect(); const ratio = (m.left + m.width / 2 - r.left) / r.width; return Math.abs(ratio - 0.6) < 0.03 && track.textContent.includes("60") && getComputedStyle(fill).transitionDuration !== "0s"; })()`));
+  check("solo : seuil = 60 % des points de la question", await ev(`Math.abs(S.solo.threshold - S.solo.roundTotal * 0.6) < 1e-9 && Math.abs(${preComplete.thr} - ${preComplete.total} * 0.6) < 1e-9`));
+  await ev(`(() => { const f = document.querySelector("#solo-form"); const i = document.querySelector("#solo-guess"); let guard = 0; while (!S.solo.completed && guard++ < 15) { const a = S.solo.accepted.find(x => !S.solo.found.includes(x)); if (!a) break; i.value = a.texte; f.dispatchEvent(new Event("submit", { cancelable: true })); } })()`);
+  const comp = await ev(`({ s: S.solo.score, dl: S.solo.deadline, q: S.solo.questionsDone, n: S.solo.found.length, prog: S.solo.progress, thr: S.solo.threshold, carry: S.solo.carry, foundPts: S.solo.foundPts, done: S.solo.completed })`);
+  check("solo : manche réussie dès > 60 % des points (pas besoin des 9)", await ev(`S.solo.completed === true && S.solo.progress > S.solo.threshold && S.solo.foundPts + ${preComplete.prog} > ${preComplete.thr} && S.solo.questionsDone === ${preComplete.q + 1}`), String(await ev(`JSON.stringify({n:S.solo.found.length, prog:S.solo.progress, thr:S.solo.threshold})`)));
+  check("solo : complétion au premier passage au-dessus de 60 %", await ev(`(() => { let p = ${preComplete.prog}; const f = S.solo.found.slice(${preComplete.n}); for (let k = 0; k < f.length - 1; k++) p += f[k].points; return p <= ${preComplete.thr} + 1e-9 && p + f[f.length - 1].points > ${preComplete.thr}; })()`));
+  check("solo : +20 pts et +10 s à la manche", await ev(`S.solo.score === ${preComplete.s} + (${comp.foundPts} - ${preComplete.prog}) + 20 && Math.abs(S.solo.deadline - (${preComplete.dl} + 2000 * ${comp.n - preComplete.n} + 10000)) < 600`), String(await ev(`JSON.stringify({s:S.solo.score, q:S.solo.questionsDone, dl:S.solo.deadline})`)));
+  check("solo : avance = moitié des points au-dessus de 60 %", await ev(`Math.abs(S.solo.carry - Math.round((${comp.prog} - ${comp.thr}) * 5) / 10) < 1e-9 && S.solo.carry > 0`), String(await ev(`S.solo.carry`)));
+  check("solo : feedback « Plus de 60 % »", await ev(`(document.querySelector("#solo-feedback").textContent || "").includes("Plus de 60 %")`));
+  check("solo : barre passée en mode dépassé", await ev(`document.querySelector("#solo-prog-fill").classList.contains("over")`));
   const qPrev = await ev(`S.solo.q.question`);
-  await sleep(1300);
-  check("solo : nouvelle question après 9/9", await ev(`S.screen === "soloPlay" && S.solo.q.question !== ${JSON.stringify(qPrev)} && S.solo.found.length === 0 && S.solo.questionsDone === 1`));
+  await sleep(1500);
+  check("solo : nouvelle question après la manche", await ev(`S.screen === "soloPlay" && S.solo.q.question !== ${JSON.stringify(qPrev)} && S.solo.found.length === 0 && S.solo.questionsDone === 1`));
+  check("solo : avance conservée comme départ de la question suivante", await ev(`Math.abs(S.solo.headstart - ${comp.carry}) < 1e-9 && Math.abs(S.solo.progress - ${comp.carry}) < 1e-9 && S.solo.carry === 0 && (document.querySelector("#solo-prog-sub").textContent || "").includes("avance")`), String(await ev(`document.querySelector("#solo-prog-sub").textContent`)));
   check("solo : slots remis à zéro", await ev(`document.querySelectorAll("#solo-grid .slot.found").length === 0`));
+
+  // tolérance « un mot suffit » en jeu (sur la question suivante)
+  const part = await ev(`(() => { const a = S.solo.accepted.find(x => !S.solo.found.includes(x) && normalizeAnswer(x.texte).split(" ").length >= 2 && !S.solo.completed); if (!a) return null; const w = normalizeAnswer(a.texte).split(" ").filter(w => w.length >= 4).pop(); if (!w) return null; const same = S.solo.accepted.some(x => x.texte !== a.texte && normalizeAnswer(x.texte).split(" ").includes(w)); return { t: a.texte, w, unique: !same }; })()`);
+  if (part && part.unique) {
+    await soloGuess(part.w);
+    check("solo : un seul mot d'une réponse multi-mots suffit (en jeu)", await ev(`S.solo.found.some(f => f.texte === ${JSON.stringify(part.t)})`), `via « ${part.w} »`);
+  } else {
+    check("solo : un seul mot d'une réponse multi-mots (pas de candidat unique → test fonction)", await ev(`answerMatches("obama", "Barack Obama")`));
+  }
 
   if (bombTxt) {
     check("solo : prochaine question a une bombe", await ev(`typeof S.solo.bomb === "string" && S.solo.bomb.length > 0`));
@@ -400,18 +421,20 @@ async function main() {
   await click("#btn-mute");
   check("solo : mute OFF", await ev(`JSON.parse(localStorage.getItem("dn_muted")) === false && document.querySelector("#btn-mute").textContent === "🔊"`));
 
-  // fin du chrono → écran final
-  await ev(`S.solo.deadline = Date.now() + 250`);
-  await sleep(700);
-  check("solo : chrono 0 → soloFinal + over", await ev(`S.screen === "soloFinal" && S.solo.over === true`));
+  // abandon → écran final
+  check("solo : bouton « Abandonner » présent", await ev(`!!document.querySelector("#btn-solo-giveup") && (document.querySelector("#btn-solo-giveup").textContent || "").toLowerCase().includes("abandonner")`));
+  await click("#btn-solo-giveup");
+  await sleep(150);
+  check("solo : Abandonner → soloFinal + over", await ev(`S.screen === "soloFinal" && S.solo.over === true && !document.querySelector("#solo-form")`));
   check("solo : record sauvegardé localement", await ev(`(() => { const b = JSON.parse(localStorage.getItem("dn_best_solo")); return !!b && typeof b.score === "number" && typeof b.questions === "number"; })()`), String(await ev(`localStorage.getItem("dn_best_solo")`)));
   check("solo : boutons Rejouer / Accueil", await ev(`!!document.querySelector("#btn-solo-again") && !!document.querySelector("#btn-solo-home")`));
   const bestSolo = await ev(`JSON.parse(localStorage.getItem("dn_best_solo"))`);
   await click("#btn-solo-again");
-  check("solo : Rejouer → nouvelle partie", await ev(`S.screen === "soloPlay" && S.solo.score === 0 && S.solo.questionsDone === 0 && S.solo.deadline > Date.now()`));
+  check("solo : Rejouer → nouvelle partie", await ev(`S.screen === "soloPlay" && S.solo.score === 0 && S.solo.questionsDone === 0 && S.solo.carry === 0 && S.solo.progress === 0 && S.solo.deadline > Date.now()`));
+  // fin du chrono → écran final
   await ev(`S.solo.deadline = Date.now() + 250`);
   await sleep(700);
-  check("solo : re-fin → soloFinal", await ev(`S.screen === "soloFinal"`));
+  check("solo : chrono 0 → soloFinal + over", await ev(`S.screen === "soloFinal" && S.solo.over === true`));
   await click("#btn-solo-home");
   check("solo : accueil affiche « Record solo »", await ev(`S.screen === "home" && document.body.textContent.includes("Record solo : " + ${bestSolo.score} + " pts · " + ${bestSolo.questions} + " question" + (${bestSolo.questions} === 1 ? "" : "s"))`));
 

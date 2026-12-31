@@ -3,18 +3,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 moyens de transport",
     "reponses": [
-      { "texte": "Voiture", "points": 1 },
-      { "texte": "Train", "points": 1 },
-      { "texte": "Avion", "points": 1 },
-      { "texte": "Vélo", "points": 1 },
-      { "texte": "Bus", "points": 1 },
-      { "texte": "Bateau", "points": 2 },
-      { "texte": "Métro", "points": 2 },
-      { "texte": "Scooter", "points": 2 },
-      { "texte": "Tramway", "points": 2 },
-      { "texte": "Trottinette", "points": 5 },
-      { "texte": "Hélicoptère", "points": 5 },
-      { "texte": "Camion", "points": 2 }
+      {
+        "texte": "Voiture",
+        "points": 1
+      },
+      {
+        "texte": "Train",
+        "points": 1
+      },
+      {
+        "texte": "Avion",
+        "points": 1
+      },
+      {
+        "texte": "Vélo",
+        "points": 1
+      },
+      {
+        "texte": "Bus",
+        "points": 1
+      },
+      {
+        "texte": "Bateau",
+        "points": 2
+      },
+      {
+        "texte": "Métro",
+        "points": 2
+      },
+      {
+        "texte": "Scooter",
+        "points": 2
+      },
+      {
+        "texte": "Tramway",
+        "points": 2
+      },
+      {
+        "texte": "Trottinette",
+        "points": 5
+      },
+      {
+        "texte": "Hélicoptère",
+        "points": 5
+      },
+      {
+        "texte": "Camion",
+        "points": 2
+      }
     ],
     "bombe": null,
     "difficulte": 1
@@ -23,18 +59,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 oiseaux que l'on peut observer en France",
     "reponses": [
-      { "texte": "Moineau", "points": 1 },
-      { "texte": "Pigeon", "points": 1 },
-      { "texte": "Merle", "points": 1 },
-      { "texte": "Mésange", "points": 1 },
-      { "texte": "Corneille", "points": 2 },
-      { "texte": "Hirondelle", "points": 1 },
-      { "texte": "Rouge-gorge", "points": 2 },
-      { "texte": "Pic-vert", "points": 2 },
-      { "texte": "Goéland", "points": 2 },
-      { "texte": "Cygne", "points": 2 },
-      { "texte": "Cigogne", "points": 5 },
-      { "texte": "Héron", "points": 5 }
+      {
+        "texte": "Moineau",
+        "points": 1
+      },
+      {
+        "texte": "Pigeon",
+        "points": 1
+      },
+      {
+        "texte": "Merle",
+        "points": 1
+      },
+      {
+        "texte": "Mésange",
+        "points": 1
+      },
+      {
+        "texte": "Corneille",
+        "points": 2
+      },
+      {
+        "texte": "Hirondelle",
+        "points": 1
+      },
+      {
+        "texte": "Rouge-gorge",
+        "points": 2
+      },
+      {
+        "texte": "Pic-vert",
+        "points": 2
+      },
+      {
+        "texte": "Goéland",
+        "points": 2
+      },
+      {
+        "texte": "Cygne",
+        "points": 2
+      },
+      {
+        "texte": "Cigogne",
+        "points": 5
+      },
+      {
+        "texte": "Héron",
+        "points": 5
+      }
     ],
     "bombe": "Chauve-souris",
     "difficulte": 1
@@ -43,18 +115,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 instruments de musique",
     "reponses": [
-      { "texte": "Piano", "points": 1 },
-      { "texte": "Guitare", "points": 1 },
-      { "texte": "Violon", "points": 1 },
-      { "texte": "Trompette", "points": 1 },
-      { "texte": "Flûte", "points": 2 },
-      { "texte": "Batterie", "points": 1 },
-      { "texte": "Clarinette", "points": 2 },
-      { "texte": "Saxophone", "points": 2 },
-      { "texte": "Harpe", "points": 2 },
-      { "texte": "Accordéon", "points": 2 },
-      { "texte": "Tambour", "points": 5 },
-      { "texte": "Violoncelle", "points": 5 }
+      {
+        "texte": "Piano",
+        "points": 1
+      },
+      {
+        "texte": "Guitare",
+        "points": 1
+      },
+      {
+        "texte": "Violon",
+        "points": 1
+      },
+      {
+        "texte": "Trompette",
+        "points": 1
+      },
+      {
+        "texte": "Flûte",
+        "points": 2
+      },
+      {
+        "texte": "Batterie",
+        "points": 1
+      },
+      {
+        "texte": "Clarinette",
+        "points": 2
+      },
+      {
+        "texte": "Saxophone",
+        "points": 2
+      },
+      {
+        "texte": "Harpe",
+        "points": 2
+      },
+      {
+        "texte": "Accordéon",
+        "points": 2
+      },
+      {
+        "texte": "Tambour",
+        "points": 5
+      },
+      {
+        "texte": "Violoncelle",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 1
@@ -63,18 +171,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 langues parlées en Europe",
     "reponses": [
-      { "texte": "Français", "points": 1 },
-      { "texte": "Anglais", "points": 1 },
-      { "texte": "Espagnol", "points": 1 },
-      { "texte": "Allemand", "points": 1 },
-      { "texte": "Italien", "points": 1 },
-      { "texte": "Portugais", "points": 2 },
-      { "texte": "Néerlandais", "points": 2 },
-      { "texte": "Russe", "points": 2 },
-      { "texte": "Polonais", "points": 2 },
-      { "texte": "Grec", "points": 2 },
-      { "texte": "Suédois", "points": 5 },
-      { "texte": "Danois", "points": 5 }
+      {
+        "texte": "Français",
+        "points": 1
+      },
+      {
+        "texte": "Anglais",
+        "points": 1
+      },
+      {
+        "texte": "Espagnol",
+        "points": 1
+      },
+      {
+        "texte": "Allemand",
+        "points": 1
+      },
+      {
+        "texte": "Italien",
+        "points": 1
+      },
+      {
+        "texte": "Portugais",
+        "points": 2
+      },
+      {
+        "texte": "Néerlandais",
+        "points": 2
+      },
+      {
+        "texte": "Russe",
+        "points": 2
+      },
+      {
+        "texte": "Polonais",
+        "points": 2
+      },
+      {
+        "texte": "Grec",
+        "points": 2
+      },
+      {
+        "texte": "Suédois",
+        "points": 5
+      },
+      {
+        "texte": "Danois",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -83,18 +227,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 professions de santé",
     "reponses": [
-      { "texte": "Médecin", "points": 1 },
-      { "texte": "Infirmier", "points": 1 },
-      { "texte": "Pharmacien", "points": 1 },
-      { "texte": "Dentiste", "points": 1 },
-      { "texte": "Kinésithérapeute", "points": 2 },
-      { "texte": "Sage-femme", "points": 2 },
-      { "texte": "Opticien", "points": 2 },
-      { "texte": "Orthophoniste", "points": 5 },
-      { "texte": "Podologue", "points": 5 },
-      { "texte": "Chirurgien", "points": 1 },
-      { "texte": "Aide-soignant", "points": 2 },
-      { "texte": "Psychologue", "points": 2 }
+      {
+        "texte": "Médecin",
+        "points": 1
+      },
+      {
+        "texte": "Infirmier",
+        "points": 1
+      },
+      {
+        "texte": "Pharmacien",
+        "points": 1
+      },
+      {
+        "texte": "Dentiste",
+        "points": 1
+      },
+      {
+        "texte": "Kinésithérapeute",
+        "points": 2
+      },
+      {
+        "texte": "Sage-femme",
+        "points": 2
+      },
+      {
+        "texte": "Opticien",
+        "points": 2
+      },
+      {
+        "texte": "Orthophoniste",
+        "points": 5
+      },
+      {
+        "texte": "Podologue",
+        "points": 5
+      },
+      {
+        "texte": "Chirurgien",
+        "points": 1
+      },
+      {
+        "texte": "Aide-soignant",
+        "points": 2
+      },
+      {
+        "texte": "Psychologue",
+        "points": 2
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -103,18 +283,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 sports olympiques d'été",
     "reponses": [
-      { "texte": "Natation", "points": 1 },
-      { "texte": "Athlétisme", "points": 1 },
-      { "texte": "Cyclisme", "points": 1 },
-      { "texte": "Judo", "points": 1 },
-      { "texte": "Escrime", "points": 5 },
-      { "texte": "Aviron", "points": 5 },
-      { "texte": "Boxe", "points": 2 },
-      { "texte": "Tennis", "points": 2 },
-      { "texte": "Basketball", "points": 2 },
-      { "texte": "Football", "points": 1 },
-      { "texte": "Handball", "points": 2 },
-      { "texte": "Gymnastique", "points": 2 }
+      {
+        "texte": "Natation",
+        "points": 1
+      },
+      {
+        "texte": "Athlétisme",
+        "points": 1
+      },
+      {
+        "texte": "Cyclisme",
+        "points": 1
+      },
+      {
+        "texte": "Judo",
+        "points": 1
+      },
+      {
+        "texte": "Escrime",
+        "points": 5
+      },
+      {
+        "texte": "Aviron",
+        "points": 5
+      },
+      {
+        "texte": "Boxe",
+        "points": 2
+      },
+      {
+        "texte": "Tennis",
+        "points": 2
+      },
+      {
+        "texte": "Basketball",
+        "points": 2
+      },
+      {
+        "texte": "Football",
+        "points": 1
+      },
+      {
+        "texte": "Handball",
+        "points": 2
+      },
+      {
+        "texte": "Gymnastique",
+        "points": 2
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -123,18 +339,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 dieux de la mythologie grecque",
     "reponses": [
-      { "texte": "Zeus", "points": 1 },
-      { "texte": "Héra", "points": 2 },
-      { "texte": "Poséidon", "points": 1 },
-      { "texte": "Déméter", "points": 5 },
-      { "texte": "Athéna", "points": 1 },
-      { "texte": "Apollon", "points": 1 },
-      { "texte": "Artémis", "points": 2 },
-      { "texte": "Arès", "points": 2 },
-      { "texte": "Aphrodite", "points": 1 },
-      { "texte": "Héphaïstos", "points": 5 },
-      { "texte": "Hermès", "points": 2 },
-      { "texte": "Dionysos", "points": 2 }
+      {
+        "texte": "Zeus",
+        "points": 1
+      },
+      {
+        "texte": "Héra",
+        "points": 2
+      },
+      {
+        "texte": "Poséidon",
+        "points": 1
+      },
+      {
+        "texte": "Déméter",
+        "points": 5
+      },
+      {
+        "texte": "Athéna",
+        "points": 1
+      },
+      {
+        "texte": "Apollon",
+        "points": 1
+      },
+      {
+        "texte": "Artémis",
+        "points": 2
+      },
+      {
+        "texte": "Arès",
+        "points": 2
+      },
+      {
+        "texte": "Aphrodite",
+        "points": 1
+      },
+      {
+        "texte": "Héphaïstos",
+        "points": 5
+      },
+      {
+        "texte": "Hermès",
+        "points": 2
+      },
+      {
+        "texte": "Dionysos",
+        "points": 2
+      }
     ],
     "bombe": "Hercule",
     "difficulte": 2
@@ -143,18 +395,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 polygones",
     "reponses": [
-      { "texte": "Triangle", "points": 1 },
-      { "texte": "Carré", "points": 1 },
-      { "texte": "Rectangle", "points": 1 },
-      { "texte": "Losange", "points": 1 },
-      { "texte": "Hexagone", "points": 2 },
-      { "texte": "Pentagone", "points": 2 },
-      { "texte": "Octogone", "points": 2 },
-      { "texte": "Heptagone", "points": 5 },
-      { "texte": "Décagone", "points": 5 },
-      { "texte": "Ennéagone", "points": 5 },
-      { "texte": "Trapèze", "points": 1 },
-      { "texte": "Parallélogramme", "points": 2 }
+      {
+        "texte": "Triangle",
+        "points": 1
+      },
+      {
+        "texte": "Carré",
+        "points": 1
+      },
+      {
+        "texte": "Rectangle",
+        "points": 1
+      },
+      {
+        "texte": "Losange",
+        "points": 1
+      },
+      {
+        "texte": "Hexagone",
+        "points": 2
+      },
+      {
+        "texte": "Pentagone",
+        "points": 2
+      },
+      {
+        "texte": "Octogone",
+        "points": 2
+      },
+      {
+        "texte": "Heptagone",
+        "points": 5
+      },
+      {
+        "texte": "Décagone",
+        "points": 5
+      },
+      {
+        "texte": "Ennéagone",
+        "points": 5
+      },
+      {
+        "texte": "Trapèze",
+        "points": 1
+      },
+      {
+        "texte": "Parallélogramme",
+        "points": 2
+      }
     ],
     "bombe": "Cercle",
     "difficulte": 3
@@ -163,18 +451,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 mois de l'année",
     "reponses": [
-      { "texte": "Janvier", "points": 1 },
-      { "texte": "Février", "points": 1 },
-      { "texte": "Mars", "points": 1 },
-      { "texte": "Avril", "points": 1 },
-      { "texte": "Mai", "points": 1 },
-      { "texte": "Juin", "points": 2 },
-      { "texte": "Juillet", "points": 2 },
-      { "texte": "Août", "points": 2 },
-      { "texte": "Septembre", "points": 5 },
-      { "texte": "Octobre", "points": 2 },
-      { "texte": "Novembre", "points": 5 },
-      { "texte": "Décembre", "points": 5 }
+      {
+        "texte": "Janvier",
+        "points": 1
+      },
+      {
+        "texte": "Février",
+        "points": 1
+      },
+      {
+        "texte": "Mars",
+        "points": 1
+      },
+      {
+        "texte": "Avril",
+        "points": 1
+      },
+      {
+        "texte": "Mai",
+        "points": 1
+      },
+      {
+        "texte": "Juin",
+        "points": 2
+      },
+      {
+        "texte": "Juillet",
+        "points": 2
+      },
+      {
+        "texte": "Août",
+        "points": 2
+      },
+      {
+        "texte": "Septembre",
+        "points": 5
+      },
+      {
+        "texte": "Octobre",
+        "points": 2
+      },
+      {
+        "texte": "Novembre",
+        "points": 5
+      },
+      {
+        "texte": "Décembre",
+        "points": 5
+      }
     ],
     "bombe": "Brumaire",
     "difficulte": 1
@@ -183,18 +507,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 unités du système international",
     "reponses": [
-      { "texte": "Mètre", "points": 1 },
-      { "texte": "Kilogramme", "points": 1 },
-      { "texte": "Seconde", "points": 1 },
-      { "texte": "Ampère", "points": 2 },
-      { "texte": "Kelvin", "points": 2 },
-      { "texte": "Mole", "points": 2 },
-      { "texte": "Joule", "points": 2 },
-      { "texte": "Watt", "points": 1 },
-      { "texte": "Newton", "points": 5 },
-      { "texte": "Volt", "points": 2 },
-      { "texte": "Hertz", "points": 5 },
-      { "texte": "Pascal", "points": 5 }
+      {
+        "texte": "Mètre",
+        "points": 1
+      },
+      {
+        "texte": "Kilogramme",
+        "points": 1
+      },
+      {
+        "texte": "Seconde",
+        "points": 1
+      },
+      {
+        "texte": "Ampère",
+        "points": 2
+      },
+      {
+        "texte": "Kelvin",
+        "points": 2
+      },
+      {
+        "texte": "Mole",
+        "points": 2
+      },
+      {
+        "texte": "Joule",
+        "points": 2
+      },
+      {
+        "texte": "Watt",
+        "points": 1
+      },
+      {
+        "texte": "Newton",
+        "points": 5
+      },
+      {
+        "texte": "Volt",
+        "points": 2
+      },
+      {
+        "texte": "Hertz",
+        "points": 5
+      },
+      {
+        "texte": "Pascal",
+        "points": 5
+      }
     ],
     "bombe": "Litre",
     "difficulte": 3
@@ -203,18 +563,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 couleurs",
     "reponses": [
-      { "texte": "Rouge", "points": 1 },
-      { "texte": "Bleu", "points": 1 },
-      { "texte": "Vert", "points": 1 },
-      { "texte": "Jaune", "points": 1 },
-      { "texte": "Blanc", "points": 1 },
-      { "texte": "Noir", "points": 2 },
-      { "texte": "Orange", "points": 2 },
-      { "texte": "Violet", "points": 2 },
-      { "texte": "Rose", "points": 2 },
-      { "texte": "Marron", "points": 5 },
-      { "texte": "Gris", "points": 5 },
-      { "texte": "Turquoise", "points": 5 }
+      {
+        "texte": "Rouge",
+        "points": 1
+      },
+      {
+        "texte": "Bleu",
+        "points": 1
+      },
+      {
+        "texte": "Vert",
+        "points": 1
+      },
+      {
+        "texte": "Jaune",
+        "points": 1
+      },
+      {
+        "texte": "Blanc",
+        "points": 1
+      },
+      {
+        "texte": "Noir",
+        "points": 2
+      },
+      {
+        "texte": "Orange",
+        "points": 2
+      },
+      {
+        "texte": "Violet",
+        "points": 2
+      },
+      {
+        "texte": "Rose",
+        "points": 2
+      },
+      {
+        "texte": "Marron",
+        "points": 5
+      },
+      {
+        "texte": "Gris",
+        "points": 5
+      },
+      {
+        "texte": "Turquoise",
+        "points": 5
+      }
     ],
     "bombe": "Arc-en-ciel",
     "difficulte": 1
@@ -223,18 +619,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 matières enseignées à l'école",
     "reponses": [
-      { "texte": "Mathématiques", "points": 1 },
-      { "texte": "Français", "points": 1 },
-      { "texte": "Histoire", "points": 1 },
-      { "texte": "Géographie", "points": 1 },
-      { "texte": "Anglais", "points": 1 },
-      { "texte": "EPS", "points": 2 },
-      { "texte": "Arts plastiques", "points": 2 },
-      { "texte": "Musique", "points": 2 },
-      { "texte": "SVT", "points": 2 },
-      { "texte": "Physique-Chimie", "points": 5 },
-      { "texte": "Philosophie", "points": 5 },
-      { "texte": "Technologie", "points": 5 }
+      {
+        "texte": "Mathématiques",
+        "points": 1
+      },
+      {
+        "texte": "Français",
+        "points": 1
+      },
+      {
+        "texte": "Histoire",
+        "points": 1
+      },
+      {
+        "texte": "Géographie",
+        "points": 1
+      },
+      {
+        "texte": "Anglais",
+        "points": 1
+      },
+      {
+        "texte": "EPS",
+        "points": 2
+      },
+      {
+        "texte": "Arts plastiques",
+        "points": 2
+      },
+      {
+        "texte": "Musique",
+        "points": 2
+      },
+      {
+        "texte": "SVT",
+        "points": 2
+      },
+      {
+        "texte": "Physique-Chimie",
+        "points": 5
+      },
+      {
+        "texte": "Philosophie",
+        "points": 5
+      },
+      {
+        "texte": "Technologie",
+        "points": 5
+      }
     ],
     "bombe": "Récréation",
     "difficulte": 1
@@ -243,18 +675,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 vêtements",
     "reponses": [
-      { "texte": "Chemise", "points": 1 },
-      { "texte": "Pantalon", "points": 1 },
-      { "texte": "Robe", "points": 1 },
-      { "texte": "Jupe", "points": 1 },
-      { "texte": "Pull", "points": 1 },
-      { "texte": "Veste", "points": 2 },
-      { "texte": "Manteau", "points": 2 },
-      { "texte": "T-shirt", "points": 2 },
-      { "texte": "Short", "points": 2 },
-      { "texte": "Chaussettes", "points": 5 },
-      { "texte": "Écharpe", "points": 5 },
-      { "texte": "Pyjama", "points": 5 }
+      {
+        "texte": "Chemise",
+        "points": 1
+      },
+      {
+        "texte": "Pantalon",
+        "points": 1
+      },
+      {
+        "texte": "Robe",
+        "points": 1
+      },
+      {
+        "texte": "Jupe",
+        "points": 1
+      },
+      {
+        "texte": "Pull",
+        "points": 1
+      },
+      {
+        "texte": "Veste",
+        "points": 2
+      },
+      {
+        "texte": "Manteau",
+        "points": 2
+      },
+      {
+        "texte": "T-shirt",
+        "points": 2
+      },
+      {
+        "texte": "Short",
+        "points": 2
+      },
+      {
+        "texte": "Chaussettes",
+        "points": 5
+      },
+      {
+        "texte": "Écharpe",
+        "points": 5
+      },
+      {
+        "texte": "Pyjama",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 1
@@ -263,18 +731,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 jeux de société",
     "reponses": [
-      { "texte": "Monopoly", "points": 1 },
-      { "texte": "Uno", "points": 1 },
-      { "texte": "Scrabble", "points": 1 },
-      { "texte": "Cluedo", "points": 1 },
-      { "texte": "Échecs", "points": 1 },
-      { "texte": "Dames", "points": 2 },
-      { "texte": "Risk", "points": 2 },
-      { "texte": "Puissance 4", "points": 2 },
-      { "texte": "Qui est-ce ?", "points": 2 },
-      { "texte": "Trivial Pursuit", "points": 5 },
-      { "texte": "Time's Up", "points": 5 },
-      { "texte": "Dobble", "points": 5 }
+      {
+        "texte": "Monopoly",
+        "points": 1
+      },
+      {
+        "texte": "Uno",
+        "points": 1
+      },
+      {
+        "texte": "Scrabble",
+        "points": 1
+      },
+      {
+        "texte": "Cluedo",
+        "points": 1
+      },
+      {
+        "texte": "Échecs",
+        "points": 1
+      },
+      {
+        "texte": "Dames",
+        "points": 2
+      },
+      {
+        "texte": "Risk",
+        "points": 2
+      },
+      {
+        "texte": "Puissance 4",
+        "points": 2
+      },
+      {
+        "texte": "Qui est-ce ?",
+        "points": 2
+      },
+      {
+        "texte": "Trivial Pursuit",
+        "points": 5
+      },
+      {
+        "texte": "Time's Up",
+        "points": 5
+      },
+      {
+        "texte": "Dobble",
+        "points": 5
+      }
     ],
     "bombe": "Cache-cache",
     "difficulte": 2
@@ -283,18 +787,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 fleurs",
     "reponses": [
-      { "texte": "Rose", "points": 1 },
-      { "texte": "Tulipe", "points": 1 },
-      { "texte": "Marguerite", "points": 1 },
-      { "texte": "Tournesol", "points": 1 },
-      { "texte": "Muguet", "points": 1 },
-      { "texte": "Coquelicot", "points": 2 },
-      { "texte": "Jonquille", "points": 2 },
-      { "texte": "Pivoine", "points": 2 },
-      { "texte": "Orchidée", "points": 2 },
-      { "texte": "Iris", "points": 5 },
-      { "texte": "Chrysanthème", "points": 5 },
-      { "texte": "Bégonia", "points": 5 }
+      {
+        "texte": "Rose",
+        "points": 1
+      },
+      {
+        "texte": "Tulipe",
+        "points": 1
+      },
+      {
+        "texte": "Marguerite",
+        "points": 1
+      },
+      {
+        "texte": "Tournesol",
+        "points": 1
+      },
+      {
+        "texte": "Muguet",
+        "points": 1
+      },
+      {
+        "texte": "Coquelicot",
+        "points": 2
+      },
+      {
+        "texte": "Jonquille",
+        "points": 2
+      },
+      {
+        "texte": "Pivoine",
+        "points": 2
+      },
+      {
+        "texte": "Orchidée",
+        "points": 2
+      },
+      {
+        "texte": "Iris",
+        "points": 5
+      },
+      {
+        "texte": "Chrysanthème",
+        "points": 5
+      },
+      {
+        "texte": "Bégonia",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -303,18 +843,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 danses",
     "reponses": [
-      { "texte": "Valse", "points": 1 },
-      { "texte": "Tango", "points": 1 },
-      { "texte": "Salsa", "points": 1 },
-      { "texte": "Rock", "points": 1 },
-      { "texte": "Flamenco", "points": 1 },
-      { "texte": "Twist", "points": 2 },
-      { "texte": "Samba", "points": 2 },
-      { "texte": "Rumba", "points": 2 },
-      { "texte": "Cha-cha-cha", "points": 2 },
-      { "texte": "Polka", "points": 5 },
-      { "texte": "Madison", "points": 5 },
-      { "texte": "Fox-trot", "points": 5 }
+      {
+        "texte": "Valse",
+        "points": 1
+      },
+      {
+        "texte": "Tango",
+        "points": 1
+      },
+      {
+        "texte": "Salsa",
+        "points": 1
+      },
+      {
+        "texte": "Rock",
+        "points": 1
+      },
+      {
+        "texte": "Flamenco",
+        "points": 1
+      },
+      {
+        "texte": "Twist",
+        "points": 2
+      },
+      {
+        "texte": "Samba",
+        "points": 2
+      },
+      {
+        "texte": "Rumba",
+        "points": 2
+      },
+      {
+        "texte": "Cha-cha-cha",
+        "points": 2
+      },
+      {
+        "texte": "Polka",
+        "points": 5
+      },
+      {
+        "texte": "Madison",
+        "points": 5
+      },
+      {
+        "texte": "Fox-trot",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -323,18 +899,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 métiers du bâtiment",
     "reponses": [
-      { "texte": "Maçon", "points": 1 },
-      { "texte": "Plombier", "points": 1 },
-      { "texte": "Électricien", "points": 1 },
-      { "texte": "Charpentier", "points": 1 },
-      { "texte": "Menuisier", "points": 1 },
-      { "texte": "Peintre en bâtiment", "points": 2 },
-      { "texte": "Couvreur", "points": 2 },
-      { "texte": "Carreleur", "points": 2 },
-      { "texte": "Serrurier", "points": 2 },
-      { "texte": "Terrassier", "points": 5 },
-      { "texte": "Plâtrier", "points": 5 },
-      { "texte": "Tailleur de pierre", "points": 5 }
+      {
+        "texte": "Maçon",
+        "points": 1
+      },
+      {
+        "texte": "Plombier",
+        "points": 1
+      },
+      {
+        "texte": "Électricien",
+        "points": 1
+      },
+      {
+        "texte": "Charpentier",
+        "points": 1
+      },
+      {
+        "texte": "Menuisier",
+        "points": 1
+      },
+      {
+        "texte": "Peintre en bâtiment",
+        "points": 2
+      },
+      {
+        "texte": "Couvreur",
+        "points": 2
+      },
+      {
+        "texte": "Carreleur",
+        "points": 2
+      },
+      {
+        "texte": "Serrurier",
+        "points": 2
+      },
+      {
+        "texte": "Terrassier",
+        "points": 5
+      },
+      {
+        "texte": "Plâtrier",
+        "points": 5
+      },
+      {
+        "texte": "Tailleur de pierre",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -343,18 +955,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 solides géométriques",
     "reponses": [
-      { "texte": "Cube", "points": 1 },
-      { "texte": "Sphère", "points": 1 },
-      { "texte": "Pyramide", "points": 1 },
-      { "texte": "Cône", "points": 1 },
-      { "texte": "Cylindre", "points": 1 },
-      { "texte": "Prisme", "points": 2 },
-      { "texte": "Pavé droit", "points": 2 },
-      { "texte": "Tétraèdre", "points": 2 },
-      { "texte": "Octaèdre", "points": 2 },
-      { "texte": "Dodécaèdre", "points": 5 },
-      { "texte": "Icosaèdre", "points": 5 },
-      { "texte": "Ellipsoïde", "points": 5 }
+      {
+        "texte": "Cube",
+        "points": 1
+      },
+      {
+        "texte": "Sphère",
+        "points": 1
+      },
+      {
+        "texte": "Pyramide",
+        "points": 1
+      },
+      {
+        "texte": "Cône",
+        "points": 1
+      },
+      {
+        "texte": "Cylindre",
+        "points": 1
+      },
+      {
+        "texte": "Prisme",
+        "points": 2
+      },
+      {
+        "texte": "Pavé droit",
+        "points": 2
+      },
+      {
+        "texte": "Tétraèdre",
+        "points": 2
+      },
+      {
+        "texte": "Octaèdre",
+        "points": 2
+      },
+      {
+        "texte": "Dodécaèdre",
+        "points": 5
+      },
+      {
+        "texte": "Icosaèdre",
+        "points": 5
+      },
+      {
+        "texte": "Ellipsoïde",
+        "points": 5
+      }
     ],
     "bombe": "Carré",
     "difficulte": 3
@@ -363,18 +1011,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 constellations",
     "reponses": [
-      { "texte": "Grande Ourse", "points": 1 },
-      { "texte": "Petite Ourse", "points": 1 },
-      { "texte": "Orion", "points": 1 },
-      { "texte": "Cassiopée", "points": 1 },
-      { "texte": "Lion", "points": 1 },
-      { "texte": "Taureau", "points": 2 },
-      { "texte": "Gémeaux", "points": 2 },
-      { "texte": "Balance", "points": 2 },
-      { "texte": "Scorpion", "points": 2 },
-      { "texte": "Sagittaire", "points": 5 },
-      { "texte": "Cygne", "points": 5 },
-      { "texte": "Pégase", "points": 5 }
+      {
+        "texte": "Grande Ourse",
+        "points": 1
+      },
+      {
+        "texte": "Petite Ourse",
+        "points": 1
+      },
+      {
+        "texte": "Orion",
+        "points": 1
+      },
+      {
+        "texte": "Cassiopée",
+        "points": 1
+      },
+      {
+        "texte": "Lion",
+        "points": 1
+      },
+      {
+        "texte": "Taureau",
+        "points": 2
+      },
+      {
+        "texte": "Gémeaux",
+        "points": 2
+      },
+      {
+        "texte": "Balance",
+        "points": 2
+      },
+      {
+        "texte": "Scorpion",
+        "points": 2
+      },
+      {
+        "texte": "Sagittaire",
+        "points": 5
+      },
+      {
+        "texte": "Cygne",
+        "points": 5
+      },
+      {
+        "texte": "Pégase",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 3
@@ -383,18 +1067,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 épices",
     "reponses": [
-      { "texte": "Poivre", "points": 1 },
-      { "texte": "Cannelle", "points": 1 },
-      { "texte": "Curcuma", "points": 1 },
-      { "texte": "Paprika", "points": 1 },
-      { "texte": "Gingembre", "points": 1 },
-      { "texte": "Cumin", "points": 2 },
-      { "texte": "Muscade", "points": 2 },
-      { "texte": "Safran", "points": 2 },
-      { "texte": "Clou de girofle", "points": 2 },
-      { "texte": "Cardamome", "points": 5 },
-      { "texte": "Anis étoilé", "points": 5 },
-      { "texte": "Baies roses", "points": 5 }
+      {
+        "texte": "Poivre",
+        "points": 1
+      },
+      {
+        "texte": "Cannelle",
+        "points": 1
+      },
+      {
+        "texte": "Curcuma",
+        "points": 1
+      },
+      {
+        "texte": "Paprika",
+        "points": 1
+      },
+      {
+        "texte": "Gingembre",
+        "points": 1
+      },
+      {
+        "texte": "Cumin",
+        "points": 2
+      },
+      {
+        "texte": "Muscade",
+        "points": 2
+      },
+      {
+        "texte": "Safran",
+        "points": 2
+      },
+      {
+        "texte": "Clou de girofle",
+        "points": 2
+      },
+      {
+        "texte": "Cardamome",
+        "points": 5
+      },
+      {
+        "texte": "Anis étoilé",
+        "points": 5
+      },
+      {
+        "texte": "Baies roses",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 3
@@ -403,18 +1123,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 métiers de l'alimentation",
     "reponses": [
-      { "texte": "Boulanger", "points": 1 },
-      { "texte": "Boucher", "points": 1 },
-      { "texte": "Pâtissier", "points": 1 },
-      { "texte": "Poissonnier", "points": 1 },
-      { "texte": "Cuisinier", "points": 1 },
-      { "texte": "Fromager", "points": 2 },
-      { "texte": "Charcutier", "points": 2 },
-      { "texte": "Épicier", "points": 2 },
-      { "texte": "Sommelier", "points": 2 },
-      { "texte": "Meunier", "points": 5 },
-      { "texte": "Œnologue", "points": 5 },
-      { "texte": "Glacier", "points": 5 }
+      {
+        "texte": "Boulanger",
+        "points": 1
+      },
+      {
+        "texte": "Boucher",
+        "points": 1
+      },
+      {
+        "texte": "Pâtissier",
+        "points": 1
+      },
+      {
+        "texte": "Poissonnier",
+        "points": 1
+      },
+      {
+        "texte": "Cuisinier",
+        "points": 1
+      },
+      {
+        "texte": "Fromager",
+        "points": 2
+      },
+      {
+        "texte": "Charcutier",
+        "points": 2
+      },
+      {
+        "texte": "Épicier",
+        "points": 2
+      },
+      {
+        "texte": "Sommelier",
+        "points": 2
+      },
+      {
+        "texte": "Meunier",
+        "points": 5
+      },
+      {
+        "texte": "Œnologue",
+        "points": 5
+      },
+      {
+        "texte": "Glacier",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 1
@@ -423,18 +1179,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 pièces d'une maison",
     "reponses": [
-      { "texte": "Cuisine", "points": 1 },
-      { "texte": "Chambre", "points": 1 },
-      { "texte": "Salon", "points": 1 },
-      { "texte": "Salle de bain", "points": 1 },
-      { "texte": "Salle à manger", "points": 1 },
-      { "texte": "Garage", "points": 2 },
-      { "texte": "Grenier", "points": 2 },
-      { "texte": "Cave", "points": 2 },
-      { "texte": "Bureau", "points": 2 },
-      { "texte": "Buanderie", "points": 5 },
-      { "texte": "Cellier", "points": 5 },
-      { "texte": "Véranda", "points": 5 }
+      {
+        "texte": "Cuisine",
+        "points": 1
+      },
+      {
+        "texte": "Chambre",
+        "points": 1
+      },
+      {
+        "texte": "Salon",
+        "points": 1
+      },
+      {
+        "texte": "Salle de bain",
+        "points": 1
+      },
+      {
+        "texte": "Salle à manger",
+        "points": 1
+      },
+      {
+        "texte": "Garage",
+        "points": 2
+      },
+      {
+        "texte": "Grenier",
+        "points": 2
+      },
+      {
+        "texte": "Cave",
+        "points": 2
+      },
+      {
+        "texte": "Bureau",
+        "points": 2
+      },
+      {
+        "texte": "Buanderie",
+        "points": 5
+      },
+      {
+        "texte": "Cellier",
+        "points": 5
+      },
+      {
+        "texte": "Véranda",
+        "points": 5
+      }
     ],
     "bombe": "Jardin",
     "difficulte": 1
@@ -443,18 +1235,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 meubles",
     "reponses": [
-      { "texte": "Table", "points": 1 },
-      { "texte": "Chaise", "points": 1 },
-      { "texte": "Lit", "points": 1 },
-      { "texte": "Canapé", "points": 1 },
-      { "texte": "Armoire", "points": 1 },
-      { "texte": "Fauteuil", "points": 2 },
-      { "texte": "Commode", "points": 2 },
-      { "texte": "Bureau", "points": 2 },
-      { "texte": "Bibliothèque", "points": 2 },
-      { "texte": "Vaisselier", "points": 5 },
-      { "texte": "Buffet", "points": 5 },
-      { "texte": "Coiffeuse", "points": 5 }
+      {
+        "texte": "Table",
+        "points": 1
+      },
+      {
+        "texte": "Chaise",
+        "points": 1
+      },
+      {
+        "texte": "Lit",
+        "points": 1
+      },
+      {
+        "texte": "Canapé",
+        "points": 1
+      },
+      {
+        "texte": "Armoire",
+        "points": 1
+      },
+      {
+        "texte": "Fauteuil",
+        "points": 2
+      },
+      {
+        "texte": "Commode",
+        "points": 2
+      },
+      {
+        "texte": "Bureau",
+        "points": 2
+      },
+      {
+        "texte": "Bibliothèque",
+        "points": 2
+      },
+      {
+        "texte": "Vaisselier",
+        "points": 5
+      },
+      {
+        "texte": "Buffet",
+        "points": 5
+      },
+      {
+        "texte": "Coiffeuse",
+        "points": 5
+      }
     ],
     "bombe": "Fenêtre",
     "difficulte": 1
@@ -463,18 +1291,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 ustensiles de cuisine",
     "reponses": [
-      { "texte": "Couteau", "points": 1 },
-      { "texte": "Casserole", "points": 1 },
-      { "texte": "Poêle", "points": 1 },
-      { "texte": "Marmite", "points": 1 },
-      { "texte": "Spatule", "points": 1 },
-      { "texte": "Fouet", "points": 2 },
-      { "texte": "Passoire", "points": 2 },
-      { "texte": "Râpe", "points": 2 },
-      { "texte": "Louche", "points": 2 },
-      { "texte": "Entonnoir", "points": 5 },
-      { "texte": "Planche à découper", "points": 5 },
-      { "texte": "Presse-ail", "points": 5 }
+      {
+        "texte": "Couteau",
+        "points": 1
+      },
+      {
+        "texte": "Casserole",
+        "points": 1
+      },
+      {
+        "texte": "Poêle",
+        "points": 1
+      },
+      {
+        "texte": "Marmite",
+        "points": 1
+      },
+      {
+        "texte": "Spatule",
+        "points": 1
+      },
+      {
+        "texte": "Fouet",
+        "points": 2
+      },
+      {
+        "texte": "Passoire",
+        "points": 2
+      },
+      {
+        "texte": "Râpe",
+        "points": 2
+      },
+      {
+        "texte": "Louche",
+        "points": 2
+      },
+      {
+        "texte": "Entonnoir",
+        "points": 5
+      },
+      {
+        "texte": "Planche à découper",
+        "points": 5
+      },
+      {
+        "texte": "Presse-ail",
+        "points": 5
+      }
     ],
     "bombe": "Lave-vaisselle",
     "difficulte": 1
@@ -483,18 +1347,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 animaux de compagnie",
     "reponses": [
-      { "texte": "Chien", "points": 1 },
-      { "texte": "Chat", "points": 1 },
-      { "texte": "Poisson rouge", "points": 1 },
-      { "texte": "Lapin", "points": 1 },
-      { "texte": "Hamster", "points": 1 },
-      { "texte": "Tortue", "points": 2 },
-      { "texte": "Perruche", "points": 2 },
-      { "texte": "Furet", "points": 2 },
-      { "texte": "Cochon d'Inde", "points": 2 },
-      { "texte": "Chinchilla", "points": 5 },
-      { "texte": "Gecko", "points": 5 },
-      { "texte": "Octodon", "points": 5 }
+      {
+        "texte": "Chien",
+        "points": 1
+      },
+      {
+        "texte": "Chat",
+        "points": 1
+      },
+      {
+        "texte": "Poisson rouge",
+        "points": 1
+      },
+      {
+        "texte": "Lapin",
+        "points": 1
+      },
+      {
+        "texte": "Hamster",
+        "points": 1
+      },
+      {
+        "texte": "Tortue",
+        "points": 2
+      },
+      {
+        "texte": "Perruche",
+        "points": 2
+      },
+      {
+        "texte": "Furet",
+        "points": 2
+      },
+      {
+        "texte": "Cochon d'Inde",
+        "points": 2
+      },
+      {
+        "texte": "Chinchilla",
+        "points": 5
+      },
+      {
+        "texte": "Gecko",
+        "points": 5
+      },
+      {
+        "texte": "Octodon",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 1
@@ -503,18 +1403,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 émotions",
     "reponses": [
-      { "texte": "Joie", "points": 1 },
-      { "texte": "Tristesse", "points": 1 },
-      { "texte": "Colère", "points": 1 },
-      { "texte": "Peur", "points": 1 },
-      { "texte": "Amour", "points": 1 },
-      { "texte": "Surprise", "points": 2 },
-      { "texte": "Dégoût", "points": 2 },
-      { "texte": "Jalousie", "points": 2 },
-      { "texte": "Honte", "points": 2 },
-      { "texte": "Ennui", "points": 5 },
-      { "texte": "Mépris", "points": 5 },
-      { "texte": "Nostalgie", "points": 5 }
+      {
+        "texte": "Joie",
+        "points": 1
+      },
+      {
+        "texte": "Tristesse",
+        "points": 1
+      },
+      {
+        "texte": "Colère",
+        "points": 1
+      },
+      {
+        "texte": "Peur",
+        "points": 1
+      },
+      {
+        "texte": "Amour",
+        "points": 1
+      },
+      {
+        "texte": "Surprise",
+        "points": 2
+      },
+      {
+        "texte": "Dégoût",
+        "points": 2
+      },
+      {
+        "texte": "Jalousie",
+        "points": 2
+      },
+      {
+        "texte": "Honte",
+        "points": 2
+      },
+      {
+        "texte": "Ennui",
+        "points": 5
+      },
+      {
+        "texte": "Mépris",
+        "points": 5
+      },
+      {
+        "texte": "Nostalgie",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 1
@@ -523,18 +1459,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 outils de bricolage",
     "reponses": [
-      { "texte": "Marteau", "points": 1 },
-      { "texte": "Tournevis", "points": 1 },
-      { "texte": "Scie", "points": 1 },
-      { "texte": "Perceuse", "points": 1 },
-      { "texte": "Pince", "points": 1 },
-      { "texte": "Clé à molette", "points": 2 },
-      { "texte": "Niveau", "points": 2 },
-      { "texte": "Mètre ruban", "points": 2 },
-      { "texte": "Visseuse", "points": 2 },
-      { "texte": "Burin", "points": 5 },
-      { "texte": "Rabot", "points": 5 },
-      { "texte": "Lime", "points": 5 }
+      {
+        "texte": "Marteau",
+        "points": 1
+      },
+      {
+        "texte": "Tournevis",
+        "points": 1
+      },
+      {
+        "texte": "Scie",
+        "points": 1
+      },
+      {
+        "texte": "Perceuse",
+        "points": 1
+      },
+      {
+        "texte": "Pince",
+        "points": 1
+      },
+      {
+        "texte": "Clé à molette",
+        "points": 2
+      },
+      {
+        "texte": "Niveau",
+        "points": 2
+      },
+      {
+        "texte": "Mètre ruban",
+        "points": 2
+      },
+      {
+        "texte": "Visseuse",
+        "points": 2
+      },
+      {
+        "texte": "Burin",
+        "points": 5
+      },
+      {
+        "texte": "Rabot",
+        "points": 5
+      },
+      {
+        "texte": "Lime",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -543,18 +1515,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 genres littéraires",
     "reponses": [
-      { "texte": "Roman", "points": 1 },
-      { "texte": "Poésie", "points": 1 },
-      { "texte": "Théâtre", "points": 1 },
-      { "texte": "Nouvelle", "points": 1 },
-      { "texte": "Bande dessinée", "points": 1 },
-      { "texte": "Conte", "points": 2 },
-      { "texte": "Essai", "points": 2 },
-      { "texte": "Biographie", "points": 2 },
-      { "texte": "Science-fiction", "points": 2 },
-      { "texte": "Policier", "points": 2 },
-      { "texte": "Autobiographie", "points": 5 },
-      { "texte": "Tragédie", "points": 5 }
+      {
+        "texte": "Roman",
+        "points": 1
+      },
+      {
+        "texte": "Poésie",
+        "points": 1
+      },
+      {
+        "texte": "Théâtre",
+        "points": 1
+      },
+      {
+        "texte": "Nouvelle",
+        "points": 1
+      },
+      {
+        "texte": "Bande dessinée",
+        "points": 1
+      },
+      {
+        "texte": "Conte",
+        "points": 2
+      },
+      {
+        "texte": "Essai",
+        "points": 2
+      },
+      {
+        "texte": "Biographie",
+        "points": 2
+      },
+      {
+        "texte": "Science-fiction",
+        "points": 2
+      },
+      {
+        "texte": "Policier",
+        "points": 2
+      },
+      {
+        "texte": "Autobiographie",
+        "points": 5
+      },
+      {
+        "texte": "Tragédie",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -563,18 +1571,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 personnages de contes de fées",
     "reponses": [
-      { "texte": "Cendrillon", "points": 1 },
-      { "texte": "Blanche-Neige", "points": 1 },
-      { "texte": "Pinocchio", "points": 1 },
-      { "texte": "Le Petit Chaperon rouge", "points": 1 },
-      { "texte": "Le Petit Poucet", "points": 1 },
-      { "texte": "Boucle d'or", "points": 2 },
-      { "texte": "Le Chat botté", "points": 2 },
-      { "texte": "Barbe-Bleue", "points": 2 },
-      { "texte": "Peau d'Âne", "points": 2 },
-      { "texte": "Riquet à la houppe", "points": 5 },
-      { "texte": "La Fée Carabosse", "points": 5 },
-      { "texte": "Ali Baba", "points": 5 }
+      {
+        "texte": "Cendrillon",
+        "points": 1
+      },
+      {
+        "texte": "Blanche-Neige",
+        "points": 1
+      },
+      {
+        "texte": "Pinocchio",
+        "points": 1
+      },
+      {
+        "texte": "Le Petit Chaperon rouge",
+        "points": 1
+      },
+      {
+        "texte": "Le Petit Poucet",
+        "points": 1
+      },
+      {
+        "texte": "Boucle d'or",
+        "points": 2
+      },
+      {
+        "texte": "Le Chat botté",
+        "points": 2
+      },
+      {
+        "texte": "Barbe-Bleue",
+        "points": 2
+      },
+      {
+        "texte": "Peau d'Âne",
+        "points": 2
+      },
+      {
+        "texte": "Riquet à la houppe",
+        "points": 5
+      },
+      {
+        "texte": "La Fée Carabosse",
+        "points": 5
+      },
+      {
+        "texte": "Ali Baba",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -583,18 +1627,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 jouets d'enfant",
     "reponses": [
-      { "texte": "Poupée", "points": 1 },
-      { "texte": "Voiture", "points": 1 },
-      { "texte": "Ballon", "points": 1 },
-      { "texte": "Puzzle", "points": 1 },
-      { "texte": "Cube", "points": 1 },
-      { "texte": "Toupie", "points": 2 },
-      { "texte": "Cerf-volant", "points": 2 },
-      { "texte": "Peluche", "points": 2 },
-      { "texte": "Billes", "points": 2 },
-      { "texte": "Diabolo", "points": 5 },
-      { "texte": "Yo-yo", "points": 5 },
-      { "texte": "Dînette", "points": 5 }
+      {
+        "texte": "Poupée",
+        "points": 1
+      },
+      {
+        "texte": "Voiture",
+        "points": 1
+      },
+      {
+        "texte": "Ballon",
+        "points": 1
+      },
+      {
+        "texte": "Puzzle",
+        "points": 1
+      },
+      {
+        "texte": "Cube",
+        "points": 1
+      },
+      {
+        "texte": "Toupie",
+        "points": 2
+      },
+      {
+        "texte": "Cerf-volant",
+        "points": 2
+      },
+      {
+        "texte": "Peluche",
+        "points": 2
+      },
+      {
+        "texte": "Billes",
+        "points": 2
+      },
+      {
+        "texte": "Diabolo",
+        "points": 5
+      },
+      {
+        "texte": "Yo-yo",
+        "points": 5
+      },
+      {
+        "texte": "Dînette",
+        "points": 5
+      }
     ],
     "bombe": "Tétine",
     "difficulte": 2
@@ -603,18 +1683,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 couvre-chefs",
     "reponses": [
-      { "texte": "Casquette", "points": 1 },
-      { "texte": "Bonnet", "points": 1 },
-      { "texte": "Béret", "points": 1 },
-      { "texte": "Chapeau de paille", "points": 1 },
-      { "texte": "Chapeau melon", "points": 1 },
-      { "texte": "Haut-de-forme", "points": 2 },
-      { "texte": "Canotier", "points": 2 },
-      { "texte": "Casque", "points": 2 },
-      { "texte": "Sombrero", "points": 2 },
-      { "texte": "Kippa", "points": 5 },
-      { "texte": "Turban", "points": 5 },
-      { "texte": "Bicorne", "points": 5 }
+      {
+        "texte": "Casquette",
+        "points": 1
+      },
+      {
+        "texte": "Bonnet",
+        "points": 1
+      },
+      {
+        "texte": "Béret",
+        "points": 1
+      },
+      {
+        "texte": "Chapeau de paille",
+        "points": 1
+      },
+      {
+        "texte": "Chapeau melon",
+        "points": 1
+      },
+      {
+        "texte": "Haut-de-forme",
+        "points": 2
+      },
+      {
+        "texte": "Canotier",
+        "points": 2
+      },
+      {
+        "texte": "Casque",
+        "points": 2
+      },
+      {
+        "texte": "Sombrero",
+        "points": 2
+      },
+      {
+        "texte": "Kippa",
+        "points": 5
+      },
+      {
+        "texte": "Turban",
+        "points": 5
+      },
+      {
+        "texte": "Bicorne",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -623,18 +1739,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 fournitures scolaires",
     "reponses": [
-      { "texte": "Cahier", "points": 1 },
-      { "texte": "Stylo", "points": 1 },
-      { "texte": "Crayon", "points": 1 },
-      { "texte": "Gomme", "points": 1 },
-      { "texte": "Règle", "points": 1 },
-      { "texte": "Trousse", "points": 2 },
-      { "texte": "Cartable", "points": 2 },
-      { "texte": "Ciseaux", "points": 2 },
-      { "texte": "Colle", "points": 2 },
-      { "texte": "Compas", "points": 5 },
-      { "texte": "Équerre", "points": 5 },
-      { "texte": "Rapporteur", "points": 5 }
+      {
+        "texte": "Cahier",
+        "points": 1
+      },
+      {
+        "texte": "Stylo",
+        "points": 1
+      },
+      {
+        "texte": "Crayon",
+        "points": 1
+      },
+      {
+        "texte": "Gomme",
+        "points": 1
+      },
+      {
+        "texte": "Règle",
+        "points": 1
+      },
+      {
+        "texte": "Trousse",
+        "points": 2
+      },
+      {
+        "texte": "Cartable",
+        "points": 2
+      },
+      {
+        "texte": "Ciseaux",
+        "points": 2
+      },
+      {
+        "texte": "Colle",
+        "points": 2
+      },
+      {
+        "texte": "Compas",
+        "points": 5
+      },
+      {
+        "texte": "Équerre",
+        "points": 5
+      },
+      {
+        "texte": "Rapporteur",
+        "points": 5
+      }
     ],
     "bombe": "Téléphone",
     "difficulte": 2
@@ -643,18 +1795,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 métiers du spectacle",
     "reponses": [
-      { "texte": "Acteur", "points": 1 },
-      { "texte": "Chanteur", "points": 1 },
-      { "texte": "Danseur", "points": 1 },
-      { "texte": "Musicien", "points": 1 },
-      { "texte": "Magicien", "points": 1 },
-      { "texte": "Clown", "points": 2 },
-      { "texte": "Metteur en scène", "points": 2 },
-      { "texte": "Humoriste", "points": 2 },
-      { "texte": "Acrobate", "points": 2 },
-      { "texte": "Marionnettiste", "points": 5 },
-      { "texte": "Bruiteur", "points": 5 },
-      { "texte": "Souffleur", "points": 5 }
+      {
+        "texte": "Acteur",
+        "points": 1
+      },
+      {
+        "texte": "Chanteur",
+        "points": 1
+      },
+      {
+        "texte": "Danseur",
+        "points": 1
+      },
+      {
+        "texte": "Musicien",
+        "points": 1
+      },
+      {
+        "texte": "Magicien",
+        "points": 1
+      },
+      {
+        "texte": "Clown",
+        "points": 2
+      },
+      {
+        "texte": "Metteur en scène",
+        "points": 2
+      },
+      {
+        "texte": "Humoriste",
+        "points": 2
+      },
+      {
+        "texte": "Acrobate",
+        "points": 2
+      },
+      {
+        "texte": "Marionnettiste",
+        "points": 5
+      },
+      {
+        "texte": "Bruiteur",
+        "points": 5
+      },
+      {
+        "texte": "Souffleur",
+        "points": 5
+      }
     ],
     "bombe": "Spectateur",
     "difficulte": 2
@@ -663,18 +1851,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 matières textiles",
     "reponses": [
-      { "texte": "Coton", "points": 1 },
-      { "texte": "Laine", "points": 1 },
-      { "texte": "Soie", "points": 1 },
-      { "texte": "Lin", "points": 1 },
-      { "texte": "Velours", "points": 1 },
-      { "texte": "Polyester", "points": 2 },
-      { "texte": "Nylon", "points": 2 },
-      { "texte": "Satin", "points": 2 },
-      { "texte": "Dentelle", "points": 2 },
-      { "texte": "Tweed", "points": 5 },
-      { "texte": "Mousseline", "points": 5 },
-      { "texte": "Cachemire", "points": 5 }
+      {
+        "texte": "Coton",
+        "points": 1
+      },
+      {
+        "texte": "Laine",
+        "points": 1
+      },
+      {
+        "texte": "Soie",
+        "points": 1
+      },
+      {
+        "texte": "Lin",
+        "points": 1
+      },
+      {
+        "texte": "Velours",
+        "points": 1
+      },
+      {
+        "texte": "Polyester",
+        "points": 2
+      },
+      {
+        "texte": "Nylon",
+        "points": 2
+      },
+      {
+        "texte": "Satin",
+        "points": 2
+      },
+      {
+        "texte": "Dentelle",
+        "points": 2
+      },
+      {
+        "texte": "Tweed",
+        "points": 5
+      },
+      {
+        "texte": "Mousseline",
+        "points": 5
+      },
+      {
+        "texte": "Cachemire",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -683,18 +1907,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 dieux de la mythologie nordique",
     "reponses": [
-      { "texte": "Odin", "points": 1 },
-      { "texte": "Thor", "points": 1 },
-      { "texte": "Loki", "points": 1 },
-      { "texte": "Freya", "points": 1 },
-      { "texte": "Frigg", "points": 2 },
-      { "texte": "Heimdall", "points": 2 },
-      { "texte": "Tyr", "points": 2 },
-      { "texte": "Balder", "points": 2 },
-      { "texte": "Njörd", "points": 2 },
-      { "texte": "Hel", "points": 5 },
-      { "texte": "Freyr", "points": 5 },
-      { "texte": "Skadi", "points": 5 }
+      {
+        "texte": "Odin",
+        "points": 1
+      },
+      {
+        "texte": "Thor",
+        "points": 1
+      },
+      {
+        "texte": "Loki",
+        "points": 1
+      },
+      {
+        "texte": "Freya",
+        "points": 1
+      },
+      {
+        "texte": "Frigg",
+        "points": 2
+      },
+      {
+        "texte": "Heimdall",
+        "points": 2
+      },
+      {
+        "texte": "Tyr",
+        "points": 2
+      },
+      {
+        "texte": "Balder",
+        "points": 2
+      },
+      {
+        "texte": "Njörd",
+        "points": 2
+      },
+      {
+        "texte": "Hel",
+        "points": 5
+      },
+      {
+        "texte": "Freyr",
+        "points": 5
+      },
+      {
+        "texte": "Skadi",
+        "points": 5
+      }
     ],
     "bombe": "Zeus",
     "difficulte": 3
@@ -703,18 +1963,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 lettres de l'alphabet grec",
     "reponses": [
-      { "texte": "Alpha", "points": 1 },
-      { "texte": "Bêta", "points": 1 },
-      { "texte": "Gamma", "points": 1 },
-      { "texte": "Delta", "points": 1 },
-      { "texte": "Oméga", "points": 1 },
-      { "texte": "Epsilon", "points": 2 },
-      { "texte": "Zêta", "points": 2 },
-      { "texte": "Thêta", "points": 2 },
-      { "texte": "Lambda", "points": 2 },
-      { "texte": "Upsilon", "points": 5 },
-      { "texte": "Xi", "points": 5 },
-      { "texte": "Phi", "points": 5 }
+      {
+        "texte": "Alpha",
+        "points": 1
+      },
+      {
+        "texte": "Bêta",
+        "points": 1
+      },
+      {
+        "texte": "Gamma",
+        "points": 1
+      },
+      {
+        "texte": "Delta",
+        "points": 1
+      },
+      {
+        "texte": "Oméga",
+        "points": 1
+      },
+      {
+        "texte": "Epsilon",
+        "points": 2
+      },
+      {
+        "texte": "Zêta",
+        "points": 2
+      },
+      {
+        "texte": "Thêta",
+        "points": 2
+      },
+      {
+        "texte": "Lambda",
+        "points": 2
+      },
+      {
+        "texte": "Upsilon",
+        "points": 5
+      },
+      {
+        "texte": "Xi",
+        "points": 5
+      },
+      {
+        "texte": "Phi",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 3
@@ -723,18 +2019,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 instruments de mesure",
     "reponses": [
-      { "texte": "Thermomètre", "points": 1 },
-      { "texte": "Balance", "points": 1 },
-      { "texte": "Règle", "points": 1 },
-      { "texte": "Chronomètre", "points": 1 },
-      { "texte": "Mètre ruban", "points": 1 },
-      { "texte": "Baromètre", "points": 2 },
-      { "texte": "Niveau à bulle", "points": 2 },
-      { "texte": "Voltmètre", "points": 2 },
-      { "texte": "Ampèremètre", "points": 2 },
-      { "texte": "Hygromètre", "points": 5 },
-      { "texte": "Anémomètre", "points": 5 },
-      { "texte": "Luxmètre", "points": 5 }
+      {
+        "texte": "Thermomètre",
+        "points": 1
+      },
+      {
+        "texte": "Balance",
+        "points": 1
+      },
+      {
+        "texte": "Règle",
+        "points": 1
+      },
+      {
+        "texte": "Chronomètre",
+        "points": 1
+      },
+      {
+        "texte": "Mètre ruban",
+        "points": 1
+      },
+      {
+        "texte": "Baromètre",
+        "points": 2
+      },
+      {
+        "texte": "Niveau à bulle",
+        "points": 2
+      },
+      {
+        "texte": "Voltmètre",
+        "points": 2
+      },
+      {
+        "texte": "Ampèremètre",
+        "points": 2
+      },
+      {
+        "texte": "Hygromètre",
+        "points": 5
+      },
+      {
+        "texte": "Anémomètre",
+        "points": 5
+      },
+      {
+        "texte": "Luxmètre",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 3
@@ -743,18 +2075,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 figures de style",
     "reponses": [
-      { "texte": "Métaphore", "points": 1 },
-      { "texte": "Comparaison", "points": 1 },
-      { "texte": "Hyperbole", "points": 1 },
-      { "texte": "Personnification", "points": 1 },
-      { "texte": "Énumération", "points": 1 },
-      { "texte": "Antithèse", "points": 2 },
-      { "texte": "Oxymore", "points": 2 },
-      { "texte": "Litote", "points": 2 },
-      { "texte": "Allitération", "points": 2 },
-      { "texte": "Anaphore", "points": 5 },
-      { "texte": "Métonymie", "points": 5 },
-      { "texte": "Synecdoque", "points": 5 }
+      {
+        "texte": "Métaphore",
+        "points": 1
+      },
+      {
+        "texte": "Comparaison",
+        "points": 1
+      },
+      {
+        "texte": "Hyperbole",
+        "points": 1
+      },
+      {
+        "texte": "Personnification",
+        "points": 1
+      },
+      {
+        "texte": "Énumération",
+        "points": 1
+      },
+      {
+        "texte": "Antithèse",
+        "points": 2
+      },
+      {
+        "texte": "Oxymore",
+        "points": 2
+      },
+      {
+        "texte": "Litote",
+        "points": 2
+      },
+      {
+        "texte": "Allitération",
+        "points": 2
+      },
+      {
+        "texte": "Anaphore",
+        "points": 5
+      },
+      {
+        "texte": "Métonymie",
+        "points": 5
+      },
+      {
+        "texte": "Synecdoque",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 3
@@ -763,18 +2131,54 @@
     "theme": "culture-generale",
     "question": "Cite 9 temps ou modes de la conjugaison française",
     "reponses": [
-      { "texte": "Présent", "points": 1 },
-      { "texte": "Imparfait", "points": 1 },
-      { "texte": "Passé composé", "points": 1 },
-      { "texte": "Passé simple", "points": 1 },
-      { "texte": "Futur simple", "points": 1 },
-      { "texte": "Conditionnel", "points": 2 },
-      { "texte": "Subjonctif", "points": 2 },
-      { "texte": "Impératif", "points": 2 },
-      { "texte": "Plus-que-parfait", "points": 2 },
-      { "texte": "Passé antérieur", "points": 5 },
-      { "texte": "Futur antérieur", "points": 5 },
-      { "texte": "Gérondif", "points": 5 }
+      {
+        "texte": "Présent",
+        "points": 1
+      },
+      {
+        "texte": "Imparfait",
+        "points": 1
+      },
+      {
+        "texte": "Passé composé",
+        "points": 1
+      },
+      {
+        "texte": "Passé simple",
+        "points": 1
+      },
+      {
+        "texte": "Futur simple",
+        "points": 1
+      },
+      {
+        "texte": "Conditionnel",
+        "points": 2
+      },
+      {
+        "texte": "Subjonctif",
+        "points": 2
+      },
+      {
+        "texte": "Impératif",
+        "points": 2
+      },
+      {
+        "texte": "Plus-que-parfait",
+        "points": 2
+      },
+      {
+        "texte": "Passé antérieur",
+        "points": 5
+      },
+      {
+        "texte": "Futur antérieur",
+        "points": 5
+      },
+      {
+        "texte": "Gérondif",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 3
@@ -783,20 +2187,616 @@
     "theme": "culture-generale",
     "question": "Cite 9 monstres ou créatures de la mythologie grecque",
     "reponses": [
-      { "texte": "Minotaure", "points": 1 },
-      { "texte": "Méduse", "points": 1 },
-      { "texte": "Cyclope", "points": 1 },
-      { "texte": "Hydre", "points": 1 },
-      { "texte": "Cerbère", "points": 1 },
-      { "texte": "Chimère", "points": 2 },
-      { "texte": "Sphinx", "points": 2 },
-      { "texte": "Centaure", "points": 2 },
-      { "texte": "Pégase", "points": 2 },
-      { "texte": "Harpie", "points": 5 },
-      { "texte": "Griffon", "points": 5 },
-      { "texte": "Typhon", "points": 5 }
+      {
+        "texte": "Minotaure",
+        "points": 1
+      },
+      {
+        "texte": "Méduse",
+        "points": 1
+      },
+      {
+        "texte": "Cyclope",
+        "points": 1
+      },
+      {
+        "texte": "Hydre",
+        "points": 1
+      },
+      {
+        "texte": "Cerbère",
+        "points": 1
+      },
+      {
+        "texte": "Chimère",
+        "points": 2
+      },
+      {
+        "texte": "Sphinx",
+        "points": 2
+      },
+      {
+        "texte": "Centaure",
+        "points": 2
+      },
+      {
+        "texte": "Pégase",
+        "points": 2
+      },
+      {
+        "texte": "Harpie",
+        "points": 5
+      },
+      {
+        "texte": "Griffon",
+        "points": 5
+      },
+      {
+        "texte": "Typhon",
+        "points": 5
+      }
     ],
     "bombe": "Ulysse",
+    "difficulte": 3
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 divinités de la mythologie romaine",
+    "reponses": [
+      {
+        "texte": "Jupiter",
+        "points": 1
+      },
+      {
+        "texte": "Neptune",
+        "points": 1
+      },
+      {
+        "texte": "Mars",
+        "points": 1
+      },
+      {
+        "texte": "Vénus",
+        "points": 1
+      },
+      {
+        "texte": "Junon",
+        "points": 2
+      },
+      {
+        "texte": "Minerve",
+        "points": 2
+      },
+      {
+        "texte": "Apollon",
+        "points": 2
+      },
+      {
+        "texte": "Diane",
+        "points": 2
+      },
+      {
+        "texte": "Mercure",
+        "points": 2
+      },
+      {
+        "texte": "Vulcain",
+        "points": 5
+      },
+      {
+        "texte": "Cérès",
+        "points": 5
+      },
+      {
+        "texte": "Bacchus",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 langues asiatiques",
+    "reponses": [
+      {
+        "texte": "Chinois",
+        "points": 1
+      },
+      {
+        "texte": "Japonais",
+        "points": 1
+      },
+      {
+        "texte": "Hindi",
+        "points": 1
+      },
+      {
+        "texte": "Coréen",
+        "points": 1
+      },
+      {
+        "texte": "Thaï",
+        "points": 1
+      },
+      {
+        "texte": "Indonésien",
+        "points": 2
+      },
+      {
+        "texte": "Vietnamien",
+        "points": 2
+      },
+      {
+        "texte": "Turc",
+        "points": 2
+      },
+      {
+        "texte": "Persan",
+        "points": 2
+      },
+      {
+        "texte": "Ourdou",
+        "points": 5
+      },
+      {
+        "texte": "Bengali",
+        "points": 5
+      },
+      {
+        "texte": "Mongol",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 signes ou symboles présents sur un clavier d'ordinateur",
+    "reponses": [
+      {
+        "texte": "Arobase",
+        "points": 1
+      },
+      {
+        "texte": "Dièse",
+        "points": 1
+      },
+      {
+        "texte": "Pourcent",
+        "points": 1
+      },
+      {
+        "texte": "Point d'interrogation",
+        "points": 1
+      },
+      {
+        "texte": "Point d'exclamation",
+        "points": 1
+      },
+      {
+        "texte": "Dollar",
+        "points": 2
+      },
+      {
+        "texte": "Astérisque",
+        "points": 2
+      },
+      {
+        "texte": "Point-virgule",
+        "points": 2
+      },
+      {
+        "texte": "Deux-points",
+        "points": 2
+      },
+      {
+        "texte": "Esperluette",
+        "points": 5
+      },
+      {
+        "texte": "Parenthèses",
+        "points": 5
+      },
+      {
+        "texte": "Barre oblique",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 choses ou situations considérées comme portant malheur",
+    "reponses": [
+      {
+        "texte": "Chat noir",
+        "points": 1
+      },
+      {
+        "texte": "Miroir brisé",
+        "points": 1
+      },
+      {
+        "texte": "Passer sous une échelle",
+        "points": 1
+      },
+      {
+        "texte": "Nombre 13",
+        "points": 1
+      },
+      {
+        "texte": "Vendredi 13",
+        "points": 1
+      },
+      {
+        "texte": "Sel renversé",
+        "points": 2
+      },
+      {
+        "texte": "Parapluie ouvert en intérieur",
+        "points": 2
+      },
+      {
+        "texte": "Chaussures sur la table",
+        "points": 2
+      },
+      {
+        "texte": "Couteau offert",
+        "points": 2
+      },
+      {
+        "texte": "Treize à table",
+        "points": 5
+      },
+      {
+        "texte": "Chouette",
+        "points": 5
+      },
+      {
+        "texte": "Corbeau",
+        "points": 5
+      }
+    ],
+    "bombe": "Trèfle à quatre feuilles",
+    "difficulte": 2
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 anglicismes courants en français",
+    "reponses": [
+      {
+        "texte": "Week-end",
+        "points": 1
+      },
+      {
+        "texte": "Parking",
+        "points": 1
+      },
+      {
+        "texte": "Shopping",
+        "points": 1
+      },
+      {
+        "texte": "Sandwich",
+        "points": 1
+      },
+      {
+        "texte": "Selfie",
+        "points": 1
+      },
+      {
+        "texte": "Toast",
+        "points": 2
+      },
+      {
+        "texte": "Ticket",
+        "points": 2
+      },
+      {
+        "texte": "Email",
+        "points": 2
+      },
+      {
+        "texte": "Pull",
+        "points": 2
+      },
+      {
+        "texte": "Slogan",
+        "points": 5
+      },
+      {
+        "texte": "Camping",
+        "points": 5
+      },
+      {
+        "texte": "Coach",
+        "points": 5
+      }
+    ],
+    "bombe": "Ordinateur",
+    "difficulte": 2
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 prix littéraires français",
+    "reponses": [
+      {
+        "texte": "Prix Goncourt",
+        "points": 1
+      },
+      {
+        "texte": "Prix Renaudot",
+        "points": 1
+      },
+      {
+        "texte": "Prix Femina",
+        "points": 1
+      },
+      {
+        "texte": "Prix Médicis",
+        "points": 1
+      },
+      {
+        "texte": "Prix Interallié",
+        "points": 2
+      },
+      {
+        "texte": "Prix Goncourt des lycéens",
+        "points": 2
+      },
+      {
+        "texte": "Prix Fnac",
+        "points": 2
+      },
+      {
+        "texte": "Prix Livre Inter",
+        "points": 2
+      },
+      {
+        "texte": "Prix de l'Académie française",
+        "points": 2
+      },
+      {
+        "texte": "Prix Décembre",
+        "points": 5
+      },
+      {
+        "texte": "Prix Wepler",
+        "points": 5
+      },
+      {
+        "texte": "Prix Jean Giono",
+        "points": 5
+      }
+    ],
+    "bombe": "Prix Nobel de littérature",
+    "difficulte": 3
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 unités de mesure de temps",
+    "reponses": [
+      {
+        "texte": "Seconde",
+        "points": 1
+      },
+      {
+        "texte": "Minute",
+        "points": 1
+      },
+      {
+        "texte": "Heure",
+        "points": 1
+      },
+      {
+        "texte": "Jour",
+        "points": 1
+      },
+      {
+        "texte": "Semaine",
+        "points": 1
+      },
+      {
+        "texte": "Mois",
+        "points": 2
+      },
+      {
+        "texte": "Année",
+        "points": 2
+      },
+      {
+        "texte": "Siècle",
+        "points": 2
+      },
+      {
+        "texte": "Décennie",
+        "points": 2
+      },
+      {
+        "texte": "Trimestre",
+        "points": 5
+      },
+      {
+        "texte": "Millénaire",
+        "points": 5
+      },
+      {
+        "texte": "Lustre",
+        "points": 5
+      }
+    ],
+    "bombe": "Année-lumière",
+    "difficulte": 1
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 animaux détenant un record du monde",
+    "reponses": [
+      {
+        "texte": "Guépard",
+        "points": 1
+      },
+      {
+        "texte": "Baleine bleue",
+        "points": 1
+      },
+      {
+        "texte": "Girafe",
+        "points": 1
+      },
+      {
+        "texte": "Éléphant d'Afrique",
+        "points": 1
+      },
+      {
+        "texte": "Autruche",
+        "points": 1
+      },
+      {
+        "texte": "Albatros",
+        "points": 2
+      },
+      {
+        "texte": "Colibri",
+        "points": 2
+      },
+      {
+        "texte": "Crocodile marin",
+        "points": 2
+      },
+      {
+        "texte": "Requin-baleine",
+        "points": 2
+      },
+      {
+        "texte": "Grenouille goliath",
+        "points": 5
+      },
+      {
+        "texte": "Cachalot",
+        "points": 5
+      },
+      {
+        "texte": "Tortue luth",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 systèmes d'écriture ou alphabets",
+    "reponses": [
+      {
+        "texte": "Alphabet latin",
+        "points": 1
+      },
+      {
+        "texte": "Alphabet grec",
+        "points": 1
+      },
+      {
+        "texte": "Alphabet cyrillique",
+        "points": 1
+      },
+      {
+        "texte": "Alphabet arabe",
+        "points": 1
+      },
+      {
+        "texte": "Alphabet hébreu",
+        "points": 1
+      },
+      {
+        "texte": "Caractères chinois",
+        "points": 2
+      },
+      {
+        "texte": "Runes",
+        "points": 2
+      },
+      {
+        "texte": "Braille",
+        "points": 2
+      },
+      {
+        "texte": "Hiéroglyphes",
+        "points": 2
+      },
+      {
+        "texte": "Cunéiforme",
+        "points": 5
+      },
+      {
+        "texte": "Devanagari",
+        "points": 5
+      },
+      {
+        "texte": "Alphabet coréen",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "culture-generale",
+    "question": "Cite 9 expressions françaises contenant le mot « tête »",
+    "reponses": [
+      {
+        "texte": "Coup de tête",
+        "points": 1
+      },
+      {
+        "texte": "Tête à tête",
+        "points": 1
+      },
+      {
+        "texte": "Perdre la tête",
+        "points": 1
+      },
+      {
+        "texte": "Faire la tête",
+        "points": 1
+      },
+      {
+        "texte": "Sans queue ni tête",
+        "points": 1
+      },
+      {
+        "texte": "Tête en l'air",
+        "points": 2
+      },
+      {
+        "texte": "Tête de mule",
+        "points": 2
+      },
+      {
+        "texte": "Tête de linotte",
+        "points": 2
+      },
+      {
+        "texte": "Avoir la grosse tête",
+        "points": 2
+      },
+      {
+        "texte": "Se creuser la tête",
+        "points": 5
+      },
+      {
+        "texte": "Avoir la tête dure",
+        "points": 5
+      },
+      {
+        "texte": "Tête brûlée",
+        "points": 5
+      }
+    ],
+    "bombe": null,
     "difficulte": 3
   }
 ]

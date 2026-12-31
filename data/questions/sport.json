@@ -720,7 +720,7 @@
         "points": 5
       },
       {
-        "texte": "Polo",
+        "texte": "Football américain",
         "points": 5
       }
     ],
@@ -1849,62 +1849,6 @@
   },
   {
     "theme": "sport",
-    "question": "Cite 9 golfeurs vainqueurs d'un tournoi du Grand Chelem",
-    "reponses": [
-      {
-        "texte": "Tiger Woods",
-        "points": 1
-      },
-      {
-        "texte": "Jack Nicklaus",
-        "points": 1
-      },
-      {
-        "texte": "Arnold Palmer",
-        "points": 1
-      },
-      {
-        "texte": "Phil Mickelson",
-        "points": 1
-      },
-      {
-        "texte": "Rory McIlroy",
-        "points": 1
-      },
-      {
-        "texte": "Gary Player",
-        "points": 2
-      },
-      {
-        "texte": "Tom Watson",
-        "points": 2
-      },
-      {
-        "texte": "Seve Ballesteros",
-        "points": 2
-      },
-      {
-        "texte": "Nick Faldo",
-        "points": 2
-      },
-      {
-        "texte": "Dustin Johnson",
-        "points": 2
-      },
-      {
-        "texte": "Bobby Jones",
-        "points": 5
-      },
-      {
-        "texte": "Greg Norman",
-        "points": 5
-      }
-    ],
-    "bombe": "Michael Jordan",
-    "difficulte": 2
-  },
-  {
-    "theme": "sport",
     "question": "Cite 9 handballeurs français célèbres",
     "reponses": [
       {
@@ -2070,62 +2014,6 @@
     ],
     "bombe": null,
     "difficulte": 1
-  },
-  {
-    "theme": "sport",
-    "question": "Cite 9 disciplines équestres",
-    "reponses": [
-      {
-        "texte": "Saut d'obstacles",
-        "points": 1
-      },
-      {
-        "texte": "Dressage",
-        "points": 1
-      },
-      {
-        "texte": "Concours complet",
-        "points": 1
-      },
-      {
-        "texte": "Polo",
-        "points": 1
-      },
-      {
-        "texte": "Attelage",
-        "points": 1
-      },
-      {
-        "texte": "Endurance",
-        "points": 2
-      },
-      {
-        "texte": "Voltige",
-        "points": 2
-      },
-      {
-        "texte": "Horse-ball",
-        "points": 2
-      },
-      {
-        "texte": "Reining",
-        "points": 2
-      },
-      {
-        "texte": "Working equitation",
-        "points": 2
-      },
-      {
-        "texte": "TREC",
-        "points": 5
-      },
-      {
-        "texte": "Doma vaquera",
-        "points": 5
-      }
-    ],
-    "bombe": null,
-    "difficulte": 3
   },
   {
     "theme": "sport",
@@ -2406,118 +2294,6 @@
     ],
     "bombe": "Karim Benzema",
     "difficulte": 1
-  },
-  {
-    "theme": "sport",
-    "question": "Cite 9 joueurs passés par le Stade Rennais",
-    "reponses": [
-      {
-        "texte": "Ousmane Dembélé",
-        "points": 1
-      },
-      {
-        "texte": "Eduardo Camavinga",
-        "points": 1
-      },
-      {
-        "texte": "Petr Čech",
-        "points": 1
-      },
-      {
-        "texte": "Yoann Gourcuff",
-        "points": 1
-      },
-      {
-        "texte": "Yann M'Vila",
-        "points": 1
-      },
-      {
-        "texte": "Sylvain Wiltord",
-        "points": 2
-      },
-      {
-        "texte": "Jimmy Briand",
-        "points": 2
-      },
-      {
-        "texte": "Mickaël Silvestre",
-        "points": 2
-      },
-      {
-        "texte": "Benoît Costil",
-        "points": 2
-      },
-      {
-        "texte": "Romain Danzé",
-        "points": 2
-      },
-      {
-        "texte": "Sylvain Marveaux",
-        "points": 5
-      },
-      {
-        "texte": "Nicolas Douchez",
-        "points": 5
-      }
-    ],
-    "bombe": "Hugo Lloris",
-    "difficulte": 2
-  },
-  {
-    "theme": "sport",
-    "question": "Cite 9 entraîneurs ayant dirigé le Stade Rennais",
-    "reponses": [
-      {
-        "texte": "Julien Stéphan",
-        "points": 1
-      },
-      {
-        "texte": "Frédéric Antonetti",
-        "points": 1
-      },
-      {
-        "texte": "Christian Gourcuff",
-        "points": 1
-      },
-      {
-        "texte": "Philippe Montanier",
-        "points": 1
-      },
-      {
-        "texte": "Bruno Génésio",
-        "points": 1
-      },
-      {
-        "texte": "Paul Le Guen",
-        "points": 2
-      },
-      {
-        "texte": "Sabri Lamouchi",
-        "points": 2
-      },
-      {
-        "texte": "Guy Lacombe",
-        "points": 2
-      },
-      {
-        "texte": "László Bölöni",
-        "points": 2
-      },
-      {
-        "texte": "Rolland Courbis",
-        "points": 2
-      },
-      {
-        "texte": "Jorge Sampaoli",
-        "points": 5
-      },
-      {
-        "texte": "Jean Prouff",
-        "points": 5
-      }
-    ],
-    "bombe": null,
-    "difficulte": 3
   },
   {
     "theme": "sport",
@@ -3913,6 +3689,790 @@
       },
       {
         "texte": "400 m 4 nages",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 joueurs de l'équipe de France finaliste de la Coupe du monde 2022",
+    "reponses": [
+      {
+        "texte": "Kylian Mbappé",
+        "points": 1
+      },
+      {
+        "texte": "Antoine Griezmann",
+        "points": 1
+      },
+      {
+        "texte": "Olivier Giroud",
+        "points": 1
+      },
+      {
+        "texte": "Hugo Lloris",
+        "points": 1
+      },
+      {
+        "texte": "Ousmane Dembélé",
+        "points": 1
+      },
+      {
+        "texte": "Aurélien Tchouaméni",
+        "points": 2
+      },
+      {
+        "texte": "Adrien Rabiot",
+        "points": 2
+      },
+      {
+        "texte": "Raphaël Varane",
+        "points": 2
+      },
+      {
+        "texte": "Jules Koundé",
+        "points": 2
+      },
+      {
+        "texte": "Dayot Upamecano",
+        "points": 2
+      },
+      {
+        "texte": "Axel Disasi",
+        "points": 5
+      },
+      {
+        "texte": "Randal Kolo Muani",
+        "points": 5
+      }
+    ],
+    "bombe": "N'Golo Kanté",
+    "difficulte": 1
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 sélectionneurs de l'équipe de France de football",
+    "reponses": [
+      {
+        "texte": "Didier Deschamps",
+        "points": 1
+      },
+      {
+        "texte": "Raymond Domenech",
+        "points": 1
+      },
+      {
+        "texte": "Michel Platini",
+        "points": 1
+      },
+      {
+        "texte": "Aimé Jacquet",
+        "points": 1
+      },
+      {
+        "texte": "Michel Hidalgo",
+        "points": 1
+      },
+      {
+        "texte": "Roger Lemerre",
+        "points": 2
+      },
+      {
+        "texte": "Laurent Blanc",
+        "points": 2
+      },
+      {
+        "texte": "Jacques Santini",
+        "points": 2
+      },
+      {
+        "texte": "Henri Michel",
+        "points": 2
+      },
+      {
+        "texte": "Gérard Houllier",
+        "points": 2
+      },
+      {
+        "texte": "Albert Batteux",
+        "points": 5
+      },
+      {
+        "texte": "Henri Guérin",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 entraîneurs qu'a connus le PSG",
+    "reponses": [
+      {
+        "texte": "Luis Enrique",
+        "points": 1
+      },
+      {
+        "texte": "Thomas Tuchel",
+        "points": 1
+      },
+      {
+        "texte": "Unai Emery",
+        "points": 1
+      },
+      {
+        "texte": "Carlo Ancelotti",
+        "points": 1
+      },
+      {
+        "texte": "Laurent Blanc",
+        "points": 1
+      },
+      {
+        "texte": "Mauricio Pochettino",
+        "points": 2
+      },
+      {
+        "texte": "Christophe Galtier",
+        "points": 2
+      },
+      {
+        "texte": "Antoine Kombouaré",
+        "points": 2
+      },
+      {
+        "texte": "Luis Fernandez",
+        "points": 2
+      },
+      {
+        "texte": "Paul Le Guen",
+        "points": 2
+      },
+      {
+        "texte": "Vahid Halilhodžić",
+        "points": 5
+      },
+      {
+        "texte": "Artur Jorge",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 champions olympiques du 100 mètres masculin",
+    "reponses": [
+      {
+        "texte": "Usain Bolt",
+        "points": 1
+      },
+      {
+        "texte": "Carl Lewis",
+        "points": 1
+      },
+      {
+        "texte": "Jesse Owens",
+        "points": 1
+      },
+      {
+        "texte": "Linford Christie",
+        "points": 1
+      },
+      {
+        "texte": "Donovan Bailey",
+        "points": 1
+      },
+      {
+        "texte": "Maurice Greene",
+        "points": 2
+      },
+      {
+        "texte": "Justin Gatlin",
+        "points": 2
+      },
+      {
+        "texte": "Marcell Jacobs",
+        "points": 2
+      },
+      {
+        "texte": "Valeriy Borzov",
+        "points": 2
+      },
+      {
+        "texte": "Allan Wells",
+        "points": 2
+      },
+      {
+        "texte": "Bob Hayes",
+        "points": 5
+      },
+      {
+        "texte": "Armin Hary",
+        "points": 5
+      }
+    ],
+    "bombe": "Ben Johnson",
+    "difficulte": 2
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 sports olympiques d'été se jouant avec une balle ou un ballon",
+    "reponses": [
+      {
+        "texte": "Football",
+        "points": 1
+      },
+      {
+        "texte": "Basket-ball",
+        "points": 1
+      },
+      {
+        "texte": "Volley-ball",
+        "points": 1
+      },
+      {
+        "texte": "Handball",
+        "points": 1
+      },
+      {
+        "texte": "Tennis",
+        "points": 1
+      },
+      {
+        "texte": "Tennis de table",
+        "points": 2
+      },
+      {
+        "texte": "Rugby à sept",
+        "points": 2
+      },
+      {
+        "texte": "Hockey sur gazon",
+        "points": 2
+      },
+      {
+        "texte": "Water-polo",
+        "points": 2
+      },
+      {
+        "texte": "Beach-volley",
+        "points": 2
+      },
+      {
+        "texte": "Baseball",
+        "points": 5
+      },
+      {
+        "texte": "Softball",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 joueurs ayant remporté au moins 3 tournois du Grand Chelem (simple messieurs)",
+    "reponses": [
+      {
+        "texte": "Roger Federer",
+        "points": 1
+      },
+      {
+        "texte": "Rafael Nadal",
+        "points": 1
+      },
+      {
+        "texte": "Novak Djokovic",
+        "points": 1
+      },
+      {
+        "texte": "Pete Sampras",
+        "points": 1
+      },
+      {
+        "texte": "Björn Borg",
+        "points": 1
+      },
+      {
+        "texte": "Andre Agassi",
+        "points": 2
+      },
+      {
+        "texte": "John McEnroe",
+        "points": 2
+      },
+      {
+        "texte": "Jimmy Connors",
+        "points": 2
+      },
+      {
+        "texte": "Ivan Lendl",
+        "points": 2
+      },
+      {
+        "texte": "Boris Becker",
+        "points": 2
+      },
+      {
+        "texte": "Stefan Edberg",
+        "points": 5
+      },
+      {
+        "texte": "Rod Laver",
+        "points": 5
+      }
+    ],
+    "bombe": "Lleyton Hewitt",
+    "difficulte": 2
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 pays ayant remporté la Coupe Davis",
+    "reponses": [
+      {
+        "texte": "États-Unis",
+        "points": 1
+      },
+      {
+        "texte": "Australie",
+        "points": 1
+      },
+      {
+        "texte": "France",
+        "points": 1
+      },
+      {
+        "texte": "Espagne",
+        "points": 1
+      },
+      {
+        "texte": "Suède",
+        "points": 1
+      },
+      {
+        "texte": "Grande-Bretagne",
+        "points": 2
+      },
+      {
+        "texte": "Russie",
+        "points": 2
+      },
+      {
+        "texte": "Italie",
+        "points": 2
+      },
+      {
+        "texte": "Serbie",
+        "points": 2
+      },
+      {
+        "texte": "Croatie",
+        "points": 2
+      },
+      {
+        "texte": "Tchécoslovaquie",
+        "points": 5
+      },
+      {
+        "texte": "Allemagne",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 sportives françaises célèbres",
+    "reponses": [
+      {
+        "texte": "Marie-José Pérec",
+        "points": 1
+      },
+      {
+        "texte": "Laure Manaudou",
+        "points": 1
+      },
+      {
+        "texte": "Clarisse Agbegnenou",
+        "points": 1
+      },
+      {
+        "texte": "Amélie Mauresmo",
+        "points": 1
+      },
+      {
+        "texte": "Marion Bartoli",
+        "points": 1
+      },
+      {
+        "texte": "Mary Pierce",
+        "points": 2
+      },
+      {
+        "texte": "Surya Bonaly",
+        "points": 2
+      },
+      {
+        "texte": "Jeannie Longo",
+        "points": 2
+      },
+      {
+        "texte": "Laura Flessel",
+        "points": 2
+      },
+      {
+        "texte": "Camille Muffat",
+        "points": 2
+      },
+      {
+        "texte": "Estelle Mossely",
+        "points": 5
+      },
+      {
+        "texte": "Perrine Laffont",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 champions olympiques français aux Jeux de Paris 2024",
+    "reponses": [
+      {
+        "texte": "Léon Marchand",
+        "points": 1
+      },
+      {
+        "texte": "Teddy Riner",
+        "points": 1
+      },
+      {
+        "texte": "Antoine Dupont",
+        "points": 1
+      },
+      {
+        "texte": "Cassandre Beaugrand",
+        "points": 1
+      },
+      {
+        "texte": "Pauline Ferrand-Prévot",
+        "points": 1
+      },
+      {
+        "texte": "Shirine Boukli",
+        "points": 2
+      },
+      {
+        "texte": "Nicolas Gestin",
+        "points": 2
+      },
+      {
+        "texte": "Kauli Vaast",
+        "points": 2
+      },
+      {
+        "texte": "Althéa Laurin",
+        "points": 2
+      },
+      {
+        "texte": "Joris Daudet",
+        "points": 2
+      },
+      {
+        "texte": "Benjamin Thomas",
+        "points": 5
+      },
+      {
+        "texte": "Joan-Benjamin Gaba",
+        "points": 5
+      }
+    ],
+    "bombe": "Kylian Mbappé",
+    "difficulte": 1
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 nations ayant remporté l'or olympique en volley-ball (hommes ou dames)",
+    "reponses": [
+      {
+        "texte": "Brésil",
+        "points": 1
+      },
+      {
+        "texte": "États-Unis",
+        "points": 1
+      },
+      {
+        "texte": "France",
+        "points": 1
+      },
+      {
+        "texte": "Chine",
+        "points": 1
+      },
+      {
+        "texte": "Italie",
+        "points": 1
+      },
+      {
+        "texte": "Japon",
+        "points": 2
+      },
+      {
+        "texte": "URSS",
+        "points": 2
+      },
+      {
+        "texte": "Cuba",
+        "points": 2
+      },
+      {
+        "texte": "Pologne",
+        "points": 2
+      },
+      {
+        "texte": "Russie",
+        "points": 2
+      },
+      {
+        "texte": "Pays-Bas",
+        "points": 5
+      },
+      {
+        "texte": "Yougoslavie",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 pays ayant remporté le championnat d'Europe de basket-ball masculin (EuroBasket)",
+    "reponses": [
+      {
+        "texte": "Espagne",
+        "points": 1
+      },
+      {
+        "texte": "France",
+        "points": 1
+      },
+      {
+        "texte": "Italie",
+        "points": 1
+      },
+      {
+        "texte": "Grèce",
+        "points": 1
+      },
+      {
+        "texte": "Lituanie",
+        "points": 1
+      },
+      {
+        "texte": "URSS",
+        "points": 2
+      },
+      {
+        "texte": "Yougoslavie",
+        "points": 2
+      },
+      {
+        "texte": "Allemagne",
+        "points": 2
+      },
+      {
+        "texte": "Russie",
+        "points": 2
+      },
+      {
+        "texte": "Slovénie",
+        "points": 2
+      },
+      {
+        "texte": "Lettonie",
+        "points": 5
+      },
+      {
+        "texte": "Hongrie",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 pongistes non chinois célèbres",
+    "reponses": [
+      {
+        "texte": "Félix Lebrun",
+        "points": 1
+      },
+      {
+        "texte": "Alexis Lebrun",
+        "points": 1
+      },
+      {
+        "texte": "Timo Boll",
+        "points": 1
+      },
+      {
+        "texte": "Jan-Ove Waldner",
+        "points": 1
+      },
+      {
+        "texte": "Jean-Philippe Gatien",
+        "points": 1
+      },
+      {
+        "texte": "Jörgen Persson",
+        "points": 2
+      },
+      {
+        "texte": "Dimitrij Ovtcharov",
+        "points": 2
+      },
+      {
+        "texte": "Vladimir Samsonov",
+        "points": 2
+      },
+      {
+        "texte": "Jean-Michel Saive",
+        "points": 2
+      },
+      {
+        "texte": "Simon Gauzy",
+        "points": 2
+      },
+      {
+        "texte": "Hugo Calderano",
+        "points": 5
+      },
+      {
+        "texte": "Tomokazu Harimoto",
+        "points": 5
+      }
+    ],
+    "bombe": "Ma Long",
+    "difficulte": 3
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 circuits de Formule 1",
+    "reponses": [
+      {
+        "texte": "Monaco",
+        "points": 1
+      },
+      {
+        "texte": "Monza",
+        "points": 1
+      },
+      {
+        "texte": "Spa-Francorchamps",
+        "points": 1
+      },
+      {
+        "texte": "Silverstone",
+        "points": 1
+      },
+      {
+        "texte": "Suzuka",
+        "points": 1
+      },
+      {
+        "texte": "Interlagos",
+        "points": 2
+      },
+      {
+        "texte": "Montréal",
+        "points": 2
+      },
+      {
+        "texte": "Melbourne",
+        "points": 2
+      },
+      {
+        "texte": "Barcelone",
+        "points": 2
+      },
+      {
+        "texte": "Hungaroring",
+        "points": 2
+      },
+      {
+        "texte": "Nürburgring",
+        "points": 5
+      },
+      {
+        "texte": "Imola",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "sport",
+    "question": "Cite 9 joueurs néo-zélandais de rugby à XV célèbres",
+    "reponses": [
+      {
+        "texte": "Jonah Lomu",
+        "points": 1
+      },
+      {
+        "texte": "Richie McCaw",
+        "points": 1
+      },
+      {
+        "texte": "Dan Carter",
+        "points": 1
+      },
+      {
+        "texte": "Sonny Bill Williams",
+        "points": 1
+      },
+      {
+        "texte": "Beauden Barrett",
+        "points": 1
+      },
+      {
+        "texte": "Ma'a Nonu",
+        "points": 2
+      },
+      {
+        "texte": "Aaron Smith",
+        "points": 2
+      },
+      {
+        "texte": "Kieran Read",
+        "points": 2
+      },
+      {
+        "texte": "Sam Whitelock",
+        "points": 2
+      },
+      {
+        "texte": "Ardie Savea",
+        "points": 2
+      },
+      {
+        "texte": "Keven Mealamu",
+        "points": 5
+      },
+      {
+        "texte": "Jerome Kaino",
         "points": 5
       }
     ],

@@ -3,18 +3,54 @@
     "theme": "sciences",
     "question": "Cite 9 corps célestes du système solaire",
     "reponses": [
-      { "texte": "Soleil", "points": 1 },
-      { "texte": "Lune", "points": 1 },
-      { "texte": "Mercure", "points": 2 },
-      { "texte": "Vénus", "points": 2 },
-      { "texte": "Terre", "points": 1 },
-      { "texte": "Mars", "points": 1 },
-      { "texte": "Jupiter", "points": 1 },
-      { "texte": "Saturne", "points": 2 },
-      { "texte": "Uranus", "points": 2 },
-      { "texte": "Neptune", "points": 2 },
-      { "texte": "Pluton", "points": 5 },
-      { "texte": "Comète de Halley", "points": 5 }
+      {
+        "texte": "Soleil",
+        "points": 1
+      },
+      {
+        "texte": "Lune",
+        "points": 1
+      },
+      {
+        "texte": "Mercure",
+        "points": 2
+      },
+      {
+        "texte": "Vénus",
+        "points": 2
+      },
+      {
+        "texte": "Terre",
+        "points": 1
+      },
+      {
+        "texte": "Mars",
+        "points": 1
+      },
+      {
+        "texte": "Jupiter",
+        "points": 1
+      },
+      {
+        "texte": "Saturne",
+        "points": 2
+      },
+      {
+        "texte": "Uranus",
+        "points": 2
+      },
+      {
+        "texte": "Neptune",
+        "points": 2
+      },
+      {
+        "texte": "Pluton",
+        "points": 5
+      },
+      {
+        "texte": "Comète de Halley",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 1
@@ -23,18 +59,54 @@
     "theme": "sciences",
     "question": "Cite 9 mammifères marins",
     "reponses": [
-      { "texte": "Baleine", "points": 1 },
-      { "texte": "Dauphin", "points": 1 },
-      { "texte": "Orque", "points": 1 },
-      { "texte": "Cachalot", "points": 2 },
-      { "texte": "Marsouin", "points": 2 },
-      { "texte": "Phoque", "points": 1 },
-      { "texte": "Otarie", "points": 1 },
-      { "texte": "Lamantin", "points": 5 },
-      { "texte": "Narval", "points": 2 },
-      { "texte": "Béluga", "points": 2 },
-      { "texte": "Rorqual", "points": 5 },
-      { "texte": "Dugong", "points": 5 }
+      {
+        "texte": "Baleine",
+        "points": 1
+      },
+      {
+        "texte": "Dauphin",
+        "points": 1
+      },
+      {
+        "texte": "Orque",
+        "points": 1
+      },
+      {
+        "texte": "Cachalot",
+        "points": 2
+      },
+      {
+        "texte": "Marsouin",
+        "points": 2
+      },
+      {
+        "texte": "Phoque",
+        "points": 1
+      },
+      {
+        "texte": "Otarie",
+        "points": 1
+      },
+      {
+        "texte": "Lamantin",
+        "points": 5
+      },
+      {
+        "texte": "Narval",
+        "points": 2
+      },
+      {
+        "texte": "Béluga",
+        "points": 2
+      },
+      {
+        "texte": "Rorqual",
+        "points": 5
+      },
+      {
+        "texte": "Dugong",
+        "points": 5
+      }
     ],
     "bombe": "Requin",
     "difficulte": 1
@@ -43,18 +115,54 @@
     "theme": "sciences",
     "question": "Cite 9 reptiles",
     "reponses": [
-      { "texte": "Serpent", "points": 1 },
-      { "texte": "Lézard", "points": 1 },
-      { "texte": "Crocodile", "points": 1 },
-      { "texte": "Alligator", "points": 2 },
-      { "texte": "Tortue", "points": 1 },
-      { "texte": "Caméléon", "points": 1 },
-      { "texte": "Iguane", "points": 2 },
-      { "texte": "Gecko", "points": 2 },
-      { "texte": "Varan", "points": 5 },
-      { "texte": "Caïman", "points": 5 },
-      { "texte": "Cobra", "points": 2 },
-      { "texte": "Anaconda", "points": 2 }
+      {
+        "texte": "Serpent",
+        "points": 1
+      },
+      {
+        "texte": "Lézard",
+        "points": 1
+      },
+      {
+        "texte": "Crocodile",
+        "points": 1
+      },
+      {
+        "texte": "Alligator",
+        "points": 2
+      },
+      {
+        "texte": "Tortue",
+        "points": 1
+      },
+      {
+        "texte": "Caméléon",
+        "points": 1
+      },
+      {
+        "texte": "Iguane",
+        "points": 2
+      },
+      {
+        "texte": "Gecko",
+        "points": 2
+      },
+      {
+        "texte": "Varan",
+        "points": 5
+      },
+      {
+        "texte": "Caïman",
+        "points": 5
+      },
+      {
+        "texte": "Cobra",
+        "points": 2
+      },
+      {
+        "texte": "Anaconda",
+        "points": 2
+      }
     ],
     "bombe": null,
     "difficulte": 1
@@ -63,18 +171,54 @@
     "theme": "sciences",
     "question": "Cite 9 insectes",
     "reponses": [
-      { "texte": "Abeille", "points": 1 },
-      { "texte": "Fourmi", "points": 1 },
-      { "texte": "Mouche", "points": 1 },
-      { "texte": "Moustique", "points": 1 },
-      { "texte": "Papillon", "points": 1 },
-      { "texte": "Coccinelle", "points": 2 },
-      { "texte": "Sauterelle", "points": 2 },
-      { "texte": "Guêpe", "points": 2 },
-      { "texte": "Libellule", "points": 2 },
-      { "texte": "Scarabée", "points": 2 },
-      { "texte": "Termite", "points": 5 },
-      { "texte": "Criquet", "points": 5 }
+      {
+        "texte": "Abeille",
+        "points": 1
+      },
+      {
+        "texte": "Fourmi",
+        "points": 1
+      },
+      {
+        "texte": "Mouche",
+        "points": 1
+      },
+      {
+        "texte": "Moustique",
+        "points": 1
+      },
+      {
+        "texte": "Papillon",
+        "points": 1
+      },
+      {
+        "texte": "Coccinelle",
+        "points": 2
+      },
+      {
+        "texte": "Sauterelle",
+        "points": 2
+      },
+      {
+        "texte": "Guêpe",
+        "points": 2
+      },
+      {
+        "texte": "Libellule",
+        "points": 2
+      },
+      {
+        "texte": "Scarabée",
+        "points": 2
+      },
+      {
+        "texte": "Termite",
+        "points": 5
+      },
+      {
+        "texte": "Criquet",
+        "points": 5
+      }
     ],
     "bombe": "Araignée",
     "difficulte": 1
@@ -83,18 +227,54 @@
     "theme": "sciences",
     "question": "Cite 9 oiseaux",
     "reponses": [
-      { "texte": "Aigle", "points": 1 },
-      { "texte": "Moineau", "points": 1 },
-      { "texte": "Pigeon", "points": 1 },
-      { "texte": "Hibou", "points": 2 },
-      { "texte": "Chouette", "points": 2 },
-      { "texte": "Perroquet", "points": 1 },
-      { "texte": "Canari", "points": 2 },
-      { "texte": "Colibri", "points": 5 },
-      { "texte": "Cygne", "points": 2 },
-      { "texte": "Corbeau", "points": 1 },
-      { "texte": "Autruche", "points": 2 },
-      { "texte": "Pélican", "points": 5 }
+      {
+        "texte": "Aigle",
+        "points": 1
+      },
+      {
+        "texte": "Moineau",
+        "points": 1
+      },
+      {
+        "texte": "Pigeon",
+        "points": 1
+      },
+      {
+        "texte": "Hibou",
+        "points": 2
+      },
+      {
+        "texte": "Chouette",
+        "points": 2
+      },
+      {
+        "texte": "Perroquet",
+        "points": 1
+      },
+      {
+        "texte": "Canari",
+        "points": 2
+      },
+      {
+        "texte": "Colibri",
+        "points": 5
+      },
+      {
+        "texte": "Cygne",
+        "points": 2
+      },
+      {
+        "texte": "Corbeau",
+        "points": 1
+      },
+      {
+        "texte": "Autruche",
+        "points": 2
+      },
+      {
+        "texte": "Pélican",
+        "points": 5
+      }
     ],
     "bombe": "Chauve-souris",
     "difficulte": 2
@@ -103,18 +283,54 @@
     "theme": "sciences",
     "question": "Cite 9 éléments chimiques",
     "reponses": [
-      { "texte": "Hydrogène", "points": 1 },
-      { "texte": "Hélium", "points": 2 },
-      { "texte": "Carbone", "points": 1 },
-      { "texte": "Oxygène", "points": 1 },
-      { "texte": "Azote", "points": 2 },
-      { "texte": "Fer", "points": 1 },
-      { "texte": "Cuivre", "points": 2 },
-      { "texte": "Argent", "points": 2 },
-      { "texte": "Or", "points": 1 },
-      { "texte": "Plomb", "points": 2 },
-      { "texte": "Uranium", "points": 5 },
-      { "texte": "Sodium", "points": 5 }
+      {
+        "texte": "Hydrogène",
+        "points": 1
+      },
+      {
+        "texte": "Hélium",
+        "points": 2
+      },
+      {
+        "texte": "Carbone",
+        "points": 1
+      },
+      {
+        "texte": "Oxygène",
+        "points": 1
+      },
+      {
+        "texte": "Azote",
+        "points": 2
+      },
+      {
+        "texte": "Fer",
+        "points": 1
+      },
+      {
+        "texte": "Cuivre",
+        "points": 2
+      },
+      {
+        "texte": "Argent",
+        "points": 2
+      },
+      {
+        "texte": "Or",
+        "points": 1
+      },
+      {
+        "texte": "Plomb",
+        "points": 2
+      },
+      {
+        "texte": "Uranium",
+        "points": 5
+      },
+      {
+        "texte": "Sodium",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -123,18 +339,54 @@
     "theme": "sciences",
     "question": "Cite 9 animaux de la savane africaine",
     "reponses": [
-      { "texte": "Lion", "points": 1 },
-      { "texte": "Éléphant", "points": 1 },
-      { "texte": "Girafe", "points": 1 },
-      { "texte": "Zèbre", "points": 1 },
-      { "texte": "Guépard", "points": 1 },
-      { "texte": "Rhinocéros", "points": 2 },
-      { "texte": "Hippopotame", "points": 2 },
-      { "texte": "Gnou", "points": 2 },
-      { "texte": "Gazelle", "points": 2 },
-      { "texte": "Hyène", "points": 2 },
-      { "texte": "Babouin", "points": 5 },
-      { "texte": "Suricate", "points": 5 }
+      {
+        "texte": "Lion",
+        "points": 1
+      },
+      {
+        "texte": "Éléphant",
+        "points": 1
+      },
+      {
+        "texte": "Girafe",
+        "points": 1
+      },
+      {
+        "texte": "Zèbre",
+        "points": 1
+      },
+      {
+        "texte": "Guépard",
+        "points": 1
+      },
+      {
+        "texte": "Rhinocéros",
+        "points": 2
+      },
+      {
+        "texte": "Hippopotame",
+        "points": 2
+      },
+      {
+        "texte": "Gnou",
+        "points": 2
+      },
+      {
+        "texte": "Gazelle",
+        "points": 2
+      },
+      {
+        "texte": "Hyène",
+        "points": 2
+      },
+      {
+        "texte": "Babouin",
+        "points": 5
+      },
+      {
+        "texte": "Suricate",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -143,18 +395,54 @@
     "theme": "sciences",
     "question": "Cite 9 os du corps humain",
     "reponses": [
-      { "texte": "Fémur", "points": 1 },
-      { "texte": "Tibia", "points": 1 },
-      { "texte": "Humérus", "points": 1 },
-      { "texte": "Radius", "points": 5 },
-      { "texte": "Cubitus", "points": 5 },
-      { "texte": "Clavicule", "points": 1 },
-      { "texte": "Omoplate", "points": 2 },
-      { "texte": "Sternum", "points": 2 },
-      { "texte": "Rotule", "points": 2 },
-      { "texte": "Phalange", "points": 2 },
-      { "texte": "Côte", "points": 1 },
-      { "texte": "Vertèbre", "points": 2 }
+      {
+        "texte": "Fémur",
+        "points": 1
+      },
+      {
+        "texte": "Tibia",
+        "points": 1
+      },
+      {
+        "texte": "Humérus",
+        "points": 1
+      },
+      {
+        "texte": "Radius",
+        "points": 5
+      },
+      {
+        "texte": "Cubitus",
+        "points": 5
+      },
+      {
+        "texte": "Clavicule",
+        "points": 1
+      },
+      {
+        "texte": "Omoplate",
+        "points": 2
+      },
+      {
+        "texte": "Sternum",
+        "points": 2
+      },
+      {
+        "texte": "Rotule",
+        "points": 2
+      },
+      {
+        "texte": "Phalange",
+        "points": 2
+      },
+      {
+        "texte": "Côte",
+        "points": 1
+      },
+      {
+        "texte": "Vertèbre",
+        "points": 2
+      }
     ],
     "bombe": null,
     "difficulte": 3
@@ -163,18 +451,54 @@
     "theme": "sciences",
     "question": "Cite 9 dinosaures",
     "reponses": [
-      { "texte": "Tyrannosaure", "points": 1 },
-      { "texte": "Tricératops", "points": 1 },
-      { "texte": "Vélociraptor", "points": 1 },
-      { "texte": "Stégosaure", "points": 2 },
-      { "texte": "Brachiosaure", "points": 1 },
-      { "texte": "Diplodocus", "points": 1 },
-      { "texte": "Spinosaure", "points": 2 },
-      { "texte": "Ankylosaure", "points": 2 },
-      { "texte": "Allosaure", "points": 5 },
-      { "texte": "Iguanodon", "points": 2 },
-      { "texte": "Brontosaure", "points": 2 },
-      { "texte": "Carnotaure", "points": 5 }
+      {
+        "texte": "Tyrannosaure",
+        "points": 1
+      },
+      {
+        "texte": "Tricératops",
+        "points": 1
+      },
+      {
+        "texte": "Vélociraptor",
+        "points": 1
+      },
+      {
+        "texte": "Stégosaure",
+        "points": 2
+      },
+      {
+        "texte": "Brachiosaure",
+        "points": 1
+      },
+      {
+        "texte": "Diplodocus",
+        "points": 1
+      },
+      {
+        "texte": "Spinosaure",
+        "points": 2
+      },
+      {
+        "texte": "Ankylosaure",
+        "points": 2
+      },
+      {
+        "texte": "Allosaure",
+        "points": 5
+      },
+      {
+        "texte": "Iguanodon",
+        "points": 2
+      },
+      {
+        "texte": "Brontosaure",
+        "points": 2
+      },
+      {
+        "texte": "Carnotaure",
+        "points": 5
+      }
     ],
     "bombe": "Ptéranodon",
     "difficulte": 3
@@ -183,18 +507,54 @@
     "theme": "sciences",
     "question": "Cite 9 volcans célèbres",
     "reponses": [
-      { "texte": "Vésuve", "points": 1 },
-      { "texte": "Etna", "points": 1 },
-      { "texte": "Fuji", "points": 1 },
-      { "texte": "Krakatoa", "points": 1 },
-      { "texte": "Sainte-Hélène", "points": 2 },
-      { "texte": "Mont Pélée", "points": 2 },
-      { "texte": "Kilauea", "points": 2 },
-      { "texte": "Mauna Loa", "points": 2 },
-      { "texte": "Pinatubo", "points": 2 },
-      { "texte": "Stromboli", "points": 1 },
-      { "texte": "Cotopaxi", "points": 5 },
-      { "texte": "Popocatépetl", "points": 5 }
+      {
+        "texte": "Vésuve",
+        "points": 1
+      },
+      {
+        "texte": "Etna",
+        "points": 1
+      },
+      {
+        "texte": "Fuji",
+        "points": 1
+      },
+      {
+        "texte": "Krakatoa",
+        "points": 1
+      },
+      {
+        "texte": "Sainte-Hélène",
+        "points": 2
+      },
+      {
+        "texte": "Mont Pélée",
+        "points": 2
+      },
+      {
+        "texte": "Kilauea",
+        "points": 2
+      },
+      {
+        "texte": "Mauna Loa",
+        "points": 2
+      },
+      {
+        "texte": "Pinatubo",
+        "points": 2
+      },
+      {
+        "texte": "Stromboli",
+        "points": 1
+      },
+      {
+        "texte": "Cotopaxi",
+        "points": 5
+      },
+      {
+        "texte": "Popocatépetl",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 3
@@ -203,18 +563,54 @@
     "theme": "sciences",
     "question": "Cite 9 poissons",
     "reponses": [
-      { "texte": "Saumon", "points": 1 },
-      { "texte": "Thon", "points": 1 },
-      { "texte": "Truite", "points": 1 },
-      { "texte": "Cabillaud", "points": 1 },
-      { "texte": "Sardine", "points": 1 },
-      { "texte": "Requin", "points": 2 },
-      { "texte": "Maquereau", "points": 2 },
-      { "texte": "Carpe", "points": 2 },
-      { "texte": "Anguille", "points": 2 },
-      { "texte": "Raie", "points": 5 },
-      { "texte": "Espadon", "points": 5 },
-      { "texte": "Esturgeon", "points": 5 }
+      {
+        "texte": "Saumon",
+        "points": 1
+      },
+      {
+        "texte": "Thon",
+        "points": 1
+      },
+      {
+        "texte": "Truite",
+        "points": 1
+      },
+      {
+        "texte": "Cabillaud",
+        "points": 1
+      },
+      {
+        "texte": "Sardine",
+        "points": 1
+      },
+      {
+        "texte": "Requin",
+        "points": 2
+      },
+      {
+        "texte": "Maquereau",
+        "points": 2
+      },
+      {
+        "texte": "Carpe",
+        "points": 2
+      },
+      {
+        "texte": "Anguille",
+        "points": 2
+      },
+      {
+        "texte": "Raie",
+        "points": 5
+      },
+      {
+        "texte": "Espadon",
+        "points": 5
+      },
+      {
+        "texte": "Esturgeon",
+        "points": 5
+      }
     ],
     "bombe": "Baleine",
     "difficulte": 1
@@ -223,18 +619,54 @@
     "theme": "sciences",
     "question": "Cite 9 animaux qui volent",
     "reponses": [
-      { "texte": "Aigle", "points": 1 },
-      { "texte": "Pigeon", "points": 1 },
-      { "texte": "Mouette", "points": 1 },
-      { "texte": "Papillon", "points": 1 },
-      { "texte": "Abeille", "points": 1 },
-      { "texte": "Chauve-souris", "points": 2 },
-      { "texte": "Libellule", "points": 2 },
-      { "texte": "Hirondelle", "points": 2 },
-      { "texte": "Corbeau", "points": 2 },
-      { "texte": "Vautour", "points": 5 },
-      { "texte": "Frelon", "points": 5 },
-      { "texte": "Colibri", "points": 5 }
+      {
+        "texte": "Aigle",
+        "points": 1
+      },
+      {
+        "texte": "Pigeon",
+        "points": 1
+      },
+      {
+        "texte": "Mouette",
+        "points": 1
+      },
+      {
+        "texte": "Papillon",
+        "points": 1
+      },
+      {
+        "texte": "Abeille",
+        "points": 1
+      },
+      {
+        "texte": "Chauve-souris",
+        "points": 2
+      },
+      {
+        "texte": "Libellule",
+        "points": 2
+      },
+      {
+        "texte": "Hirondelle",
+        "points": 2
+      },
+      {
+        "texte": "Corbeau",
+        "points": 2
+      },
+      {
+        "texte": "Vautour",
+        "points": 5
+      },
+      {
+        "texte": "Frelon",
+        "points": 5
+      },
+      {
+        "texte": "Colibri",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 1
@@ -243,18 +675,54 @@
     "theme": "sciences",
     "question": "Cite 9 races de chiens",
     "reponses": [
-      { "texte": "Berger allemand", "points": 1 },
-      { "texte": "Golden retriever", "points": 1 },
-      { "texte": "Labrador", "points": 1 },
-      { "texte": "Caniche", "points": 1 },
-      { "texte": "Chihuahua", "points": 1 },
-      { "texte": "Bouledogue français", "points": 2 },
-      { "texte": "Husky", "points": 2 },
-      { "texte": "Beagle", "points": 2 },
-      { "texte": "Teckel", "points": 2 },
-      { "texte": "Malinois", "points": 5 },
-      { "texte": "Bichon maltais", "points": 5 },
-      { "texte": "Terre-neuve", "points": 5 }
+      {
+        "texte": "Berger allemand",
+        "points": 1
+      },
+      {
+        "texte": "Golden retriever",
+        "points": 1
+      },
+      {
+        "texte": "Labrador",
+        "points": 1
+      },
+      {
+        "texte": "Caniche",
+        "points": 1
+      },
+      {
+        "texte": "Chihuahua",
+        "points": 1
+      },
+      {
+        "texte": "Bouledogue français",
+        "points": 2
+      },
+      {
+        "texte": "Husky",
+        "points": 2
+      },
+      {
+        "texte": "Beagle",
+        "points": 2
+      },
+      {
+        "texte": "Teckel",
+        "points": 2
+      },
+      {
+        "texte": "Malinois",
+        "points": 5
+      },
+      {
+        "texte": "Bichon maltais",
+        "points": 5
+      },
+      {
+        "texte": "Terre-neuve",
+        "points": 5
+      }
     ],
     "bombe": "Siamois",
     "difficulte": 1
@@ -263,18 +731,54 @@
     "theme": "sciences",
     "question": "Cite 9 félins",
     "reponses": [
-      { "texte": "Lion", "points": 1 },
-      { "texte": "Tigre", "points": 1 },
-      { "texte": "Guépard", "points": 1 },
-      { "texte": "Léopard", "points": 1 },
-      { "texte": "Chat", "points": 1 },
-      { "texte": "Jaguar", "points": 2 },
-      { "texte": "Panthère", "points": 2 },
-      { "texte": "Puma", "points": 2 },
-      { "texte": "Lynx", "points": 2 },
-      { "texte": "Ocelot", "points": 5 },
-      { "texte": "Serval", "points": 5 },
-      { "texte": "Caracal", "points": 5 }
+      {
+        "texte": "Lion",
+        "points": 1
+      },
+      {
+        "texte": "Tigre",
+        "points": 1
+      },
+      {
+        "texte": "Guépard",
+        "points": 1
+      },
+      {
+        "texte": "Léopard",
+        "points": 1
+      },
+      {
+        "texte": "Chat",
+        "points": 1
+      },
+      {
+        "texte": "Jaguar",
+        "points": 2
+      },
+      {
+        "texte": "Panthère",
+        "points": 2
+      },
+      {
+        "texte": "Puma",
+        "points": 2
+      },
+      {
+        "texte": "Lynx",
+        "points": 2
+      },
+      {
+        "texte": "Ocelot",
+        "points": 5
+      },
+      {
+        "texte": "Serval",
+        "points": 5
+      },
+      {
+        "texte": "Caracal",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -283,18 +787,54 @@
     "theme": "sciences",
     "question": "Cite 9 arbres",
     "reponses": [
-      { "texte": "Chêne", "points": 1 },
-      { "texte": "Sapin", "points": 1 },
-      { "texte": "Pin", "points": 1 },
-      { "texte": "Bouleau", "points": 1 },
-      { "texte": "Platane", "points": 1 },
-      { "texte": "Hêtre", "points": 2 },
-      { "texte": "Peuplier", "points": 2 },
-      { "texte": "Érable", "points": 2 },
-      { "texte": "Frêne", "points": 2 },
-      { "texte": "Mélèze", "points": 5 },
-      { "texte": "Épicéa", "points": 5 },
-      { "texte": "Charme", "points": 5 }
+      {
+        "texte": "Chêne",
+        "points": 1
+      },
+      {
+        "texte": "Sapin",
+        "points": 1
+      },
+      {
+        "texte": "Pin",
+        "points": 1
+      },
+      {
+        "texte": "Bouleau",
+        "points": 1
+      },
+      {
+        "texte": "Platane",
+        "points": 1
+      },
+      {
+        "texte": "Hêtre",
+        "points": 2
+      },
+      {
+        "texte": "Peuplier",
+        "points": 2
+      },
+      {
+        "texte": "Érable",
+        "points": 2
+      },
+      {
+        "texte": "Frêne",
+        "points": 2
+      },
+      {
+        "texte": "Mélèze",
+        "points": 5
+      },
+      {
+        "texte": "Épicéa",
+        "points": 5
+      },
+      {
+        "texte": "Charme",
+        "points": 5
+      }
     ],
     "bombe": "Bambou",
     "difficulte": 2
@@ -303,18 +843,54 @@
     "theme": "sciences",
     "question": "Cite 9 roches",
     "reponses": [
-      { "texte": "Granite", "points": 1 },
-      { "texte": "Basalte", "points": 1 },
-      { "texte": "Calcaire", "points": 1 },
-      { "texte": "Grès", "points": 1 },
-      { "texte": "Craie", "points": 1 },
-      { "texte": "Schiste", "points": 2 },
-      { "texte": "Marbre", "points": 2 },
-      { "texte": "Ardoise", "points": 2 },
-      { "texte": "Silex", "points": 2 },
-      { "texte": "Obsidienne", "points": 5 },
-      { "texte": "Ponce", "points": 5 },
-      { "texte": "Rhyolite", "points": 5 }
+      {
+        "texte": "Granite",
+        "points": 1
+      },
+      {
+        "texte": "Basalte",
+        "points": 1
+      },
+      {
+        "texte": "Calcaire",
+        "points": 1
+      },
+      {
+        "texte": "Grès",
+        "points": 1
+      },
+      {
+        "texte": "Craie",
+        "points": 1
+      },
+      {
+        "texte": "Schiste",
+        "points": 2
+      },
+      {
+        "texte": "Marbre",
+        "points": 2
+      },
+      {
+        "texte": "Ardoise",
+        "points": 2
+      },
+      {
+        "texte": "Silex",
+        "points": 2
+      },
+      {
+        "texte": "Obsidienne",
+        "points": 5
+      },
+      {
+        "texte": "Ponce",
+        "points": 5
+      },
+      {
+        "texte": "Rhyolite",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -323,18 +899,54 @@
     "theme": "sciences",
     "question": "Cite 9 organes du corps humain",
     "reponses": [
-      { "texte": "Cœur", "points": 1 },
-      { "texte": "Poumon", "points": 1 },
-      { "texte": "Foie", "points": 1 },
-      { "texte": "Rein", "points": 1 },
-      { "texte": "Cerveau", "points": 1 },
-      { "texte": "Estomac", "points": 2 },
-      { "texte": "Intestin", "points": 2 },
-      { "texte": "Peau", "points": 2 },
-      { "texte": "Rate", "points": 2 },
-      { "texte": "Pancréas", "points": 5 },
-      { "texte": "Vessie", "points": 5 },
-      { "texte": "Thyroïde", "points": 5 }
+      {
+        "texte": "Cœur",
+        "points": 1
+      },
+      {
+        "texte": "Poumon",
+        "points": 1
+      },
+      {
+        "texte": "Foie",
+        "points": 1
+      },
+      {
+        "texte": "Rein",
+        "points": 1
+      },
+      {
+        "texte": "Cerveau",
+        "points": 1
+      },
+      {
+        "texte": "Estomac",
+        "points": 2
+      },
+      {
+        "texte": "Intestin",
+        "points": 2
+      },
+      {
+        "texte": "Peau",
+        "points": 2
+      },
+      {
+        "texte": "Rate",
+        "points": 2
+      },
+      {
+        "texte": "Pancréas",
+        "points": 5
+      },
+      {
+        "texte": "Vessie",
+        "points": 5
+      },
+      {
+        "texte": "Thyroïde",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -343,18 +955,54 @@
     "theme": "sciences",
     "question": "Cite 9 muscles du corps humain",
     "reponses": [
-      { "texte": "Biceps", "points": 1 },
-      { "texte": "Triceps", "points": 1 },
-      { "texte": "Quadriceps", "points": 1 },
-      { "texte": "Abdominaux", "points": 1 },
-      { "texte": "Pectoraux", "points": 1 },
-      { "texte": "Deltoïde", "points": 2 },
-      { "texte": "Fessier", "points": 2 },
-      { "texte": "Trapèze", "points": 2 },
-      { "texte": "Ischio-jambiers", "points": 2 },
-      { "texte": "Grand dorsal", "points": 5 },
-      { "texte": "Diaphragme", "points": 5 },
-      { "texte": "Zygomatique", "points": 5 }
+      {
+        "texte": "Biceps",
+        "points": 1
+      },
+      {
+        "texte": "Triceps",
+        "points": 1
+      },
+      {
+        "texte": "Quadriceps",
+        "points": 1
+      },
+      {
+        "texte": "Abdominaux",
+        "points": 1
+      },
+      {
+        "texte": "Pectoraux",
+        "points": 1
+      },
+      {
+        "texte": "Deltoïde",
+        "points": 2
+      },
+      {
+        "texte": "Fessier",
+        "points": 2
+      },
+      {
+        "texte": "Trapèze",
+        "points": 2
+      },
+      {
+        "texte": "Ischio-jambiers",
+        "points": 2
+      },
+      {
+        "texte": "Grand dorsal",
+        "points": 5
+      },
+      {
+        "texte": "Diaphragme",
+        "points": 5
+      },
+      {
+        "texte": "Zygomatique",
+        "points": 5
+      }
     ],
     "bombe": "Fémur",
     "difficulte": 3
@@ -363,18 +1011,54 @@
     "theme": "sciences",
     "question": "Cite 9 animaux de l'ère glaciaire",
     "reponses": [
-      { "texte": "Mammouth laineux", "points": 1 },
-      { "texte": "Smilodon", "points": 1 },
-      { "texte": "Ours des cavernes", "points": 1 },
-      { "texte": "Rhinocéros laineux", "points": 1 },
-      { "texte": "Lion des cavernes", "points": 2 },
-      { "texte": "Hyène des cavernes", "points": 2 },
-      { "texte": "Mégalocéros", "points": 2 },
-      { "texte": "Bison des steppes", "points": 2 },
-      { "texte": "Loup géant", "points": 2 },
-      { "texte": "Glyptodon", "points": 5 },
-      { "texte": "Elasmotherium", "points": 5 },
-      { "texte": "Paresseux géant", "points": 5 }
+      {
+        "texte": "Mammouth laineux",
+        "points": 1
+      },
+      {
+        "texte": "Smilodon",
+        "points": 1
+      },
+      {
+        "texte": "Ours des cavernes",
+        "points": 1
+      },
+      {
+        "texte": "Rhinocéros laineux",
+        "points": 1
+      },
+      {
+        "texte": "Lion des cavernes",
+        "points": 2
+      },
+      {
+        "texte": "Hyène des cavernes",
+        "points": 2
+      },
+      {
+        "texte": "Mégalocéros",
+        "points": 2
+      },
+      {
+        "texte": "Bison des steppes",
+        "points": 2
+      },
+      {
+        "texte": "Loup géant",
+        "points": 2
+      },
+      {
+        "texte": "Glyptodon",
+        "points": 5
+      },
+      {
+        "texte": "Elasmotherium",
+        "points": 5
+      },
+      {
+        "texte": "Paresseux géant",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 3
@@ -383,18 +1067,54 @@
     "theme": "sciences",
     "question": "Cite 9 lunes du système solaire",
     "reponses": [
-      { "texte": "Lune", "points": 1 },
-      { "texte": "Io", "points": 1 },
-      { "texte": "Europe", "points": 1 },
-      { "texte": "Ganymède", "points": 1 },
-      { "texte": "Callisto", "points": 2 },
-      { "texte": "Titan", "points": 2 },
-      { "texte": "Encelade", "points": 2 },
-      { "texte": "Phobos", "points": 2 },
-      { "texte": "Triton", "points": 2 },
-      { "texte": "Mimas", "points": 5 },
-      { "texte": "Charon", "points": 5 },
-      { "texte": "Déimos", "points": 5 }
+      {
+        "texte": "Lune",
+        "points": 1
+      },
+      {
+        "texte": "Io",
+        "points": 1
+      },
+      {
+        "texte": "Europe",
+        "points": 1
+      },
+      {
+        "texte": "Ganymède",
+        "points": 1
+      },
+      {
+        "texte": "Callisto",
+        "points": 2
+      },
+      {
+        "texte": "Titan",
+        "points": 2
+      },
+      {
+        "texte": "Encelade",
+        "points": 2
+      },
+      {
+        "texte": "Phobos",
+        "points": 2
+      },
+      {
+        "texte": "Triton",
+        "points": 2
+      },
+      {
+        "texte": "Mimas",
+        "points": 5
+      },
+      {
+        "texte": "Charon",
+        "points": 5
+      },
+      {
+        "texte": "Déimos",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 3
@@ -403,18 +1123,54 @@
     "theme": "sciences",
     "question": "Cite 9 races de chats",
     "reponses": [
-      { "texte": "Siamois", "points": 1 },
-      { "texte": "Persan", "points": 1 },
-      { "texte": "Maine Coon", "points": 1 },
-      { "texte": "Chartreux", "points": 1 },
-      { "texte": "Bengal", "points": 2 },
-      { "texte": "Sacré de Birmanie", "points": 2 },
-      { "texte": "Sphynx", "points": 2 },
-      { "texte": "British Shorthair", "points": 2 },
-      { "texte": "Ragdoll", "points": 2 },
-      { "texte": "Abyssin", "points": 5 },
-      { "texte": "Norvégien", "points": 5 },
-      { "texte": "Bleu russe", "points": 5 }
+      {
+        "texte": "Siamois",
+        "points": 1
+      },
+      {
+        "texte": "Persan",
+        "points": 1
+      },
+      {
+        "texte": "Maine Coon",
+        "points": 1
+      },
+      {
+        "texte": "Chartreux",
+        "points": 1
+      },
+      {
+        "texte": "Bengal",
+        "points": 2
+      },
+      {
+        "texte": "Sacré de Birmanie",
+        "points": 2
+      },
+      {
+        "texte": "Sphynx",
+        "points": 2
+      },
+      {
+        "texte": "British Shorthair",
+        "points": 2
+      },
+      {
+        "texte": "Ragdoll",
+        "points": 2
+      },
+      {
+        "texte": "Abyssin",
+        "points": 5
+      },
+      {
+        "texte": "Norvégien",
+        "points": 5
+      },
+      {
+        "texte": "Bleu russe",
+        "points": 5
+      }
     ],
     "bombe": "Labrador",
     "difficulte": 1
@@ -423,18 +1179,54 @@
     "theme": "sciences",
     "question": "Cite 9 crustacés",
     "reponses": [
-      { "texte": "Crevette", "points": 1 },
-      { "texte": "Crabe", "points": 1 },
-      { "texte": "Homard", "points": 1 },
-      { "texte": "Langoustine", "points": 1 },
-      { "texte": "Langouste", "points": 2 },
-      { "texte": "Écrevisse", "points": 2 },
-      { "texte": "Bernard-l'ermite", "points": 2 },
-      { "texte": "Tourteau", "points": 2 },
-      { "texte": "Krill", "points": 2 },
-      { "texte": "Araignée de mer", "points": 5 },
-      { "texte": "Balane", "points": 5 },
-      { "texte": "Cloporte", "points": 5 }
+      {
+        "texte": "Crevette",
+        "points": 1
+      },
+      {
+        "texte": "Crabe",
+        "points": 1
+      },
+      {
+        "texte": "Homard",
+        "points": 1
+      },
+      {
+        "texte": "Langoustine",
+        "points": 1
+      },
+      {
+        "texte": "Langouste",
+        "points": 2
+      },
+      {
+        "texte": "Écrevisse",
+        "points": 2
+      },
+      {
+        "texte": "Bernard-l'ermite",
+        "points": 2
+      },
+      {
+        "texte": "Tourteau",
+        "points": 2
+      },
+      {
+        "texte": "Krill",
+        "points": 2
+      },
+      {
+        "texte": "Araignée de mer",
+        "points": 5
+      },
+      {
+        "texte": "Balane",
+        "points": 5
+      },
+      {
+        "texte": "Cloporte",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 1
@@ -443,18 +1235,54 @@
     "theme": "sciences",
     "question": "Cite 9 amphibiens",
     "reponses": [
-      { "texte": "Grenouille", "points": 1 },
-      { "texte": "Crapaud", "points": 1 },
-      { "texte": "Triton", "points": 1 },
-      { "texte": "Salamandre", "points": 1 },
-      { "texte": "Rainette", "points": 2 },
-      { "texte": "Axolotl", "points": 2 },
-      { "texte": "Cécilie", "points": 2 },
-      { "texte": "Alyte", "points": 2 },
-      { "texte": "Necture", "points": 2 },
-      { "texte": "Dendrobate", "points": 5 },
-      { "texte": "Xénope", "points": 5 },
-      { "texte": "Protée", "points": 5 }
+      {
+        "texte": "Grenouille",
+        "points": 1
+      },
+      {
+        "texte": "Crapaud",
+        "points": 1
+      },
+      {
+        "texte": "Triton",
+        "points": 1
+      },
+      {
+        "texte": "Salamandre",
+        "points": 1
+      },
+      {
+        "texte": "Rainette",
+        "points": 2
+      },
+      {
+        "texte": "Axolotl",
+        "points": 2
+      },
+      {
+        "texte": "Cécilie",
+        "points": 2
+      },
+      {
+        "texte": "Alyte",
+        "points": 2
+      },
+      {
+        "texte": "Necture",
+        "points": 2
+      },
+      {
+        "texte": "Dendrobate",
+        "points": 5
+      },
+      {
+        "texte": "Xénope",
+        "points": 5
+      },
+      {
+        "texte": "Protée",
+        "points": 5
+      }
     ],
     "bombe": "Lézard",
     "difficulte": 2
@@ -463,18 +1291,54 @@
     "theme": "sciences",
     "question": "Cite 9 primates",
     "reponses": [
-      { "texte": "Chimpanzé", "points": 1 },
-      { "texte": "Gorille", "points": 1 },
-      { "texte": "Orang-outan", "points": 1 },
-      { "texte": "Bonobo", "points": 1 },
-      { "texte": "Gibbon", "points": 2 },
-      { "texte": "Babouin", "points": 2 },
-      { "texte": "Macaque", "points": 2 },
-      { "texte": "Ouistiti", "points": 2 },
-      { "texte": "Lémurien", "points": 2 },
-      { "texte": "Saïmiri", "points": 5 },
-      { "texte": "Tamarin", "points": 5 },
-      { "texte": "Mandrill", "points": 5 }
+      {
+        "texte": "Chimpanzé",
+        "points": 1
+      },
+      {
+        "texte": "Gorille",
+        "points": 1
+      },
+      {
+        "texte": "Orang-outan",
+        "points": 1
+      },
+      {
+        "texte": "Bonobo",
+        "points": 1
+      },
+      {
+        "texte": "Gibbon",
+        "points": 2
+      },
+      {
+        "texte": "Babouin",
+        "points": 2
+      },
+      {
+        "texte": "Macaque",
+        "points": 2
+      },
+      {
+        "texte": "Ouistiti",
+        "points": 2
+      },
+      {
+        "texte": "Lémurien",
+        "points": 2
+      },
+      {
+        "texte": "Saïmiri",
+        "points": 5
+      },
+      {
+        "texte": "Tamarin",
+        "points": 5
+      },
+      {
+        "texte": "Mandrill",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -483,18 +1347,54 @@
     "theme": "sciences",
     "question": "Cite 9 ruminants",
     "reponses": [
-      { "texte": "Vache", "points": 1 },
-      { "texte": "Mouton", "points": 1 },
-      { "texte": "Chèvre", "points": 1 },
-      { "texte": "Cerf", "points": 1 },
-      { "texte": "Chevreuil", "points": 2 },
-      { "texte": "Girafe", "points": 2 },
-      { "texte": "Antilope", "points": 2 },
-      { "texte": "Bison", "points": 2 },
-      { "texte": "Buffle", "points": 2 },
-      { "texte": "Élan", "points": 5 },
-      { "texte": "Renne", "points": 5 },
-      { "texte": "Chamois", "points": 5 }
+      {
+        "texte": "Vache",
+        "points": 1
+      },
+      {
+        "texte": "Mouton",
+        "points": 1
+      },
+      {
+        "texte": "Chèvre",
+        "points": 1
+      },
+      {
+        "texte": "Cerf",
+        "points": 1
+      },
+      {
+        "texte": "Chevreuil",
+        "points": 2
+      },
+      {
+        "texte": "Girafe",
+        "points": 2
+      },
+      {
+        "texte": "Antilope",
+        "points": 2
+      },
+      {
+        "texte": "Bison",
+        "points": 2
+      },
+      {
+        "texte": "Buffle",
+        "points": 2
+      },
+      {
+        "texte": "Élan",
+        "points": 5
+      },
+      {
+        "texte": "Renne",
+        "points": 5
+      },
+      {
+        "texte": "Chamois",
+        "points": 5
+      }
     ],
     "bombe": "Cheval",
     "difficulte": 2
@@ -503,18 +1403,54 @@
     "theme": "sciences",
     "question": "Cite 9 arbres fruitiers",
     "reponses": [
-      { "texte": "Pommier", "points": 1 },
-      { "texte": "Cerisier", "points": 1 },
-      { "texte": "Poirier", "points": 1 },
-      { "texte": "Pêcher", "points": 1 },
-      { "texte": "Abricotier", "points": 2 },
-      { "texte": "Oranger", "points": 2 },
-      { "texte": "Citronnier", "points": 2 },
-      { "texte": "Prunier", "points": 2 },
-      { "texte": "Figuier", "points": 2 },
-      { "texte": "Noyer", "points": 5 },
-      { "texte": "Châtaignier", "points": 5 },
-      { "texte": "Olivier", "points": 5 }
+      {
+        "texte": "Pommier",
+        "points": 1
+      },
+      {
+        "texte": "Cerisier",
+        "points": 1
+      },
+      {
+        "texte": "Poirier",
+        "points": 1
+      },
+      {
+        "texte": "Pêcher",
+        "points": 1
+      },
+      {
+        "texte": "Abricotier",
+        "points": 2
+      },
+      {
+        "texte": "Oranger",
+        "points": 2
+      },
+      {
+        "texte": "Citronnier",
+        "points": 2
+      },
+      {
+        "texte": "Prunier",
+        "points": 2
+      },
+      {
+        "texte": "Figuier",
+        "points": 2
+      },
+      {
+        "texte": "Noyer",
+        "points": 5
+      },
+      {
+        "texte": "Châtaignier",
+        "points": 5
+      },
+      {
+        "texte": "Olivier",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 1
@@ -523,18 +1459,54 @@
     "theme": "sciences",
     "question": "Cite 9 conifères",
     "reponses": [
-      { "texte": "Sapin", "points": 1 },
-      { "texte": "Pin", "points": 1 },
-      { "texte": "Épicéa", "points": 1 },
-      { "texte": "Mélèze", "points": 1 },
-      { "texte": "Cèdre", "points": 2 },
-      { "texte": "Cyprès", "points": 2 },
-      { "texte": "If", "points": 2 },
-      { "texte": "Genévrier", "points": 2 },
-      { "texte": "Séquoia", "points": 2 },
-      { "texte": "Araucaria", "points": 5 },
-      { "texte": "Douglas", "points": 5 },
-      { "texte": "Tsuga", "points": 5 }
+      {
+        "texte": "Sapin",
+        "points": 1
+      },
+      {
+        "texte": "Pin",
+        "points": 1
+      },
+      {
+        "texte": "Épicéa",
+        "points": 1
+      },
+      {
+        "texte": "Mélèze",
+        "points": 1
+      },
+      {
+        "texte": "Cèdre",
+        "points": 2
+      },
+      {
+        "texte": "Cyprès",
+        "points": 2
+      },
+      {
+        "texte": "If",
+        "points": 2
+      },
+      {
+        "texte": "Genévrier",
+        "points": 2
+      },
+      {
+        "texte": "Séquoia",
+        "points": 2
+      },
+      {
+        "texte": "Araucaria",
+        "points": 5
+      },
+      {
+        "texte": "Douglas",
+        "points": 5
+      },
+      {
+        "texte": "Tsuga",
+        "points": 5
+      }
     ],
     "bombe": "Chêne",
     "difficulte": 1
@@ -543,18 +1515,54 @@
     "theme": "sciences",
     "question": "Cite 9 plantes médicinales",
     "reponses": [
-      { "texte": "Camomille", "points": 1 },
-      { "texte": "Lavande", "points": 1 },
-      { "texte": "Arnica", "points": 1 },
-      { "texte": "Aloe vera", "points": 1 },
-      { "texte": "Mélisse", "points": 2 },
-      { "texte": "Sauge", "points": 2 },
-      { "texte": "Valériane", "points": 2 },
-      { "texte": "Ginseng", "points": 2 },
-      { "texte": "Eucalyptus", "points": 2 },
-      { "texte": "Tilleul", "points": 5 },
-      { "texte": "Menthe poivrée", "points": 5 },
-      { "texte": "Passiflore", "points": 5 }
+      {
+        "texte": "Camomille",
+        "points": 1
+      },
+      {
+        "texte": "Lavande",
+        "points": 1
+      },
+      {
+        "texte": "Arnica",
+        "points": 1
+      },
+      {
+        "texte": "Aloe vera",
+        "points": 1
+      },
+      {
+        "texte": "Mélisse",
+        "points": 2
+      },
+      {
+        "texte": "Sauge",
+        "points": 2
+      },
+      {
+        "texte": "Valériane",
+        "points": 2
+      },
+      {
+        "texte": "Ginseng",
+        "points": 2
+      },
+      {
+        "texte": "Eucalyptus",
+        "points": 2
+      },
+      {
+        "texte": "Tilleul",
+        "points": 5
+      },
+      {
+        "texte": "Menthe poivrée",
+        "points": 5
+      },
+      {
+        "texte": "Passiflore",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -563,18 +1571,54 @@
     "theme": "sciences",
     "question": "Cite 9 gaz présents dans l'atmosphère terrestre",
     "reponses": [
-      { "texte": "Azote", "points": 1 },
-      { "texte": "Oxygène", "points": 1 },
-      { "texte": "Dioxyde de carbone", "points": 1 },
-      { "texte": "Vapeur d'eau", "points": 1 },
-      { "texte": "Argon", "points": 2 },
-      { "texte": "Ozone", "points": 2 },
-      { "texte": "Néon", "points": 2 },
-      { "texte": "Hélium", "points": 2 },
-      { "texte": "Méthane", "points": 2 },
-      { "texte": "Krypton", "points": 5 },
-      { "texte": "Xénon", "points": 5 },
-      { "texte": "Hydrogène", "points": 5 }
+      {
+        "texte": "Azote",
+        "points": 1
+      },
+      {
+        "texte": "Oxygène",
+        "points": 1
+      },
+      {
+        "texte": "Dioxyde de carbone",
+        "points": 1
+      },
+      {
+        "texte": "Vapeur d'eau",
+        "points": 1
+      },
+      {
+        "texte": "Argon",
+        "points": 2
+      },
+      {
+        "texte": "Ozone",
+        "points": 2
+      },
+      {
+        "texte": "Néon",
+        "points": 2
+      },
+      {
+        "texte": "Hélium",
+        "points": 2
+      },
+      {
+        "texte": "Méthane",
+        "points": 2
+      },
+      {
+        "texte": "Krypton",
+        "points": 5
+      },
+      {
+        "texte": "Xénon",
+        "points": 5
+      },
+      {
+        "texte": "Hydrogène",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -583,18 +1627,54 @@
     "theme": "sciences",
     "question": "Cite 9 acides",
     "reponses": [
-      { "texte": "Acide citrique", "points": 1 },
-      { "texte": "Acide acétique", "points": 1 },
-      { "texte": "Acide sulfurique", "points": 1 },
-      { "texte": "Acide chlorhydrique", "points": 1 },
-      { "texte": "Acide nitrique", "points": 2 },
-      { "texte": "Acide lactique", "points": 2 },
-      { "texte": "Acide carbonique", "points": 2 },
-      { "texte": "Acide formique", "points": 2 },
-      { "texte": "Acide phosphorique", "points": 2 },
-      { "texte": "Acide urique", "points": 5 },
-      { "texte": "Acide benzoïque", "points": 5 },
-      { "texte": "Acide acétylsalicylique", "points": 5 }
+      {
+        "texte": "Acide citrique",
+        "points": 1
+      },
+      {
+        "texte": "Acide acétique",
+        "points": 1
+      },
+      {
+        "texte": "Acide sulfurique",
+        "points": 1
+      },
+      {
+        "texte": "Acide chlorhydrique",
+        "points": 1
+      },
+      {
+        "texte": "Acide nitrique",
+        "points": 2
+      },
+      {
+        "texte": "Acide lactique",
+        "points": 2
+      },
+      {
+        "texte": "Acide carbonique",
+        "points": 2
+      },
+      {
+        "texte": "Acide formique",
+        "points": 2
+      },
+      {
+        "texte": "Acide phosphorique",
+        "points": 2
+      },
+      {
+        "texte": "Acide urique",
+        "points": 5
+      },
+      {
+        "texte": "Acide benzoïque",
+        "points": 5
+      },
+      {
+        "texte": "Acide acétylsalicylique",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 3
@@ -603,18 +1683,54 @@
     "theme": "sciences",
     "question": "Cite 9 alliages métalliques",
     "reponses": [
-      { "texte": "Acier", "points": 1 },
-      { "texte": "Bronze", "points": 1 },
-      { "texte": "Laiton", "points": 1 },
-      { "texte": "Fonte", "points": 1 },
-      { "texte": "Inox", "points": 2 },
-      { "texte": "Maillechort", "points": 2 },
-      { "texte": "Duralumin", "points": 2 },
-      { "texte": "Or blanc", "points": 2 },
-      { "texte": "Or rose", "points": 2 },
-      { "texte": "Amalgame", "points": 5 },
-      { "texte": "Électrum", "points": 5 },
-      { "texte": "Zamak", "points": 5 }
+      {
+        "texte": "Acier",
+        "points": 1
+      },
+      {
+        "texte": "Bronze",
+        "points": 1
+      },
+      {
+        "texte": "Laiton",
+        "points": 1
+      },
+      {
+        "texte": "Fonte",
+        "points": 1
+      },
+      {
+        "texte": "Inox",
+        "points": 2
+      },
+      {
+        "texte": "Maillechort",
+        "points": 2
+      },
+      {
+        "texte": "Duralumin",
+        "points": 2
+      },
+      {
+        "texte": "Or blanc",
+        "points": 2
+      },
+      {
+        "texte": "Or rose",
+        "points": 2
+      },
+      {
+        "texte": "Amalgame",
+        "points": 5
+      },
+      {
+        "texte": "Électrum",
+        "points": 5
+      },
+      {
+        "texte": "Zamak",
+        "points": 5
+      }
     ],
     "bombe": "Fer",
     "difficulte": 3
@@ -623,18 +1739,54 @@
     "theme": "sciences",
     "question": "Cite 9 minéraux",
     "reponses": [
-      { "texte": "Quartz", "points": 1 },
-      { "texte": "Diamant", "points": 1 },
-      { "texte": "Rubis", "points": 1 },
-      { "texte": "Saphir", "points": 1 },
-      { "texte": "Émeraude", "points": 1 },
-      { "texte": "Topaze", "points": 2 },
-      { "texte": "Mica", "points": 2 },
-      { "texte": "Calcite", "points": 2 },
-      { "texte": "Tourmaline", "points": 2 },
-      { "texte": "Feldspath", "points": 5 },
-      { "texte": "Gypse", "points": 5 },
-      { "texte": "Halite", "points": 5 }
+      {
+        "texte": "Quartz",
+        "points": 1
+      },
+      {
+        "texte": "Diamant",
+        "points": 1
+      },
+      {
+        "texte": "Rubis",
+        "points": 1
+      },
+      {
+        "texte": "Saphir",
+        "points": 1
+      },
+      {
+        "texte": "Émeraude",
+        "points": 1
+      },
+      {
+        "texte": "Topaze",
+        "points": 2
+      },
+      {
+        "texte": "Mica",
+        "points": 2
+      },
+      {
+        "texte": "Calcite",
+        "points": 2
+      },
+      {
+        "texte": "Tourmaline",
+        "points": 2
+      },
+      {
+        "texte": "Feldspath",
+        "points": 5
+      },
+      {
+        "texte": "Gypse",
+        "points": 5
+      },
+      {
+        "texte": "Halite",
+        "points": 5
+      }
     ],
     "bombe": "Granite",
     "difficulte": 2
@@ -643,18 +1795,54 @@
     "theme": "sciences",
     "question": "Cite 9 étoiles",
     "reponses": [
-      { "texte": "Sirius", "points": 1 },
-      { "texte": "Étoile polaire", "points": 1 },
-      { "texte": "Bételgeuse", "points": 1 },
-      { "texte": "Véga", "points": 1 },
-      { "texte": "Rigel", "points": 2 },
-      { "texte": "Proxima du Centaure", "points": 2 },
-      { "texte": "Arcturus", "points": 2 },
-      { "texte": "Antarès", "points": 2 },
-      { "texte": "Aldébaran", "points": 2 },
-      { "texte": "Canopus", "points": 5 },
-      { "texte": "Altaïr", "points": 5 },
-      { "texte": "Dubhe", "points": 5 }
+      {
+        "texte": "Sirius",
+        "points": 1
+      },
+      {
+        "texte": "Étoile polaire",
+        "points": 1
+      },
+      {
+        "texte": "Bételgeuse",
+        "points": 1
+      },
+      {
+        "texte": "Véga",
+        "points": 1
+      },
+      {
+        "texte": "Rigel",
+        "points": 2
+      },
+      {
+        "texte": "Proxima du Centaure",
+        "points": 2
+      },
+      {
+        "texte": "Arcturus",
+        "points": 2
+      },
+      {
+        "texte": "Antarès",
+        "points": 2
+      },
+      {
+        "texte": "Aldébaran",
+        "points": 2
+      },
+      {
+        "texte": "Canopus",
+        "points": 5
+      },
+      {
+        "texte": "Altaïr",
+        "points": 5
+      },
+      {
+        "texte": "Dubhe",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 3
@@ -663,18 +1851,54 @@
     "theme": "sciences",
     "question": "Cite 9 phénomènes météorologiques",
     "reponses": [
-      { "texte": "Pluie", "points": 1 },
-      { "texte": "Neige", "points": 1 },
-      { "texte": "Vent", "points": 1 },
-      { "texte": "Brouillard", "points": 1 },
-      { "texte": "Grêle", "points": 2 },
-      { "texte": "Orage", "points": 2 },
-      { "texte": "Éclair", "points": 2 },
-      { "texte": "Tonnerre", "points": 2 },
-      { "texte": "Arc-en-ciel", "points": 2 },
-      { "texte": "Tornade", "points": 5 },
-      { "texte": "Cyclone", "points": 5 },
-      { "texte": "Ouragan", "points": 5 }
+      {
+        "texte": "Pluie",
+        "points": 1
+      },
+      {
+        "texte": "Neige",
+        "points": 1
+      },
+      {
+        "texte": "Vent",
+        "points": 1
+      },
+      {
+        "texte": "Brouillard",
+        "points": 1
+      },
+      {
+        "texte": "Grêle",
+        "points": 2
+      },
+      {
+        "texte": "Orage",
+        "points": 2
+      },
+      {
+        "texte": "Éclair",
+        "points": 2
+      },
+      {
+        "texte": "Tonnerre",
+        "points": 2
+      },
+      {
+        "texte": "Arc-en-ciel",
+        "points": 2
+      },
+      {
+        "texte": "Tornade",
+        "points": 5
+      },
+      {
+        "texte": "Cyclone",
+        "points": 5
+      },
+      {
+        "texte": "Ouragan",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 1
@@ -683,18 +1907,54 @@
     "theme": "sciences",
     "question": "Cite 9 parties de l'œil humain",
     "reponses": [
-      { "texte": "Cornée", "points": 1 },
-      { "texte": "Iris", "points": 1 },
-      { "texte": "Pupille", "points": 1 },
-      { "texte": "Rétine", "points": 1 },
-      { "texte": "Cristallin", "points": 2 },
-      { "texte": "Nerf optique", "points": 2 },
-      { "texte": "Sclère", "points": 2 },
-      { "texte": "Corps vitré", "points": 2 },
-      { "texte": "Humeur aqueuse", "points": 2 },
-      { "texte": "Choroïde", "points": 5 },
-      { "texte": "Macula", "points": 5 },
-      { "texte": "Conjonctive", "points": 5 }
+      {
+        "texte": "Cornée",
+        "points": 1
+      },
+      {
+        "texte": "Iris",
+        "points": 1
+      },
+      {
+        "texte": "Pupille",
+        "points": 1
+      },
+      {
+        "texte": "Rétine",
+        "points": 1
+      },
+      {
+        "texte": "Cristallin",
+        "points": 2
+      },
+      {
+        "texte": "Nerf optique",
+        "points": 2
+      },
+      {
+        "texte": "Sclère",
+        "points": 2
+      },
+      {
+        "texte": "Corps vitré",
+        "points": 2
+      },
+      {
+        "texte": "Humeur aqueuse",
+        "points": 2
+      },
+      {
+        "texte": "Choroïde",
+        "points": 5
+      },
+      {
+        "texte": "Macula",
+        "points": 5
+      },
+      {
+        "texte": "Conjonctive",
+        "points": 5
+      }
     ],
     "bombe": "Tympan",
     "difficulte": 3
@@ -703,18 +1963,54 @@
     "theme": "sciences",
     "question": "Cite 9 articulations du corps humain",
     "reponses": [
-      { "texte": "Épaule", "points": 1 },
-      { "texte": "Coude", "points": 1 },
-      { "texte": "Poignet", "points": 1 },
-      { "texte": "Genou", "points": 1 },
-      { "texte": "Hanche", "points": 2 },
-      { "texte": "Cheville", "points": 2 },
-      { "texte": "Mâchoire", "points": 2 },
-      { "texte": "Doigts", "points": 2 },
-      { "texte": "Orteils", "points": 2 },
-      { "texte": "Acromio-claviculaire", "points": 5 },
-      { "texte": "Sterno-claviculaire", "points": 5 },
-      { "texte": "Articulation sacro-iliaque", "points": 5 }
+      {
+        "texte": "Épaule",
+        "points": 1
+      },
+      {
+        "texte": "Coude",
+        "points": 1
+      },
+      {
+        "texte": "Poignet",
+        "points": 1
+      },
+      {
+        "texte": "Genou",
+        "points": 1
+      },
+      {
+        "texte": "Hanche",
+        "points": 2
+      },
+      {
+        "texte": "Cheville",
+        "points": 2
+      },
+      {
+        "texte": "Mâchoire",
+        "points": 2
+      },
+      {
+        "texte": "Doigts",
+        "points": 2
+      },
+      {
+        "texte": "Orteils",
+        "points": 2
+      },
+      {
+        "texte": "Acromio-claviculaire",
+        "points": 5
+      },
+      {
+        "texte": "Sterno-claviculaire",
+        "points": 5
+      },
+      {
+        "texte": "Articulation sacro-iliaque",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 3
@@ -723,18 +2019,54 @@
     "theme": "sciences",
     "question": "Cite 9 céréales",
     "reponses": [
-      { "texte": "Blé", "points": 1 },
-      { "texte": "Riz", "points": 1 },
-      { "texte": "Maïs", "points": 1 },
-      { "texte": "Orge", "points": 1 },
-      { "texte": "Avoine", "points": 2 },
-      { "texte": "Seigle", "points": 2 },
-      { "texte": "Millet", "points": 2 },
-      { "texte": "Sorgho", "points": 2 },
-      { "texte": "Épeautre", "points": 2 },
-      { "texte": "Triticale", "points": 5 },
-      { "texte": "Fonio", "points": 5 },
-      { "texte": "Kamut", "points": 5 }
+      {
+        "texte": "Blé",
+        "points": 1
+      },
+      {
+        "texte": "Riz",
+        "points": 1
+      },
+      {
+        "texte": "Maïs",
+        "points": 1
+      },
+      {
+        "texte": "Orge",
+        "points": 1
+      },
+      {
+        "texte": "Avoine",
+        "points": 2
+      },
+      {
+        "texte": "Seigle",
+        "points": 2
+      },
+      {
+        "texte": "Millet",
+        "points": 2
+      },
+      {
+        "texte": "Sorgho",
+        "points": 2
+      },
+      {
+        "texte": "Épeautre",
+        "points": 2
+      },
+      {
+        "texte": "Triticale",
+        "points": 5
+      },
+      {
+        "texte": "Fonio",
+        "points": 5
+      },
+      {
+        "texte": "Kamut",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 1
@@ -743,18 +2075,54 @@
     "theme": "sciences",
     "question": "Cite 9 types de cellules du corps humain",
     "reponses": [
-      { "texte": "Neurone", "points": 1 },
-      { "texte": "Globule rouge", "points": 1 },
-      { "texte": "Globule blanc", "points": 1 },
-      { "texte": "Spermatozoïde", "points": 1 },
-      { "texte": "Ovule", "points": 2 },
-      { "texte": "Cellule musculaire", "points": 2 },
-      { "texte": "Cellule épithéliale", "points": 2 },
-      { "texte": "Hépatocyte", "points": 2 },
-      { "texte": "Adipocyte", "points": 2 },
-      { "texte": "Ostéoblaste", "points": 5 },
-      { "texte": "Mélanocyte", "points": 5 },
-      { "texte": "Kératinocyte", "points": 5 }
+      {
+        "texte": "Neurone",
+        "points": 1
+      },
+      {
+        "texte": "Globule rouge",
+        "points": 1
+      },
+      {
+        "texte": "Globule blanc",
+        "points": 1
+      },
+      {
+        "texte": "Spermatozoïde",
+        "points": 1
+      },
+      {
+        "texte": "Ovule",
+        "points": 2
+      },
+      {
+        "texte": "Cellule musculaire",
+        "points": 2
+      },
+      {
+        "texte": "Cellule épithéliale",
+        "points": 2
+      },
+      {
+        "texte": "Hépatocyte",
+        "points": 2
+      },
+      {
+        "texte": "Adipocyte",
+        "points": 2
+      },
+      {
+        "texte": "Ostéoblaste",
+        "points": 5
+      },
+      {
+        "texte": "Mélanocyte",
+        "points": 5
+      },
+      {
+        "texte": "Kératinocyte",
+        "points": 5
+      }
     ],
     "bombe": "Virus",
     "difficulte": 3
@@ -763,18 +2131,54 @@
     "theme": "sciences",
     "question": "Cite 9 instruments de mesure scientifique",
     "reponses": [
-      { "texte": "Thermomètre", "points": 1 },
-      { "texte": "Chronomètre", "points": 1 },
-      { "texte": "Balance", "points": 1 },
-      { "texte": "Baromètre", "points": 1 },
-      { "texte": "Ampèremètre", "points": 2 },
-      { "texte": "Voltmètre", "points": 2 },
-      { "texte": "Sismographe", "points": 2 },
-      { "texte": "Hygromètre", "points": 2 },
-      { "texte": "Altimètre", "points": 2 },
-      { "texte": "Anémomètre", "points": 5 },
-      { "texte": "Manomètre", "points": 5 },
-      { "texte": "Luxmètre", "points": 5 }
+      {
+        "texte": "Thermomètre",
+        "points": 1
+      },
+      {
+        "texte": "Chronomètre",
+        "points": 1
+      },
+      {
+        "texte": "Balance",
+        "points": 1
+      },
+      {
+        "texte": "Baromètre",
+        "points": 1
+      },
+      {
+        "texte": "Ampèremètre",
+        "points": 2
+      },
+      {
+        "texte": "Voltmètre",
+        "points": 2
+      },
+      {
+        "texte": "Sismographe",
+        "points": 2
+      },
+      {
+        "texte": "Hygromètre",
+        "points": 2
+      },
+      {
+        "texte": "Altimètre",
+        "points": 2
+      },
+      {
+        "texte": "Anémomètre",
+        "points": 5
+      },
+      {
+        "texte": "Manomètre",
+        "points": 5
+      },
+      {
+        "texte": "Luxmètre",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -783,20 +2187,616 @@
     "theme": "sciences",
     "question": "Cite 9 maladies infectieuses",
     "reponses": [
-      { "texte": "Grippe", "points": 1 },
-      { "texte": "Rougeole", "points": 1 },
-      { "texte": "Varicelle", "points": 1 },
-      { "texte": "Rage", "points": 1 },
-      { "texte": "Tuberculose", "points": 2 },
-      { "texte": "Sida", "points": 2 },
-      { "texte": "Paludisme", "points": 2 },
-      { "texte": "Choléra", "points": 2 },
-      { "texte": "Tétanos", "points": 2 },
-      { "texte": "Peste", "points": 5 },
-      { "texte": "Hépatite", "points": 5 },
-      { "texte": "Pneumonie", "points": 5 }
+      {
+        "texte": "Grippe",
+        "points": 1
+      },
+      {
+        "texte": "Rougeole",
+        "points": 1
+      },
+      {
+        "texte": "Varicelle",
+        "points": 1
+      },
+      {
+        "texte": "Rage",
+        "points": 1
+      },
+      {
+        "texte": "Tuberculose",
+        "points": 2
+      },
+      {
+        "texte": "Sida",
+        "points": 2
+      },
+      {
+        "texte": "Paludisme",
+        "points": 2
+      },
+      {
+        "texte": "Choléra",
+        "points": 2
+      },
+      {
+        "texte": "Tétanos",
+        "points": 2
+      },
+      {
+        "texte": "Peste",
+        "points": 5
+      },
+      {
+        "texte": "Hépatite",
+        "points": 5
+      },
+      {
+        "texte": "Pneumonie",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
+  },
+  {
+    "theme": "sciences",
+    "question": "Cite 9 galaxies célèbres",
+    "reponses": [
+      {
+        "texte": "Voie lactée",
+        "points": 1
+      },
+      {
+        "texte": "Galaxie d'Andromède",
+        "points": 1
+      },
+      {
+        "texte": "Grand Nuage de Magellan",
+        "points": 1
+      },
+      {
+        "texte": "Petit Nuage de Magellan",
+        "points": 1
+      },
+      {
+        "texte": "Galaxie du Sombrero",
+        "points": 1
+      },
+      {
+        "texte": "Galaxie du Triangle",
+        "points": 2
+      },
+      {
+        "texte": "Galaxie du Tourbillon",
+        "points": 2
+      },
+      {
+        "texte": "Galaxie du Cigare",
+        "points": 2
+      },
+      {
+        "texte": "Galaxie de Bode",
+        "points": 2
+      },
+      {
+        "texte": "Centaurus A",
+        "points": 2
+      },
+      {
+        "texte": "Galaxie de l'Œil noir",
+        "points": 5
+      },
+      {
+        "texte": "Galaxie des Antennes",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "sciences",
+    "question": "Cite 9 plantes carnivores",
+    "reponses": [
+      {
+        "texte": "Dionée",
+        "points": 1
+      },
+      {
+        "texte": "Sarracénie",
+        "points": 1
+      },
+      {
+        "texte": "Népenthès",
+        "points": 1
+      },
+      {
+        "texte": "Droséra",
+        "points": 1
+      },
+      {
+        "texte": "Grassette",
+        "points": 2
+      },
+      {
+        "texte": "Utriculaire",
+        "points": 2
+      },
+      {
+        "texte": "Céphalote",
+        "points": 2
+      },
+      {
+        "texte": "Drosophyllum",
+        "points": 2
+      },
+      {
+        "texte": "Aldrovanda",
+        "points": 2
+      },
+      {
+        "texte": "Byblis",
+        "points": 5
+      },
+      {
+        "texte": "Heliamphora",
+        "points": 5
+      },
+      {
+        "texte": "Genlisea",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "sciences",
+    "question": "Cite 9 parties du cerveau humain",
+    "reponses": [
+      {
+        "texte": "Cervelet",
+        "points": 1
+      },
+      {
+        "texte": "Cortex cérébral",
+        "points": 1
+      },
+      {
+        "texte": "Hypothalamus",
+        "points": 1
+      },
+      {
+        "texte": "Thalamus",
+        "points": 1
+      },
+      {
+        "texte": "Tronc cérébral",
+        "points": 1
+      },
+      {
+        "texte": "Hippocampe",
+        "points": 2
+      },
+      {
+        "texte": "Amygdale",
+        "points": 2
+      },
+      {
+        "texte": "Bulbe rachidien",
+        "points": 2
+      },
+      {
+        "texte": "Lobe frontal",
+        "points": 2
+      },
+      {
+        "texte": "Corps calleux",
+        "points": 2
+      },
+      {
+        "texte": "Hypophyse",
+        "points": 5
+      },
+      {
+        "texte": "Glande pinéale",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "sciences",
+    "question": "Cite 9 unités de mesure de longueur",
+    "reponses": [
+      {
+        "texte": "Mètre",
+        "points": 1
+      },
+      {
+        "texte": "Kilomètre",
+        "points": 1
+      },
+      {
+        "texte": "Centimètre",
+        "points": 1
+      },
+      {
+        "texte": "Millimètre",
+        "points": 1
+      },
+      {
+        "texte": "Mile",
+        "points": 1
+      },
+      {
+        "texte": "Micromètre",
+        "points": 2
+      },
+      {
+        "texte": "Pouce",
+        "points": 2
+      },
+      {
+        "texte": "Pied",
+        "points": 2
+      },
+      {
+        "texte": "Année-lumière",
+        "points": 2
+      },
+      {
+        "texte": "Yard",
+        "points": 5
+      },
+      {
+        "texte": "Lieue",
+        "points": 5
+      },
+      {
+        "texte": "Parsec",
+        "points": 5
+      }
+    ],
+    "bombe": "Kilogramme",
+    "difficulte": 2
+  },
+  {
+    "theme": "sciences",
+    "question": "Cite 9 mathématiciens célèbres",
+    "reponses": [
+      {
+        "texte": "Pythagore",
+        "points": 1
+      },
+      {
+        "texte": "Thalès",
+        "points": 1
+      },
+      {
+        "texte": "Euclide",
+        "points": 1
+      },
+      {
+        "texte": "Archimède",
+        "points": 1
+      },
+      {
+        "texte": "Descartes",
+        "points": 1
+      },
+      {
+        "texte": "Pascal",
+        "points": 2
+      },
+      {
+        "texte": "Fibonacci",
+        "points": 2
+      },
+      {
+        "texte": "Fermat",
+        "points": 2
+      },
+      {
+        "texte": "Euler",
+        "points": 2
+      },
+      {
+        "texte": "Gauss",
+        "points": 2
+      },
+      {
+        "texte": "Poincaré",
+        "points": 5
+      },
+      {
+        "texte": "Turing",
+        "points": 5
+      }
+    ],
+    "bombe": "Marie Curie",
+    "difficulte": 2
+  },
+  {
+    "theme": "sciences",
+    "question": "Cite 9 inventions du XIXe siècle",
+    "reponses": [
+      {
+        "texte": "Téléphone",
+        "points": 1
+      },
+      {
+        "texte": "Ampoule électrique",
+        "points": 1
+      },
+      {
+        "texte": "Automobile",
+        "points": 1
+      },
+      {
+        "texte": "Photographie",
+        "points": 1
+      },
+      {
+        "texte": "Cinéma",
+        "points": 1
+      },
+      {
+        "texte": "Machine à écrire",
+        "points": 2
+      },
+      {
+        "texte": "Phonographe",
+        "points": 2
+      },
+      {
+        "texte": "Locomotive à vapeur",
+        "points": 2
+      },
+      {
+        "texte": "Télégraphe",
+        "points": 2
+      },
+      {
+        "texte": "Dynamite",
+        "points": 5
+      },
+      {
+        "texte": "Stéthoscope",
+        "points": 5
+      },
+      {
+        "texte": "Bicyclette",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "sciences",
+    "question": "Cite 9 vitamines",
+    "reponses": [
+      {
+        "texte": "Vitamine A",
+        "points": 1
+      },
+      {
+        "texte": "Vitamine C",
+        "points": 1
+      },
+      {
+        "texte": "Vitamine D",
+        "points": 1
+      },
+      {
+        "texte": "Vitamine E",
+        "points": 1
+      },
+      {
+        "texte": "Vitamine K",
+        "points": 1
+      },
+      {
+        "texte": "Vitamine B1",
+        "points": 2
+      },
+      {
+        "texte": "Vitamine B2",
+        "points": 2
+      },
+      {
+        "texte": "Vitamine B6",
+        "points": 2
+      },
+      {
+        "texte": "Vitamine B12",
+        "points": 2
+      },
+      {
+        "texte": "Vitamine B3",
+        "points": 5
+      },
+      {
+        "texte": "Vitamine B5",
+        "points": 5
+      },
+      {
+        "texte": "Vitamine B9",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "sciences",
+    "question": "Cite 9 sources d'énergie primaire",
+    "reponses": [
+      {
+        "texte": "Pétrole",
+        "points": 1
+      },
+      {
+        "texte": "Charbon",
+        "points": 1
+      },
+      {
+        "texte": "Gaz naturel",
+        "points": 1
+      },
+      {
+        "texte": "Solaire",
+        "points": 1
+      },
+      {
+        "texte": "Éolien",
+        "points": 1
+      },
+      {
+        "texte": "Bois",
+        "points": 2
+      },
+      {
+        "texte": "Nucléaire",
+        "points": 2
+      },
+      {
+        "texte": "Hydraulique",
+        "points": 2
+      },
+      {
+        "texte": "Géothermie",
+        "points": 2
+      },
+      {
+        "texte": "Biomasse",
+        "points": 2
+      },
+      {
+        "texte": "Marémotrice",
+        "points": 5
+      },
+      {
+        "texte": "Houlomotrice",
+        "points": 5
+      }
+    ],
+    "bombe": "Électricité",
+    "difficulte": 1
+  },
+  {
+    "theme": "sciences",
+    "question": "Cite 9 métaux simples",
+    "reponses": [
+      {
+        "texte": "Fer",
+        "points": 1
+      },
+      {
+        "texte": "Cuivre",
+        "points": 1
+      },
+      {
+        "texte": "Aluminium",
+        "points": 1
+      },
+      {
+        "texte": "Or",
+        "points": 1
+      },
+      {
+        "texte": "Argent",
+        "points": 1
+      },
+      {
+        "texte": "Zinc",
+        "points": 2
+      },
+      {
+        "texte": "Plomb",
+        "points": 2
+      },
+      {
+        "texte": "Étain",
+        "points": 2
+      },
+      {
+        "texte": "Nickel",
+        "points": 2
+      },
+      {
+        "texte": "Titane",
+        "points": 2
+      },
+      {
+        "texte": "Chrome",
+        "points": 5
+      },
+      {
+        "texte": "Mercure",
+        "points": 5
+      }
+    ],
+    "bombe": "Acier",
+    "difficulte": 1
+  },
+  {
+    "theme": "sciences",
+    "question": "Cite 9 animaux nocturnes",
+    "reponses": [
+      {
+        "texte": "Chouette",
+        "points": 1
+      },
+      {
+        "texte": "Hibou",
+        "points": 1
+      },
+      {
+        "texte": "Chauve-souris",
+        "points": 1
+      },
+      {
+        "texte": "Hérisson",
+        "points": 1
+      },
+      {
+        "texte": "Chat",
+        "points": 1
+      },
+      {
+        "texte": "Blaireau",
+        "points": 2
+      },
+      {
+        "texte": "Souris",
+        "points": 2
+      },
+      {
+        "texte": "Rat",
+        "points": 2
+      },
+      {
+        "texte": "Renard",
+        "points": 2
+      },
+      {
+        "texte": "Loup",
+        "points": 2
+      },
+      {
+        "texte": "Lynx",
+        "points": 5
+      },
+      {
+        "texte": "Panda roux",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 1
   }
 ]

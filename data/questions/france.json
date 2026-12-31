@@ -3,18 +3,54 @@
     "theme": "france",
     "question": "Cite 9 monuments situés à Paris intra-muros",
     "reponses": [
-      { "texte": "Tour Eiffel", "points": 1 },
-      { "texte": "Arc de Triomphe", "points": 1 },
-      { "texte": "Notre-Dame de Paris", "points": 1 },
-      { "texte": "Sacré-Cœur", "points": 1 },
-      { "texte": "Panthéon", "points": 2 },
-      { "texte": "Louvre", "points": 1 },
-      { "texte": "Opéra Garnier", "points": 2 },
-      { "texte": "Invalides", "points": 2 },
-      { "texte": "Grand Palais", "points": 2 },
-      { "texte": "Sainte-Chapelle", "points": 5 },
-      { "texte": "Centre Pompidou", "points": 5 },
-      { "texte": "Moulin Rouge", "points": 2 }
+      {
+        "texte": "Tour Eiffel",
+        "points": 1
+      },
+      {
+        "texte": "Arc de Triomphe",
+        "points": 1
+      },
+      {
+        "texte": "Notre-Dame de Paris",
+        "points": 1
+      },
+      {
+        "texte": "Sacré-Cœur",
+        "points": 1
+      },
+      {
+        "texte": "Panthéon",
+        "points": 2
+      },
+      {
+        "texte": "Louvre",
+        "points": 1
+      },
+      {
+        "texte": "Opéra Garnier",
+        "points": 2
+      },
+      {
+        "texte": "Invalides",
+        "points": 2
+      },
+      {
+        "texte": "Grand Palais",
+        "points": 2
+      },
+      {
+        "texte": "Sainte-Chapelle",
+        "points": 5
+      },
+      {
+        "texte": "Centre Pompidou",
+        "points": 5
+      },
+      {
+        "texte": "Moulin Rouge",
+        "points": 2
+      }
     ],
     "bombe": "Château de Versailles",
     "difficulte": 1
@@ -23,18 +59,54 @@
     "theme": "france",
     "question": "Cite 9 régions françaises métropolitaines",
     "reponses": [
-      { "texte": "Île-de-France", "points": 1 },
-      { "texte": "Bretagne", "points": 1 },
-      { "texte": "Normandie", "points": 1 },
-      { "texte": "Pays de la Loire", "points": 2 },
-      { "texte": "Centre-Val de Loire", "points": 2 },
-      { "texte": "Hauts-de-France", "points": 2 },
-      { "texte": "Grand Est", "points": 2 },
-      { "texte": "Bourgogne-Franche-Comté", "points": 5 },
-      { "texte": "Auvergne-Rhône-Alpes", "points": 2 },
-      { "texte": "Provence-Alpes-Côte d'Azur", "points": 1 },
-      { "texte": "Occitanie", "points": 5 },
-      { "texte": "Nouvelle-Aquitaine", "points": 5 }
+      {
+        "texte": "Île-de-France",
+        "points": 1
+      },
+      {
+        "texte": "Bretagne",
+        "points": 1
+      },
+      {
+        "texte": "Normandie",
+        "points": 1
+      },
+      {
+        "texte": "Pays de la Loire",
+        "points": 2
+      },
+      {
+        "texte": "Centre-Val de Loire",
+        "points": 2
+      },
+      {
+        "texte": "Hauts-de-France",
+        "points": 2
+      },
+      {
+        "texte": "Grand Est",
+        "points": 2
+      },
+      {
+        "texte": "Bourgogne-Franche-Comté",
+        "points": 5
+      },
+      {
+        "texte": "Auvergne-Rhône-Alpes",
+        "points": 2
+      },
+      {
+        "texte": "Provence-Alpes-Côte d'Azur",
+        "points": 1
+      },
+      {
+        "texte": "Occitanie",
+        "points": 5
+      },
+      {
+        "texte": "Nouvelle-Aquitaine",
+        "points": 5
+      }
     ],
     "bombe": "Languedoc-Roussillon",
     "difficulte": 2
@@ -43,18 +115,54 @@
     "theme": "france",
     "question": "Cite 9 fleuves français",
     "reponses": [
-      { "texte": "Loire", "points": 1 },
-      { "texte": "Seine", "points": 1 },
-      { "texte": "Rhône", "points": 1 },
-      { "texte": "Garonne", "points": 1 },
-      { "texte": "Meuse", "points": 2 },
-      { "texte": "Rhin", "points": 2 },
-      { "texte": "Escaut", "points": 2 },
-      { "texte": "Dordogne", "points": 2 },
-      { "texte": "Charente", "points": 5 },
-      { "texte": "Adour", "points": 5 },
-      { "texte": "Somme", "points": 2 },
-      { "texte": "Vilaine", "points": 5 }
+      {
+        "texte": "Loire",
+        "points": 1
+      },
+      {
+        "texte": "Seine",
+        "points": 1
+      },
+      {
+        "texte": "Rhône",
+        "points": 1
+      },
+      {
+        "texte": "Garonne",
+        "points": 1
+      },
+      {
+        "texte": "Meuse",
+        "points": 2
+      },
+      {
+        "texte": "Rhin",
+        "points": 2
+      },
+      {
+        "texte": "Escaut",
+        "points": 2
+      },
+      {
+        "texte": "Dordogne",
+        "points": 2
+      },
+      {
+        "texte": "Charente",
+        "points": 5
+      },
+      {
+        "texte": "Adour",
+        "points": 5
+      },
+      {
+        "texte": "Somme",
+        "points": 2
+      },
+      {
+        "texte": "Vilaine",
+        "points": 5
+      }
     ],
     "bombe": "Saône",
     "difficulte": 3
@@ -63,18 +171,54 @@
     "theme": "france",
     "question": "Cite 9 îles françaises",
     "reponses": [
-      { "texte": "Corse", "points": 1 },
-      { "texte": "Réunion", "points": 1 },
-      { "texte": "Guadeloupe", "points": 1 },
-      { "texte": "Martinique", "points": 1 },
-      { "texte": "Mayotte", "points": 2 },
-      { "texte": "Oléron", "points": 2 },
-      { "texte": "Noirmoutier", "points": 2 },
-      { "texte": "Ouessant", "points": 2 },
-      { "texte": "Belle-Île-en-Mer", "points": 5 },
-      { "texte": "Porquerolles", "points": 5 },
-      { "texte": "Tahiti", "points": 1 },
-      { "texte": "Nouvelle-Calédonie", "points": 2 }
+      {
+        "texte": "Corse",
+        "points": 1
+      },
+      {
+        "texte": "Réunion",
+        "points": 1
+      },
+      {
+        "texte": "Guadeloupe",
+        "points": 1
+      },
+      {
+        "texte": "Martinique",
+        "points": 1
+      },
+      {
+        "texte": "Mayotte",
+        "points": 2
+      },
+      {
+        "texte": "Oléron",
+        "points": 2
+      },
+      {
+        "texte": "Noirmoutier",
+        "points": 2
+      },
+      {
+        "texte": "Ouessant",
+        "points": 2
+      },
+      {
+        "texte": "Belle-Île-en-Mer",
+        "points": 5
+      },
+      {
+        "texte": "Porquerolles",
+        "points": 5
+      },
+      {
+        "texte": "Tahiti",
+        "points": 1
+      },
+      {
+        "texte": "Nouvelle-Calédonie",
+        "points": 2
+      }
     ],
     "bombe": "Île-de-France",
     "difficulte": 3
@@ -83,18 +227,54 @@
     "theme": "france",
     "question": "Cite 9 fromages français",
     "reponses": [
-      { "texte": "Camembert", "points": 1 },
-      { "texte": "Brie", "points": 1 },
-      { "texte": "Roquefort", "points": 1 },
-      { "texte": "Comté", "points": 1 },
-      { "texte": "Emmental", "points": 2 },
-      { "texte": "Reblochon", "points": 2 },
-      { "texte": "Munster", "points": 2 },
-      { "texte": "Cantal", "points": 2 },
-      { "texte": "Morbier", "points": 5 },
-      { "texte": "Saint-Nectaire", "points": 2 },
-      { "texte": "Maroilles", "points": 5 },
-      { "texte": "Ossau-Iraty", "points": 5 }
+      {
+        "texte": "Camembert",
+        "points": 1
+      },
+      {
+        "texte": "Brie",
+        "points": 1
+      },
+      {
+        "texte": "Roquefort",
+        "points": 1
+      },
+      {
+        "texte": "Comté",
+        "points": 1
+      },
+      {
+        "texte": "Emmental",
+        "points": 2
+      },
+      {
+        "texte": "Reblochon",
+        "points": 2
+      },
+      {
+        "texte": "Munster",
+        "points": 2
+      },
+      {
+        "texte": "Cantal",
+        "points": 2
+      },
+      {
+        "texte": "Morbier",
+        "points": 5
+      },
+      {
+        "texte": "Saint-Nectaire",
+        "points": 2
+      },
+      {
+        "texte": "Maroilles",
+        "points": 5
+      },
+      {
+        "texte": "Ossau-Iraty",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 1
@@ -103,18 +283,54 @@
     "theme": "france",
     "question": "Cite 9 départements français",
     "reponses": [
-      { "texte": "Paris", "points": 1 },
-      { "texte": "Nord", "points": 1 },
-      { "texte": "Gironde", "points": 1 },
-      { "texte": "Hérault", "points": 2 },
-      { "texte": "Alpes-Maritimes", "points": 2 },
-      { "texte": "Isère", "points": 2 },
-      { "texte": "Loire-Atlantique", "points": 2 },
-      { "texte": "Finistère", "points": 2 },
-      { "texte": "Vendée", "points": 1 },
-      { "texte": "Bas-Rhin", "points": 5 },
-      { "texte": "Haute-Garonne", "points": 5 },
-      { "texte": "Côte-d'Or", "points": 5 }
+      {
+        "texte": "Paris",
+        "points": 1
+      },
+      {
+        "texte": "Nord",
+        "points": 1
+      },
+      {
+        "texte": "Gironde",
+        "points": 1
+      },
+      {
+        "texte": "Hérault",
+        "points": 2
+      },
+      {
+        "texte": "Alpes-Maritimes",
+        "points": 2
+      },
+      {
+        "texte": "Isère",
+        "points": 2
+      },
+      {
+        "texte": "Loire-Atlantique",
+        "points": 2
+      },
+      {
+        "texte": "Finistère",
+        "points": 2
+      },
+      {
+        "texte": "Vendée",
+        "points": 1
+      },
+      {
+        "texte": "Bas-Rhin",
+        "points": 5
+      },
+      {
+        "texte": "Haute-Garonne",
+        "points": 5
+      },
+      {
+        "texte": "Côte-d'Or",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -123,18 +339,54 @@
     "theme": "france",
     "question": "Cite 9 villes d'Île-de-France",
     "reponses": [
-      { "texte": "Paris", "points": 1 },
-      { "texte": "Versailles", "points": 1 },
-      { "texte": "Saint-Denis", "points": 1 },
-      { "texte": "Boulogne-Billancourt", "points": 1 },
-      { "texte": "Nanterre", "points": 1 },
-      { "texte": "Créteil", "points": 2 },
-      { "texte": "Melun", "points": 2 },
-      { "texte": "Fontainebleau", "points": 2 },
-      { "texte": "Meaux", "points": 5 },
-      { "texte": "Argenteuil", "points": 2 },
-      { "texte": "Rueil-Malmaison", "points": 5 },
-      { "texte": "Pontoise", "points": 5 }
+      {
+        "texte": "Paris",
+        "points": 1
+      },
+      {
+        "texte": "Versailles",
+        "points": 1
+      },
+      {
+        "texte": "Saint-Denis",
+        "points": 1
+      },
+      {
+        "texte": "Boulogne-Billancourt",
+        "points": 1
+      },
+      {
+        "texte": "Nanterre",
+        "points": 1
+      },
+      {
+        "texte": "Créteil",
+        "points": 2
+      },
+      {
+        "texte": "Melun",
+        "points": 2
+      },
+      {
+        "texte": "Fontainebleau",
+        "points": 2
+      },
+      {
+        "texte": "Meaux",
+        "points": 5
+      },
+      {
+        "texte": "Argenteuil",
+        "points": 2
+      },
+      {
+        "texte": "Rueil-Malmaison",
+        "points": 5
+      },
+      {
+        "texte": "Pontoise",
+        "points": 5
+      }
     ],
     "bombe": "Lyon",
     "difficulte": 2
@@ -143,18 +395,54 @@
     "theme": "france",
     "question": "Cite 9 stations de ski françaises",
     "reponses": [
-      { "texte": "Val d'Isère", "points": 1 },
-      { "texte": "Chamonix", "points": 1 },
-      { "texte": "Courchevel", "points": 2 },
-      { "texte": "Méribel", "points": 2 },
-      { "texte": "Tignes", "points": 2 },
-      { "texte": "Les Deux Alpes", "points": 2 },
-      { "texte": "Alpe d'Huez", "points": 1 },
-      { "texte": "Val Thorens", "points": 5 },
-      { "texte": "La Plagne", "points": 5 },
-      { "texte": "Megève", "points": 1 },
-      { "texte": "Serre-Chevalier", "points": 5 },
-      { "texte": "Avoriaz", "points": 2 }
+      {
+        "texte": "Val d'Isère",
+        "points": 1
+      },
+      {
+        "texte": "Chamonix",
+        "points": 1
+      },
+      {
+        "texte": "Courchevel",
+        "points": 2
+      },
+      {
+        "texte": "Méribel",
+        "points": 2
+      },
+      {
+        "texte": "Tignes",
+        "points": 2
+      },
+      {
+        "texte": "Les Deux Alpes",
+        "points": 2
+      },
+      {
+        "texte": "Alpe d'Huez",
+        "points": 1
+      },
+      {
+        "texte": "Val Thorens",
+        "points": 5
+      },
+      {
+        "texte": "La Plagne",
+        "points": 5
+      },
+      {
+        "texte": "Megève",
+        "points": 1
+      },
+      {
+        "texte": "Serre-Chevalier",
+        "points": 5
+      },
+      {
+        "texte": "Avoriaz",
+        "points": 2
+      }
     ],
     "bombe": null,
     "difficulte": 3
@@ -163,18 +451,54 @@
     "theme": "france",
     "question": "Cite 9 chaînes de télévision françaises",
     "reponses": [
-      { "texte": "TF1", "points": 1 },
-      { "texte": "France 2", "points": 1 },
-      { "texte": "France 3", "points": 1 },
-      { "texte": "France 5", "points": 2 },
-      { "texte": "M6", "points": 1 },
-      { "texte": "Canal+", "points": 1 },
-      { "texte": "BFMTV", "points": 2 },
-      { "texte": "LCI", "points": 2 },
-      { "texte": "W9", "points": 2 },
-      { "texte": "Gulli", "points": 2 },
-      { "texte": "France Info", "points": 5 },
-      { "texte": "RMC Découverte", "points": 5 }
+      {
+        "texte": "TF1",
+        "points": 1
+      },
+      {
+        "texte": "France 2",
+        "points": 1
+      },
+      {
+        "texte": "France 3",
+        "points": 1
+      },
+      {
+        "texte": "France 5",
+        "points": 2
+      },
+      {
+        "texte": "M6",
+        "points": 1
+      },
+      {
+        "texte": "Canal+",
+        "points": 1
+      },
+      {
+        "texte": "BFMTV",
+        "points": 2
+      },
+      {
+        "texte": "LCI",
+        "points": 2
+      },
+      {
+        "texte": "W9",
+        "points": 2
+      },
+      {
+        "texte": "Gulli",
+        "points": 2
+      },
+      {
+        "texte": "France Info",
+        "points": 5
+      },
+      {
+        "texte": "RMC Découverte",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 1
@@ -183,18 +507,54 @@
     "theme": "france",
     "question": "Cite 9 écrivains français",
     "reponses": [
-      { "texte": "Victor Hugo", "points": 1 },
-      { "texte": "Molière", "points": 1 },
-      { "texte": "Balzac", "points": 1 },
-      { "texte": "Zola", "points": 2 },
-      { "texte": "Flaubert", "points": 2 },
-      { "texte": "Proust", "points": 2 },
-      { "texte": "Camus", "points": 1 },
-      { "texte": "Sartre", "points": 2 },
-      { "texte": "Voltaire", "points": 2 },
-      { "texte": "Alexandre Dumas", "points": 1 },
-      { "texte": "Baudelaire", "points": 5 },
-      { "texte": "Maupassant", "points": 5 }
+      {
+        "texte": "Victor Hugo",
+        "points": 1
+      },
+      {
+        "texte": "Molière",
+        "points": 1
+      },
+      {
+        "texte": "Balzac",
+        "points": 1
+      },
+      {
+        "texte": "Zola",
+        "points": 2
+      },
+      {
+        "texte": "Flaubert",
+        "points": 2
+      },
+      {
+        "texte": "Proust",
+        "points": 2
+      },
+      {
+        "texte": "Camus",
+        "points": 1
+      },
+      {
+        "texte": "Sartre",
+        "points": 2
+      },
+      {
+        "texte": "Voltaire",
+        "points": 2
+      },
+      {
+        "texte": "Alexandre Dumas",
+        "points": 1
+      },
+      {
+        "texte": "Baudelaire",
+        "points": 5
+      },
+      {
+        "texte": "Maupassant",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -203,18 +563,54 @@
     "theme": "france",
     "question": "Cite 9 jours fériés en France",
     "reponses": [
-      { "texte": "1er janvier", "points": 1 },
-      { "texte": "1er mai", "points": 1 },
-      { "texte": "8 mai", "points": 1 },
-      { "texte": "14 juillet", "points": 1 },
-      { "texte": "25 décembre", "points": 1 },
-      { "texte": "11 novembre", "points": 2 },
-      { "texte": "1er novembre", "points": 2 },
-      { "texte": "15 août", "points": 2 },
-      { "texte": "Lundi de Pâques", "points": 2 },
-      { "texte": "Ascension", "points": 5 },
-      { "texte": "Lundi de Pentecôte", "points": 5 },
-      { "texte": "Vendredi saint", "points": 5 }
+      {
+        "texte": "1er janvier",
+        "points": 1
+      },
+      {
+        "texte": "1er mai",
+        "points": 1
+      },
+      {
+        "texte": "8 mai",
+        "points": 1
+      },
+      {
+        "texte": "14 juillet",
+        "points": 1
+      },
+      {
+        "texte": "25 décembre",
+        "points": 1
+      },
+      {
+        "texte": "11 novembre",
+        "points": 2
+      },
+      {
+        "texte": "1er novembre",
+        "points": 2
+      },
+      {
+        "texte": "15 août",
+        "points": 2
+      },
+      {
+        "texte": "Lundi de Pâques",
+        "points": 2
+      },
+      {
+        "texte": "Ascension",
+        "points": 5
+      },
+      {
+        "texte": "Lundi de Pentecôte",
+        "points": 5
+      },
+      {
+        "texte": "Vendredi saint",
+        "points": 5
+      }
     ],
     "bombe": "Halloween",
     "difficulte": 1
@@ -223,18 +619,54 @@
     "theme": "france",
     "question": "Cite 9 produits du terroir français",
     "reponses": [
-      { "texte": "Champagne", "points": 1 },
-      { "texte": "Cognac", "points": 1 },
-      { "texte": "Moutarde de Dijon", "points": 1 },
-      { "texte": "Cidre de Normandie", "points": 1 },
-      { "texte": "Sel de Guérande", "points": 1 },
-      { "texte": "Calvados", "points": 2 },
-      { "texte": "Noix de Grenoble", "points": 2 },
-      { "texte": "Lentille verte du Puy", "points": 2 },
-      { "texte": "Piment d'Espelette", "points": 2 },
-      { "texte": "Huile d'olive de Nyons", "points": 5 },
-      { "texte": "Pruneau d'Agen", "points": 5 },
-      { "texte": "Volaille de Bresse", "points": 5 }
+      {
+        "texte": "Champagne",
+        "points": 1
+      },
+      {
+        "texte": "Cognac",
+        "points": 1
+      },
+      {
+        "texte": "Moutarde de Dijon",
+        "points": 1
+      },
+      {
+        "texte": "Cidre de Normandie",
+        "points": 1
+      },
+      {
+        "texte": "Sel de Guérande",
+        "points": 1
+      },
+      {
+        "texte": "Calvados",
+        "points": 2
+      },
+      {
+        "texte": "Noix de Grenoble",
+        "points": 2
+      },
+      {
+        "texte": "Lentille verte du Puy",
+        "points": 2
+      },
+      {
+        "texte": "Piment d'Espelette",
+        "points": 2
+      },
+      {
+        "texte": "Huile d'olive de Nyons",
+        "points": 5
+      },
+      {
+        "texte": "Pruneau d'Agen",
+        "points": 5
+      },
+      {
+        "texte": "Volaille de Bresse",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -243,18 +675,54 @@
     "theme": "france",
     "question": "Cite 9 peintres français",
     "reponses": [
-      { "texte": "Monet", "points": 1 },
-      { "texte": "Renoir", "points": 1 },
-      { "texte": "Cézanne", "points": 1 },
-      { "texte": "Degas", "points": 1 },
-      { "texte": "Manet", "points": 1 },
-      { "texte": "Gauguin", "points": 2 },
-      { "texte": "Toulouse-Lautrec", "points": 2 },
-      { "texte": "Matisse", "points": 2 },
-      { "texte": "Delacroix", "points": 2 },
-      { "texte": "Braque", "points": 5 },
-      { "texte": "Courbet", "points": 5 },
-      { "texte": "Poussin", "points": 5 }
+      {
+        "texte": "Monet",
+        "points": 1
+      },
+      {
+        "texte": "Renoir",
+        "points": 1
+      },
+      {
+        "texte": "Cézanne",
+        "points": 1
+      },
+      {
+        "texte": "Degas",
+        "points": 1
+      },
+      {
+        "texte": "Manet",
+        "points": 1
+      },
+      {
+        "texte": "Gauguin",
+        "points": 2
+      },
+      {
+        "texte": "Toulouse-Lautrec",
+        "points": 2
+      },
+      {
+        "texte": "Matisse",
+        "points": 2
+      },
+      {
+        "texte": "Delacroix",
+        "points": 2
+      },
+      {
+        "texte": "Braque",
+        "points": 5
+      },
+      {
+        "texte": "Courbet",
+        "points": 5
+      },
+      {
+        "texte": "Poussin",
+        "points": 5
+      }
     ],
     "bombe": "Van Gogh",
     "difficulte": 2
@@ -263,18 +731,54 @@
     "theme": "france",
     "question": "Cite 9 villes françaises traversées par la Loire",
     "reponses": [
-      { "texte": "Nantes", "points": 1 },
-      { "texte": "Tours", "points": 1 },
-      { "texte": "Orléans", "points": 1 },
-      { "texte": "Angers", "points": 1 },
-      { "texte": "Blois", "points": 1 },
-      { "texte": "Nevers", "points": 2 },
-      { "texte": "Roanne", "points": 2 },
-      { "texte": "Saumur", "points": 2 },
-      { "texte": "Amboise", "points": 2 },
-      { "texte": "Saint-Nazaire", "points": 5 },
-      { "texte": "Gien", "points": 5 },
-      { "texte": "Beaugency", "points": 5 }
+      {
+        "texte": "Nantes",
+        "points": 1
+      },
+      {
+        "texte": "Tours",
+        "points": 1
+      },
+      {
+        "texte": "Orléans",
+        "points": 1
+      },
+      {
+        "texte": "Angers",
+        "points": 1
+      },
+      {
+        "texte": "Blois",
+        "points": 1
+      },
+      {
+        "texte": "Nevers",
+        "points": 2
+      },
+      {
+        "texte": "Roanne",
+        "points": 2
+      },
+      {
+        "texte": "Saumur",
+        "points": 2
+      },
+      {
+        "texte": "Amboise",
+        "points": 2
+      },
+      {
+        "texte": "Saint-Nazaire",
+        "points": 5
+      },
+      {
+        "texte": "Gien",
+        "points": 5
+      },
+      {
+        "texte": "Beaugency",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 3
@@ -283,18 +787,54 @@
     "theme": "france",
     "question": "Cite 9 cathédrales françaises",
     "reponses": [
-      { "texte": "Notre-Dame de Paris", "points": 1 },
-      { "texte": "Cathédrale de Reims", "points": 1 },
-      { "texte": "Cathédrale de Strasbourg", "points": 1 },
-      { "texte": "Cathédrale de Chartres", "points": 1 },
-      { "texte": "Cathédrale de Rouen", "points": 1 },
-      { "texte": "Cathédrale d'Amiens", "points": 2 },
-      { "texte": "Cathédrale de Bourges", "points": 2 },
-      { "texte": "Cathédrale de Lyon", "points": 2 },
-      { "texte": "Cathédrale de Nantes", "points": 2 },
-      { "texte": "Cathédrale de Beauvais", "points": 5 },
-      { "texte": "Cathédrale d'Albi", "points": 5 },
-      { "texte": "Cathédrale de Metz", "points": 5 }
+      {
+        "texte": "Notre-Dame de Paris",
+        "points": 1
+      },
+      {
+        "texte": "Cathédrale de Reims",
+        "points": 1
+      },
+      {
+        "texte": "Cathédrale de Strasbourg",
+        "points": 1
+      },
+      {
+        "texte": "Cathédrale de Chartres",
+        "points": 1
+      },
+      {
+        "texte": "Cathédrale de Rouen",
+        "points": 1
+      },
+      {
+        "texte": "Cathédrale d'Amiens",
+        "points": 2
+      },
+      {
+        "texte": "Cathédrale de Bourges",
+        "points": 2
+      },
+      {
+        "texte": "Cathédrale de Lyon",
+        "points": 2
+      },
+      {
+        "texte": "Cathédrale de Nantes",
+        "points": 2
+      },
+      {
+        "texte": "Cathédrale de Beauvais",
+        "points": 5
+      },
+      {
+        "texte": "Cathédrale d'Albi",
+        "points": 5
+      },
+      {
+        "texte": "Cathédrale de Metz",
+        "points": 5
+      }
     ],
     "bombe": "Sacré-Cœur",
     "difficulte": 3
@@ -303,18 +843,54 @@
     "theme": "france",
     "question": "Cite 9 montagnes françaises",
     "reponses": [
-      { "texte": "Mont Blanc", "points": 1 },
-      { "texte": "Mont Ventoux", "points": 1 },
-      { "texte": "Puy de Dôme", "points": 1 },
-      { "texte": "Pic du Midi de Bigorre", "points": 1 },
-      { "texte": "Canigou", "points": 1 },
-      { "texte": "Mont Lozère", "points": 2 },
-      { "texte": "Grand Ballon", "points": 2 },
-      { "texte": "Barre des Écrins", "points": 2 },
-      { "texte": "Aiguille du Midi", "points": 2 },
-      { "texte": "Mont Mézenc", "points": 5 },
-      { "texte": "Mont Aiguille", "points": 5 },
-      { "texte": "La Meije", "points": 5 }
+      {
+        "texte": "Mont Blanc",
+        "points": 1
+      },
+      {
+        "texte": "Mont Ventoux",
+        "points": 1
+      },
+      {
+        "texte": "Puy de Dôme",
+        "points": 1
+      },
+      {
+        "texte": "Pic du Midi de Bigorre",
+        "points": 1
+      },
+      {
+        "texte": "Canigou",
+        "points": 1
+      },
+      {
+        "texte": "Mont Lozère",
+        "points": 2
+      },
+      {
+        "texte": "Grand Ballon",
+        "points": 2
+      },
+      {
+        "texte": "Barre des Écrins",
+        "points": 2
+      },
+      {
+        "texte": "Aiguille du Midi",
+        "points": 2
+      },
+      {
+        "texte": "Mont Mézenc",
+        "points": 5
+      },
+      {
+        "texte": "Mont Aiguille",
+        "points": 5
+      },
+      {
+        "texte": "La Meije",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 3
@@ -323,18 +899,54 @@
     "theme": "france",
     "question": "Cite 9 acteurs français célèbres",
     "reponses": [
-      { "texte": "Louis de Funès", "points": 1 },
-      { "texte": "Jean Gabin", "points": 1 },
-      { "texte": "Jean-Paul Belmondo", "points": 1 },
-      { "texte": "Alain Delon", "points": 1 },
-      { "texte": "Bourvil", "points": 1 },
-      { "texte": "Jean Reno", "points": 2 },
-      { "texte": "Omar Sy", "points": 2 },
-      { "texte": "Pierre Richard", "points": 2 },
-      { "texte": "Vincent Cassel", "points": 2 },
-      { "texte": "Jean-Louis Trintignant", "points": 5 },
-      { "texte": "Fabrice Luchini", "points": 5 },
-      { "texte": "Michel Piccoli", "points": 5 }
+      {
+        "texte": "Louis de Funès",
+        "points": 1
+      },
+      {
+        "texte": "Jean Gabin",
+        "points": 1
+      },
+      {
+        "texte": "Jean-Paul Belmondo",
+        "points": 1
+      },
+      {
+        "texte": "Alain Delon",
+        "points": 1
+      },
+      {
+        "texte": "Bourvil",
+        "points": 1
+      },
+      {
+        "texte": "Jean Reno",
+        "points": 2
+      },
+      {
+        "texte": "Omar Sy",
+        "points": 2
+      },
+      {
+        "texte": "Pierre Richard",
+        "points": 2
+      },
+      {
+        "texte": "Vincent Cassel",
+        "points": 2
+      },
+      {
+        "texte": "Jean-Louis Trintignant",
+        "points": 5
+      },
+      {
+        "texte": "Fabrice Luchini",
+        "points": 5
+      },
+      {
+        "texte": "Michel Piccoli",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 1
@@ -343,18 +955,54 @@
     "theme": "france",
     "question": "Cite 9 villes de la région Bretagne",
     "reponses": [
-      { "texte": "Rennes", "points": 1 },
-      { "texte": "Brest", "points": 1 },
-      { "texte": "Quimper", "points": 1 },
-      { "texte": "Lorient", "points": 1 },
-      { "texte": "Vannes", "points": 1 },
-      { "texte": "Saint-Malo", "points": 2 },
-      { "texte": "Saint-Brieuc", "points": 2 },
-      { "texte": "Morlaix", "points": 2 },
-      { "texte": "Concarneau", "points": 2 },
-      { "texte": "Dinan", "points": 5 },
-      { "texte": "Fougères", "points": 5 },
-      { "texte": "Douarnenez", "points": 5 }
+      {
+        "texte": "Rennes",
+        "points": 1
+      },
+      {
+        "texte": "Brest",
+        "points": 1
+      },
+      {
+        "texte": "Quimper",
+        "points": 1
+      },
+      {
+        "texte": "Lorient",
+        "points": 1
+      },
+      {
+        "texte": "Vannes",
+        "points": 1
+      },
+      {
+        "texte": "Saint-Malo",
+        "points": 2
+      },
+      {
+        "texte": "Saint-Brieuc",
+        "points": 2
+      },
+      {
+        "texte": "Morlaix",
+        "points": 2
+      },
+      {
+        "texte": "Concarneau",
+        "points": 2
+      },
+      {
+        "texte": "Dinan",
+        "points": 5
+      },
+      {
+        "texte": "Fougères",
+        "points": 5
+      },
+      {
+        "texte": "Douarnenez",
+        "points": 5
+      }
     ],
     "bombe": "Nantes",
     "difficulte": 1
@@ -363,18 +1011,54 @@
     "theme": "france",
     "question": "Cite 9 régions viticoles françaises",
     "reponses": [
-      { "texte": "Bordeaux", "points": 1 },
-      { "texte": "Bourgogne", "points": 1 },
-      { "texte": "Champagne", "points": 1 },
-      { "texte": "Alsace", "points": 1 },
-      { "texte": "Beaujolais", "points": 1 },
-      { "texte": "Vallée du Rhône", "points": 2 },
-      { "texte": "Val de Loire", "points": 2 },
-      { "texte": "Provence", "points": 2 },
-      { "texte": "Languedoc", "points": 2 },
-      { "texte": "Sud-Ouest", "points": 5 },
-      { "texte": "Jura", "points": 5 },
-      { "texte": "Savoie", "points": 5 }
+      {
+        "texte": "Bordeaux",
+        "points": 1
+      },
+      {
+        "texte": "Bourgogne",
+        "points": 1
+      },
+      {
+        "texte": "Champagne",
+        "points": 1
+      },
+      {
+        "texte": "Alsace",
+        "points": 1
+      },
+      {
+        "texte": "Beaujolais",
+        "points": 1
+      },
+      {
+        "texte": "Vallée du Rhône",
+        "points": 2
+      },
+      {
+        "texte": "Val de Loire",
+        "points": 2
+      },
+      {
+        "texte": "Provence",
+        "points": 2
+      },
+      {
+        "texte": "Languedoc",
+        "points": 2
+      },
+      {
+        "texte": "Sud-Ouest",
+        "points": 5
+      },
+      {
+        "texte": "Jura",
+        "points": 5
+      },
+      {
+        "texte": "Savoie",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -383,18 +1067,54 @@
     "theme": "france",
     "question": "Cite 9 monuments français célèbres situés hors de Paris",
     "reponses": [
-      { "texte": "Mont-Saint-Michel", "points": 1 },
-      { "texte": "Château de Versailles", "points": 1 },
-      { "texte": "Pont du Gard", "points": 1 },
-      { "texte": "Cité de Carcassonne", "points": 1 },
-      { "texte": "Palais des Papes", "points": 1 },
-      { "texte": "Arènes de Nîmes", "points": 2 },
-      { "texte": "Cathédrale de Strasbourg", "points": 2 },
-      { "texte": "Notre-Dame de la Garde", "points": 2 },
-      { "texte": "Château de Chambord", "points": 2 },
-      { "texte": "Fort Boyard", "points": 5 },
-      { "texte": "Hospices de Beaune", "points": 5 },
-      { "texte": "Basilique de Vézelay", "points": 5 }
+      {
+        "texte": "Mont-Saint-Michel",
+        "points": 1
+      },
+      {
+        "texte": "Château de Versailles",
+        "points": 1
+      },
+      {
+        "texte": "Pont du Gard",
+        "points": 1
+      },
+      {
+        "texte": "Cité de Carcassonne",
+        "points": 1
+      },
+      {
+        "texte": "Palais des Papes",
+        "points": 1
+      },
+      {
+        "texte": "Arènes de Nîmes",
+        "points": 2
+      },
+      {
+        "texte": "Cathédrale de Strasbourg",
+        "points": 2
+      },
+      {
+        "texte": "Notre-Dame de la Garde",
+        "points": 2
+      },
+      {
+        "texte": "Château de Chambord",
+        "points": 2
+      },
+      {
+        "texte": "Fort Boyard",
+        "points": 5
+      },
+      {
+        "texte": "Hospices de Beaune",
+        "points": 5
+      },
+      {
+        "texte": "Basilique de Vézelay",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -403,18 +1123,54 @@
     "theme": "france",
     "question": "Cite 9 des plus grandes villes de France",
     "reponses": [
-      { "texte": "Paris", "points": 1 },
-      { "texte": "Marseille", "points": 1 },
-      { "texte": "Lyon", "points": 1 },
-      { "texte": "Toulouse", "points": 1 },
-      { "texte": "Nice", "points": 1 },
-      { "texte": "Nantes", "points": 2 },
-      { "texte": "Montpellier", "points": 2 },
-      { "texte": "Strasbourg", "points": 2 },
-      { "texte": "Bordeaux", "points": 2 },
-      { "texte": "Lille", "points": 2 },
-      { "texte": "Rennes", "points": 5 },
-      { "texte": "Toulon", "points": 5 }
+      {
+        "texte": "Paris",
+        "points": 1
+      },
+      {
+        "texte": "Marseille",
+        "points": 1
+      },
+      {
+        "texte": "Lyon",
+        "points": 1
+      },
+      {
+        "texte": "Toulouse",
+        "points": 1
+      },
+      {
+        "texte": "Nice",
+        "points": 1
+      },
+      {
+        "texte": "Nantes",
+        "points": 2
+      },
+      {
+        "texte": "Montpellier",
+        "points": 2
+      },
+      {
+        "texte": "Strasbourg",
+        "points": 2
+      },
+      {
+        "texte": "Bordeaux",
+        "points": 2
+      },
+      {
+        "texte": "Lille",
+        "points": 2
+      },
+      {
+        "texte": "Rennes",
+        "points": 5
+      },
+      {
+        "texte": "Toulon",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 1
@@ -423,18 +1179,54 @@
     "theme": "france",
     "question": "Cite 9 massifs montagneux français",
     "reponses": [
-      { "texte": "Alpes", "points": 1 },
-      { "texte": "Pyrénées", "points": 1 },
-      { "texte": "Massif Central", "points": 1 },
-      { "texte": "Jura", "points": 1 },
-      { "texte": "Vosges", "points": 1 },
-      { "texte": "Massif Corse", "points": 2 },
-      { "texte": "Ardennes", "points": 2 },
-      { "texte": "Morvan", "points": 2 },
-      { "texte": "Maures", "points": 2 },
-      { "texte": "Estérel", "points": 2 },
-      { "texte": "Massif Armoricain", "points": 5 },
-      { "texte": "Aubrac", "points": 5 }
+      {
+        "texte": "Alpes",
+        "points": 1
+      },
+      {
+        "texte": "Pyrénées",
+        "points": 1
+      },
+      {
+        "texte": "Massif Central",
+        "points": 1
+      },
+      {
+        "texte": "Jura",
+        "points": 1
+      },
+      {
+        "texte": "Vosges",
+        "points": 1
+      },
+      {
+        "texte": "Massif Corse",
+        "points": 2
+      },
+      {
+        "texte": "Ardennes",
+        "points": 2
+      },
+      {
+        "texte": "Morvan",
+        "points": 2
+      },
+      {
+        "texte": "Maures",
+        "points": 2
+      },
+      {
+        "texte": "Estérel",
+        "points": 2
+      },
+      {
+        "texte": "Massif Armoricain",
+        "points": 5
+      },
+      {
+        "texte": "Aubrac",
+        "points": 5
+      }
     ],
     "bombe": "Oural",
     "difficulte": 2
@@ -443,18 +1235,54 @@
     "theme": "france",
     "question": "Cite 9 lacs français",
     "reponses": [
-      { "texte": "Lac Léman", "points": 1 },
-      { "texte": "Lac d'Annecy", "points": 1 },
-      { "texte": "Lac du Bourget", "points": 1 },
-      { "texte": "Lac de Serre-Ponçon", "points": 1 },
-      { "texte": "Lac de Grand-Lieu", "points": 1 },
-      { "texte": "Lac du Der-Chantecoq", "points": 2 },
-      { "texte": "Lac de Paladru", "points": 2 },
-      { "texte": "Lac de Vouglans", "points": 2 },
-      { "texte": "Lac d'Allos", "points": 2 },
-      { "texte": "Lac de Saint-Cassien", "points": 2 },
-      { "texte": "Lac de Naussac", "points": 5 },
-      { "texte": "Lac d'Hourtin", "points": 5 }
+      {
+        "texte": "Lac Léman",
+        "points": 1
+      },
+      {
+        "texte": "Lac d'Annecy",
+        "points": 1
+      },
+      {
+        "texte": "Lac du Bourget",
+        "points": 1
+      },
+      {
+        "texte": "Lac de Serre-Ponçon",
+        "points": 1
+      },
+      {
+        "texte": "Lac de Grand-Lieu",
+        "points": 1
+      },
+      {
+        "texte": "Lac du Der-Chantecoq",
+        "points": 2
+      },
+      {
+        "texte": "Lac de Paladru",
+        "points": 2
+      },
+      {
+        "texte": "Lac de Vouglans",
+        "points": 2
+      },
+      {
+        "texte": "Lac d'Allos",
+        "points": 2
+      },
+      {
+        "texte": "Lac de Saint-Cassien",
+        "points": 2
+      },
+      {
+        "texte": "Lac de Naussac",
+        "points": 5
+      },
+      {
+        "texte": "Lac d'Hourtin",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 3
@@ -463,18 +1291,54 @@
     "theme": "france",
     "question": "Cite 9 anciennes régions françaises (avant 2016)",
     "reponses": [
-      { "texte": "Alsace", "points": 1 },
-      { "texte": "Lorraine", "points": 1 },
-      { "texte": "Champagne-Ardenne", "points": 1 },
-      { "texte": "Bourgogne", "points": 1 },
-      { "texte": "Franche-Comté", "points": 1 },
-      { "texte": "Rhône-Alpes", "points": 2 },
-      { "texte": "Auvergne", "points": 2 },
-      { "texte": "Languedoc-Roussillon", "points": 2 },
-      { "texte": "Midi-Pyrénées", "points": 2 },
-      { "texte": "Aquitaine", "points": 2 },
-      { "texte": "Poitou-Charentes", "points": 5 },
-      { "texte": "Nord-Pas-de-Calais", "points": 5 }
+      {
+        "texte": "Alsace",
+        "points": 1
+      },
+      {
+        "texte": "Lorraine",
+        "points": 1
+      },
+      {
+        "texte": "Champagne-Ardenne",
+        "points": 1
+      },
+      {
+        "texte": "Bourgogne",
+        "points": 1
+      },
+      {
+        "texte": "Franche-Comté",
+        "points": 1
+      },
+      {
+        "texte": "Rhône-Alpes",
+        "points": 2
+      },
+      {
+        "texte": "Auvergne",
+        "points": 2
+      },
+      {
+        "texte": "Languedoc-Roussillon",
+        "points": 2
+      },
+      {
+        "texte": "Midi-Pyrénées",
+        "points": 2
+      },
+      {
+        "texte": "Aquitaine",
+        "points": 2
+      },
+      {
+        "texte": "Poitou-Charentes",
+        "points": 5
+      },
+      {
+        "texte": "Nord-Pas-de-Calais",
+        "points": 5
+      }
     ],
     "bombe": "Occitanie",
     "difficulte": 2
@@ -483,18 +1347,54 @@
     "theme": "france",
     "question": "Cite 9 desserts français",
     "reponses": [
-      { "texte": "Crème brûlée", "points": 1 },
-      { "texte": "Macaron", "points": 1 },
-      { "texte": "Éclair au chocolat", "points": 1 },
-      { "texte": "Tarte Tatin", "points": 1 },
-      { "texte": "Mille-feuille", "points": 1 },
-      { "texte": "Paris-Brest", "points": 2 },
-      { "texte": "Profiteroles", "points": 2 },
-      { "texte": "Crêpe Suzette", "points": 2 },
-      { "texte": "Île flottante", "points": 2 },
-      { "texte": "Canelé", "points": 2 },
-      { "texte": "Kouign-amann", "points": 5 },
-      { "texte": "Far breton", "points": 5 }
+      {
+        "texte": "Crème brûlée",
+        "points": 1
+      },
+      {
+        "texte": "Macaron",
+        "points": 1
+      },
+      {
+        "texte": "Éclair au chocolat",
+        "points": 1
+      },
+      {
+        "texte": "Tarte Tatin",
+        "points": 1
+      },
+      {
+        "texte": "Mille-feuille",
+        "points": 1
+      },
+      {
+        "texte": "Paris-Brest",
+        "points": 2
+      },
+      {
+        "texte": "Profiteroles",
+        "points": 2
+      },
+      {
+        "texte": "Crêpe Suzette",
+        "points": 2
+      },
+      {
+        "texte": "Île flottante",
+        "points": 2
+      },
+      {
+        "texte": "Canelé",
+        "points": 2
+      },
+      {
+        "texte": "Kouign-amann",
+        "points": 5
+      },
+      {
+        "texte": "Far breton",
+        "points": 5
+      }
     ],
     "bombe": "Tiramisu",
     "difficulte": 1
@@ -503,18 +1403,54 @@
     "theme": "france",
     "question": "Cite 9 places célèbres des villes de France",
     "reponses": [
-      { "texte": "Place de la Concorde", "points": 1 },
-      { "texte": "Place de la Bastille", "points": 1 },
-      { "texte": "Place du Capitole", "points": 1 },
-      { "texte": "Place Stanislas", "points": 1 },
-      { "texte": "Place Bellecour", "points": 1 },
-      { "texte": "Place des Vosges", "points": 2 },
-      { "texte": "Place des Terreaux", "points": 2 },
-      { "texte": "Place Kléber", "points": 2 },
-      { "texte": "Place Masséna", "points": 2 },
-      { "texte": "Place Vendôme", "points": 2 },
-      { "texte": "Place Ducale", "points": 5 },
-      { "texte": "Place des Quinconces", "points": 5 }
+      {
+        "texte": "Place de la Concorde",
+        "points": 1
+      },
+      {
+        "texte": "Place de la Bastille",
+        "points": 1
+      },
+      {
+        "texte": "Place du Capitole",
+        "points": 1
+      },
+      {
+        "texte": "Place Stanislas",
+        "points": 1
+      },
+      {
+        "texte": "Place Bellecour",
+        "points": 1
+      },
+      {
+        "texte": "Place des Vosges",
+        "points": 2
+      },
+      {
+        "texte": "Place des Terreaux",
+        "points": 2
+      },
+      {
+        "texte": "Place Kléber",
+        "points": 2
+      },
+      {
+        "texte": "Place Masséna",
+        "points": 2
+      },
+      {
+        "texte": "Place Vendôme",
+        "points": 2
+      },
+      {
+        "texte": "Place Ducale",
+        "points": 5
+      },
+      {
+        "texte": "Place des Quinconces",
+        "points": 5
+      }
     ],
     "bombe": "Place Rouge",
     "difficulte": 3
@@ -523,18 +1459,54 @@
     "theme": "france",
     "question": "Cite 9 aéroports français",
     "reponses": [
-      { "texte": "Paris-Charles-de-Gaulle", "points": 1 },
-      { "texte": "Paris-Orly", "points": 1 },
-      { "texte": "Nice-Côte d'Azur", "points": 1 },
-      { "texte": "Lyon-Saint-Exupéry", "points": 1 },
-      { "texte": "Marseille-Provence", "points": 1 },
-      { "texte": "Toulouse-Blagnac", "points": 2 },
-      { "texte": "Bordeaux-Mérignac", "points": 2 },
-      { "texte": "Montpellier-Méditerranée", "points": 2 },
-      { "texte": "Nantes-Atlantique", "points": 2 },
-      { "texte": "Beauvais-Tillé", "points": 2 },
-      { "texte": "Lille-Lesquin", "points": 5 },
-      { "texte": "Strasbourg-Entzheim", "points": 5 }
+      {
+        "texte": "Paris-Charles-de-Gaulle",
+        "points": 1
+      },
+      {
+        "texte": "Paris-Orly",
+        "points": 1
+      },
+      {
+        "texte": "Nice-Côte d'Azur",
+        "points": 1
+      },
+      {
+        "texte": "Lyon-Saint-Exupéry",
+        "points": 1
+      },
+      {
+        "texte": "Marseille-Provence",
+        "points": 1
+      },
+      {
+        "texte": "Toulouse-Blagnac",
+        "points": 2
+      },
+      {
+        "texte": "Bordeaux-Mérignac",
+        "points": 2
+      },
+      {
+        "texte": "Montpellier-Méditerranée",
+        "points": 2
+      },
+      {
+        "texte": "Nantes-Atlantique",
+        "points": 2
+      },
+      {
+        "texte": "Beauvais-Tillé",
+        "points": 2
+      },
+      {
+        "texte": "Lille-Lesquin",
+        "points": 5
+      },
+      {
+        "texte": "Strasbourg-Entzheim",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 3
@@ -543,18 +1515,54 @@
     "theme": "france",
     "question": "Cite 9 clubs de football français",
     "reponses": [
-      { "texte": "Paris Saint-Germain", "points": 1 },
-      { "texte": "Olympique de Marseille", "points": 1 },
-      { "texte": "Olympique lyonnais", "points": 1 },
-      { "texte": "OGC Nice", "points": 1 },
-      { "texte": "Montpellier HSC", "points": 1 },
-      { "texte": "AS Saint-Étienne", "points": 2 },
-      { "texte": "FC Nantes", "points": 2 },
-      { "texte": "LOSC Lille", "points": 2 },
-      { "texte": "RC Lens", "points": 2 },
-      { "texte": "RC Strasbourg", "points": 2 },
-      { "texte": "Stade de Reims", "points": 5 },
-      { "texte": "AJ Auxerre", "points": 5 }
+      {
+        "texte": "Paris Saint-Germain",
+        "points": 1
+      },
+      {
+        "texte": "Olympique de Marseille",
+        "points": 1
+      },
+      {
+        "texte": "Olympique lyonnais",
+        "points": 1
+      },
+      {
+        "texte": "OGC Nice",
+        "points": 1
+      },
+      {
+        "texte": "Montpellier HSC",
+        "points": 1
+      },
+      {
+        "texte": "AS Saint-Étienne",
+        "points": 2
+      },
+      {
+        "texte": "FC Nantes",
+        "points": 2
+      },
+      {
+        "texte": "LOSC Lille",
+        "points": 2
+      },
+      {
+        "texte": "RC Lens",
+        "points": 2
+      },
+      {
+        "texte": "RC Strasbourg",
+        "points": 2
+      },
+      {
+        "texte": "Stade de Reims",
+        "points": 5
+      },
+      {
+        "texte": "AJ Auxerre",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 1
@@ -563,18 +1571,54 @@
     "theme": "france",
     "question": "Cite 9 châteaux français situés hors de la vallée de la Loire",
     "reponses": [
-      { "texte": "Château de Versailles", "points": 1 },
-      { "texte": "Château de Fontainebleau", "points": 1 },
-      { "texte": "Château de Chantilly", "points": 1 },
-      { "texte": "Château du Haut-Kœnigsbourg", "points": 1 },
-      { "texte": "Château de Vincennes", "points": 1 },
-      { "texte": "Château de Pierrefonds", "points": 2 },
-      { "texte": "Château de Josselin", "points": 2 },
-      { "texte": "Château de Fougères", "points": 2 },
-      { "texte": "Château de Beynac", "points": 2 },
-      { "texte": "Château de Castelnaud", "points": 2 },
-      { "texte": "Château de Bonaguil", "points": 5 },
-      { "texte": "Château de Suscinio", "points": 5 }
+      {
+        "texte": "Château de Versailles",
+        "points": 1
+      },
+      {
+        "texte": "Château de Fontainebleau",
+        "points": 1
+      },
+      {
+        "texte": "Château de Chantilly",
+        "points": 1
+      },
+      {
+        "texte": "Château du Haut-Kœnigsbourg",
+        "points": 1
+      },
+      {
+        "texte": "Château de Vincennes",
+        "points": 1
+      },
+      {
+        "texte": "Château de Pierrefonds",
+        "points": 2
+      },
+      {
+        "texte": "Château de Josselin",
+        "points": 2
+      },
+      {
+        "texte": "Château de Fougères",
+        "points": 2
+      },
+      {
+        "texte": "Château de Beynac",
+        "points": 2
+      },
+      {
+        "texte": "Château de Castelnaud",
+        "points": 2
+      },
+      {
+        "texte": "Château de Bonaguil",
+        "points": 5
+      },
+      {
+        "texte": "Château de Suscinio",
+        "points": 5
+      }
     ],
     "bombe": "Château de Chambord",
     "difficulte": 2
@@ -583,18 +1627,54 @@
     "theme": "france",
     "question": "Cite 9 cépages cultivés en France",
     "reponses": [
-      { "texte": "Merlot", "points": 1 },
-      { "texte": "Cabernet Sauvignon", "points": 1 },
-      { "texte": "Pinot noir", "points": 1 },
-      { "texte": "Chardonnay", "points": 1 },
-      { "texte": "Sauvignon blanc", "points": 1 },
-      { "texte": "Syrah", "points": 2 },
-      { "texte": "Grenache", "points": 2 },
-      { "texte": "Gamay", "points": 2 },
-      { "texte": "Chenin blanc", "points": 2 },
-      { "texte": "Sémillon", "points": 2 },
-      { "texte": "Mourvèdre", "points": 5 },
-      { "texte": "Viognier", "points": 5 }
+      {
+        "texte": "Merlot",
+        "points": 1
+      },
+      {
+        "texte": "Cabernet Sauvignon",
+        "points": 1
+      },
+      {
+        "texte": "Pinot noir",
+        "points": 1
+      },
+      {
+        "texte": "Chardonnay",
+        "points": 1
+      },
+      {
+        "texte": "Sauvignon blanc",
+        "points": 1
+      },
+      {
+        "texte": "Syrah",
+        "points": 2
+      },
+      {
+        "texte": "Grenache",
+        "points": 2
+      },
+      {
+        "texte": "Gamay",
+        "points": 2
+      },
+      {
+        "texte": "Chenin blanc",
+        "points": 2
+      },
+      {
+        "texte": "Sémillon",
+        "points": 2
+      },
+      {
+        "texte": "Mourvèdre",
+        "points": 5
+      },
+      {
+        "texte": "Viognier",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -603,18 +1683,54 @@
     "theme": "france",
     "question": "Cite 9 musées célèbres en France",
     "reponses": [
-      { "texte": "Musée du Louvre", "points": 1 },
-      { "texte": "Musée d'Orsay", "points": 1 },
-      { "texte": "Centre Pompidou", "points": 1 },
-      { "texte": "Musée Picasso", "points": 1 },
-      { "texte": "Musée Rodin", "points": 2 },
-      { "texte": "Musée de l'Orangerie", "points": 2 },
-      { "texte": "Musée du Quai Branly", "points": 2 },
-      { "texte": "MuCEM", "points": 2 },
-      { "texte": "Musée des Confluences", "points": 2 },
-      { "texte": "Musée Unterlinden", "points": 5 },
-      { "texte": "Musée Fabre", "points": 5 },
-      { "texte": "Musée Matisse", "points": 5 }
+      {
+        "texte": "Musée du Louvre",
+        "points": 1
+      },
+      {
+        "texte": "Musée d'Orsay",
+        "points": 1
+      },
+      {
+        "texte": "Centre Pompidou",
+        "points": 1
+      },
+      {
+        "texte": "Musée Picasso",
+        "points": 1
+      },
+      {
+        "texte": "Musée Rodin",
+        "points": 2
+      },
+      {
+        "texte": "Musée de l'Orangerie",
+        "points": 2
+      },
+      {
+        "texte": "Musée du Quai Branly",
+        "points": 2
+      },
+      {
+        "texte": "MuCEM",
+        "points": 2
+      },
+      {
+        "texte": "Musée des Confluences",
+        "points": 2
+      },
+      {
+        "texte": "Musée Unterlinden",
+        "points": 5
+      },
+      {
+        "texte": "Musée Fabre",
+        "points": 5
+      },
+      {
+        "texte": "Musée Matisse",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -623,18 +1739,54 @@
     "theme": "france",
     "question": "Cite 9 grands ports français",
     "reponses": [
-      { "texte": "Le Havre", "points": 1 },
-      { "texte": "Marseille", "points": 1 },
-      { "texte": "Dunkerque", "points": 1 },
-      { "texte": "Calais", "points": 1 },
-      { "texte": "La Rochelle", "points": 1 },
-      { "texte": "Saint-Nazaire", "points": 2 },
-      { "texte": "Rouen", "points": 2 },
-      { "texte": "Bordeaux", "points": 2 },
-      { "texte": "Brest", "points": 2 },
-      { "texte": "Toulon", "points": 2 },
-      { "texte": "Cherbourg", "points": 5 },
-      { "texte": "Sète", "points": 5 }
+      {
+        "texte": "Le Havre",
+        "points": 1
+      },
+      {
+        "texte": "Marseille",
+        "points": 1
+      },
+      {
+        "texte": "Dunkerque",
+        "points": 1
+      },
+      {
+        "texte": "Calais",
+        "points": 1
+      },
+      {
+        "texte": "La Rochelle",
+        "points": 1
+      },
+      {
+        "texte": "Saint-Nazaire",
+        "points": 2
+      },
+      {
+        "texte": "Rouen",
+        "points": 2
+      },
+      {
+        "texte": "Bordeaux",
+        "points": 2
+      },
+      {
+        "texte": "Brest",
+        "points": 2
+      },
+      {
+        "texte": "Toulon",
+        "points": 2
+      },
+      {
+        "texte": "Cherbourg",
+        "points": 5
+      },
+      {
+        "texte": "Sète",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -643,18 +1795,54 @@
     "theme": "france",
     "question": "Cite 9 ponts célèbres de France",
     "reponses": [
-      { "texte": "Pont du Gard", "points": 1 },
-      { "texte": "Viaduc de Millau", "points": 1 },
-      { "texte": "Pont Alexandre-III", "points": 1 },
-      { "texte": "Pont Neuf", "points": 1 },
-      { "texte": "Pont de Normandie", "points": 1 },
-      { "texte": "Pont de Tancarville", "points": 2 },
-      { "texte": "Pont d'Avignon", "points": 2 },
-      { "texte": "Pont de l'île de Ré", "points": 2 },
-      { "texte": "Pont de Saint-Nazaire", "points": 2 },
-      { "texte": "Pont Valentré", "points": 2 },
-      { "texte": "Pont-canal de Briare", "points": 5 },
-      { "texte": "Pont de Brotonne", "points": 5 }
+      {
+        "texte": "Pont du Gard",
+        "points": 1
+      },
+      {
+        "texte": "Viaduc de Millau",
+        "points": 1
+      },
+      {
+        "texte": "Pont Alexandre-III",
+        "points": 1
+      },
+      {
+        "texte": "Pont Neuf",
+        "points": 1
+      },
+      {
+        "texte": "Pont de Normandie",
+        "points": 1
+      },
+      {
+        "texte": "Pont de Tancarville",
+        "points": 2
+      },
+      {
+        "texte": "Pont d'Avignon",
+        "points": 2
+      },
+      {
+        "texte": "Pont de l'île de Ré",
+        "points": 2
+      },
+      {
+        "texte": "Pont de Saint-Nazaire",
+        "points": 2
+      },
+      {
+        "texte": "Pont Valentré",
+        "points": 2
+      },
+      {
+        "texte": "Pont-canal de Briare",
+        "points": 5
+      },
+      {
+        "texte": "Pont de Brotonne",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 2
@@ -663,18 +1851,54 @@
     "theme": "france",
     "question": "Cite 9 villes thermales françaises",
     "reponses": [
-      { "texte": "Vichy", "points": 1 },
-      { "texte": "Évian-les-Bains", "points": 1 },
-      { "texte": "Dax", "points": 1 },
-      { "texte": "Vittel", "points": 1 },
-      { "texte": "Aix-les-Bains", "points": 1 },
-      { "texte": "La Bourboule", "points": 2 },
-      { "texte": "Bagnères-de-Luchon", "points": 2 },
-      { "texte": "Contrexéville", "points": 2 },
-      { "texte": "Gréoux-les-Bains", "points": 2 },
-      { "texte": "Cauterets", "points": 2 },
-      { "texte": "Bagnères-de-Bigorre", "points": 5 },
-      { "texte": "Plombières-les-Bains", "points": 5 }
+      {
+        "texte": "Vichy",
+        "points": 1
+      },
+      {
+        "texte": "Évian-les-Bains",
+        "points": 1
+      },
+      {
+        "texte": "Dax",
+        "points": 1
+      },
+      {
+        "texte": "Vittel",
+        "points": 1
+      },
+      {
+        "texte": "Aix-les-Bains",
+        "points": 1
+      },
+      {
+        "texte": "La Bourboule",
+        "points": 2
+      },
+      {
+        "texte": "Bagnères-de-Luchon",
+        "points": 2
+      },
+      {
+        "texte": "Contrexéville",
+        "points": 2
+      },
+      {
+        "texte": "Gréoux-les-Bains",
+        "points": 2
+      },
+      {
+        "texte": "Cauterets",
+        "points": 2
+      },
+      {
+        "texte": "Bagnères-de-Bigorre",
+        "points": 5
+      },
+      {
+        "texte": "Plombières-les-Bains",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 3
@@ -683,18 +1907,54 @@
     "theme": "france",
     "question": "Cite 9 quartiers célèbres de Paris",
     "reponses": [
-      { "texte": "Montmartre", "points": 1 },
-      { "texte": "Le Marais", "points": 1 },
-      { "texte": "Quartier latin", "points": 1 },
-      { "texte": "Saint-Germain-des-Prés", "points": 1 },
-      { "texte": "Champs-Élysées", "points": 1 },
-      { "texte": "Belleville", "points": 2 },
-      { "texte": "Les Halles", "points": 2 },
-      { "texte": "Montparnasse", "points": 2 },
-      { "texte": "Bastille", "points": 2 },
-      { "texte": "Pigalle", "points": 2 },
-      { "texte": "Ménilmontant", "points": 5 },
-      { "texte": "Butte-aux-Cailles", "points": 5 }
+      {
+        "texte": "Montmartre",
+        "points": 1
+      },
+      {
+        "texte": "Le Marais",
+        "points": 1
+      },
+      {
+        "texte": "Quartier latin",
+        "points": 1
+      },
+      {
+        "texte": "Saint-Germain-des-Prés",
+        "points": 1
+      },
+      {
+        "texte": "Champs-Élysées",
+        "points": 1
+      },
+      {
+        "texte": "Belleville",
+        "points": 2
+      },
+      {
+        "texte": "Les Halles",
+        "points": 2
+      },
+      {
+        "texte": "Montparnasse",
+        "points": 2
+      },
+      {
+        "texte": "Bastille",
+        "points": 2
+      },
+      {
+        "texte": "Pigalle",
+        "points": 2
+      },
+      {
+        "texte": "Ménilmontant",
+        "points": 5
+      },
+      {
+        "texte": "Butte-aux-Cailles",
+        "points": 5
+      }
     ],
     "bombe": "Le Vieux-Port",
     "difficulte": 3
@@ -703,18 +1963,54 @@
     "theme": "france",
     "question": "Cite 9 villes côtières françaises de Méditerranée",
     "reponses": [
-      { "texte": "Marseille", "points": 1 },
-      { "texte": "Nice", "points": 1 },
-      { "texte": "Toulon", "points": 1 },
-      { "texte": "Cannes", "points": 1 },
-      { "texte": "Saint-Tropez", "points": 1 },
-      { "texte": "Antibes", "points": 2 },
-      { "texte": "Fréjus", "points": 2 },
-      { "texte": "Hyères", "points": 2 },
-      { "texte": "Menton", "points": 2 },
-      { "texte": "Sète", "points": 2 },
-      { "texte": "La Ciotat", "points": 5 },
-      { "texte": "Collioure", "points": 5 }
+      {
+        "texte": "Marseille",
+        "points": 1
+      },
+      {
+        "texte": "Nice",
+        "points": 1
+      },
+      {
+        "texte": "Toulon",
+        "points": 1
+      },
+      {
+        "texte": "Cannes",
+        "points": 1
+      },
+      {
+        "texte": "Saint-Tropez",
+        "points": 1
+      },
+      {
+        "texte": "Antibes",
+        "points": 2
+      },
+      {
+        "texte": "Fréjus",
+        "points": 2
+      },
+      {
+        "texte": "Hyères",
+        "points": 2
+      },
+      {
+        "texte": "Menton",
+        "points": 2
+      },
+      {
+        "texte": "Sète",
+        "points": 2
+      },
+      {
+        "texte": "La Ciotat",
+        "points": 5
+      },
+      {
+        "texte": "Collioure",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 1
@@ -723,18 +2019,54 @@
     "theme": "france",
     "question": "Cite 9 cinéastes français",
     "reponses": [
-      { "texte": "François Truffaut", "points": 1 },
-      { "texte": "Jean-Luc Godard", "points": 1 },
-      { "texte": "Jean Renoir", "points": 1 },
-      { "texte": "Luc Besson", "points": 1 },
-      { "texte": "Claude Chabrol", "points": 2 },
-      { "texte": "Jacques Audiard", "points": 2 },
-      { "texte": "Agnès Varda", "points": 2 },
-      { "texte": "Jacques Tati", "points": 2 },
-      { "texte": "Louis Malle", "points": 2 },
-      { "texte": "Robert Bresson", "points": 5 },
-      { "texte": "François Ozon", "points": 5 },
-      { "texte": "Cédric Klapisch", "points": 5 }
+      {
+        "texte": "François Truffaut",
+        "points": 1
+      },
+      {
+        "texte": "Jean-Luc Godard",
+        "points": 1
+      },
+      {
+        "texte": "Jean Renoir",
+        "points": 1
+      },
+      {
+        "texte": "Luc Besson",
+        "points": 1
+      },
+      {
+        "texte": "Claude Chabrol",
+        "points": 2
+      },
+      {
+        "texte": "Jacques Audiard",
+        "points": 2
+      },
+      {
+        "texte": "Agnès Varda",
+        "points": 2
+      },
+      {
+        "texte": "Jacques Tati",
+        "points": 2
+      },
+      {
+        "texte": "Louis Malle",
+        "points": 2
+      },
+      {
+        "texte": "Robert Bresson",
+        "points": 5
+      },
+      {
+        "texte": "François Ozon",
+        "points": 5
+      },
+      {
+        "texte": "Cédric Klapisch",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 3
@@ -743,18 +2075,54 @@
     "theme": "france",
     "question": "Cite 9 parcs d'attractions en France",
     "reponses": [
-      { "texte": "Disneyland Paris", "points": 1 },
-      { "texte": "Parc Astérix", "points": 1 },
-      { "texte": "Puy du Fou", "points": 1 },
-      { "texte": "Futuroscope", "points": 1 },
-      { "texte": "Nigloland", "points": 1 },
-      { "texte": "Le Pal", "points": 2 },
-      { "texte": "Marineland", "points": 2 },
-      { "texte": "OK Corral", "points": 2 },
-      { "texte": "Bagatelle", "points": 2 },
-      { "texte": "Mer de Sable", "points": 2 },
-      { "texte": "Vulcania", "points": 5 },
-      { "texte": "Fraispertuis-City", "points": 5 }
+      {
+        "texte": "Disneyland Paris",
+        "points": 1
+      },
+      {
+        "texte": "Parc Astérix",
+        "points": 1
+      },
+      {
+        "texte": "Puy du Fou",
+        "points": 1
+      },
+      {
+        "texte": "Futuroscope",
+        "points": 1
+      },
+      {
+        "texte": "Nigloland",
+        "points": 1
+      },
+      {
+        "texte": "Le Pal",
+        "points": 2
+      },
+      {
+        "texte": "Marineland",
+        "points": 2
+      },
+      {
+        "texte": "OK Corral",
+        "points": 2
+      },
+      {
+        "texte": "Bagatelle",
+        "points": 2
+      },
+      {
+        "texte": "Mer de Sable",
+        "points": 2
+      },
+      {
+        "texte": "Vulcania",
+        "points": 5
+      },
+      {
+        "texte": "Fraispertuis-City",
+        "points": 5
+      }
     ],
     "bombe": "Europa-Park",
     "difficulte": 1
@@ -763,18 +2131,54 @@
     "theme": "france",
     "question": "Cite 9 pains français",
     "reponses": [
-      { "texte": "Baguette", "points": 1 },
-      { "texte": "Pain de campagne", "points": 1 },
-      { "texte": "Pain complet", "points": 1 },
-      { "texte": "Pain de tradition", "points": 1 },
-      { "texte": "Pain au levain", "points": 1 },
-      { "texte": "Ficelle", "points": 2 },
-      { "texte": "Pain de seigle", "points": 2 },
-      { "texte": "Pain aux céréales", "points": 2 },
-      { "texte": "Fougasse", "points": 2 },
-      { "texte": "Pain de mie", "points": 2 },
-      { "texte": "Miche", "points": 5 },
-      { "texte": "Pain viennois", "points": 5 }
+      {
+        "texte": "Baguette",
+        "points": 1
+      },
+      {
+        "texte": "Pain de campagne",
+        "points": 1
+      },
+      {
+        "texte": "Pain complet",
+        "points": 1
+      },
+      {
+        "texte": "Pain de tradition",
+        "points": 1
+      },
+      {
+        "texte": "Pain au levain",
+        "points": 1
+      },
+      {
+        "texte": "Ficelle",
+        "points": 2
+      },
+      {
+        "texte": "Pain de seigle",
+        "points": 2
+      },
+      {
+        "texte": "Pain aux céréales",
+        "points": 2
+      },
+      {
+        "texte": "Fougasse",
+        "points": 2
+      },
+      {
+        "texte": "Pain de mie",
+        "points": 2
+      },
+      {
+        "texte": "Miche",
+        "points": 5
+      },
+      {
+        "texte": "Pain viennois",
+        "points": 5
+      }
     ],
     "bombe": null,
     "difficulte": 1
@@ -783,20 +2187,616 @@
     "theme": "france",
     "question": "Cite 9 plages célèbres de France",
     "reponses": [
-      { "texte": "Deauville", "points": 1 },
-      { "texte": "Biarritz", "points": 1 },
-      { "texte": "Étretat", "points": 1 },
-      { "texte": "La Baule", "points": 1 },
-      { "texte": "Les Sables-d'Olonne", "points": 1 },
-      { "texte": "Pampelonne", "points": 2 },
-      { "texte": "La Croisette", "points": 2 },
-      { "texte": "Lacanau", "points": 2 },
-      { "texte": "Hossegor", "points": 2 },
-      { "texte": "Juan-les-Pins", "points": 2 },
-      { "texte": "Palavas-les-Flots", "points": 5 },
-      { "texte": "Gruissan", "points": 5 }
+      {
+        "texte": "Deauville",
+        "points": 1
+      },
+      {
+        "texte": "Biarritz",
+        "points": 1
+      },
+      {
+        "texte": "Étretat",
+        "points": 1
+      },
+      {
+        "texte": "La Baule",
+        "points": 1
+      },
+      {
+        "texte": "Les Sables-d'Olonne",
+        "points": 1
+      },
+      {
+        "texte": "Pampelonne",
+        "points": 2
+      },
+      {
+        "texte": "La Croisette",
+        "points": 2
+      },
+      {
+        "texte": "Lacanau",
+        "points": 2
+      },
+      {
+        "texte": "Hossegor",
+        "points": 2
+      },
+      {
+        "texte": "Juan-les-Pins",
+        "points": 2
+      },
+      {
+        "texte": "Palavas-les-Flots",
+        "points": 5
+      },
+      {
+        "texte": "Gruissan",
+        "points": 5
+      }
     ],
     "bombe": "Copacabana",
     "difficulte": 2
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 stations de métro de Paris",
+    "reponses": [
+      {
+        "texte": "Châtelet",
+        "points": 1
+      },
+      {
+        "texte": "Gare de Lyon",
+        "points": 1
+      },
+      {
+        "texte": "Saint-Lazare",
+        "points": 1
+      },
+      {
+        "texte": "République",
+        "points": 1
+      },
+      {
+        "texte": "Bastille",
+        "points": 1
+      },
+      {
+        "texte": "Gare du Nord",
+        "points": 2
+      },
+      {
+        "texte": "Charles de Gaulle-Étoile",
+        "points": 2
+      },
+      {
+        "texte": "Concorde",
+        "points": 2
+      },
+      {
+        "texte": "Montparnasse-Bienvenüe",
+        "points": 2
+      },
+      {
+        "texte": "Opéra",
+        "points": 2
+      },
+      {
+        "texte": "Abbesses",
+        "points": 5
+      },
+      {
+        "texte": "Arts et Métiers",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 journaux quotidiens français",
+    "reponses": [
+      {
+        "texte": "Le Monde",
+        "points": 1
+      },
+      {
+        "texte": "Le Figaro",
+        "points": 1
+      },
+      {
+        "texte": "L'Équipe",
+        "points": 1
+      },
+      {
+        "texte": "Le Parisien",
+        "points": 1
+      },
+      {
+        "texte": "Ouest-France",
+        "points": 1
+      },
+      {
+        "texte": "Libération",
+        "points": 2
+      },
+      {
+        "texte": "Les Échos",
+        "points": 2
+      },
+      {
+        "texte": "La Croix",
+        "points": 2
+      },
+      {
+        "texte": "L'Humanité",
+        "points": 2
+      },
+      {
+        "texte": "La Voix du Nord",
+        "points": 2
+      },
+      {
+        "texte": "L'Est Républicain",
+        "points": 5
+      },
+      {
+        "texte": "Le Dauphiné Libéré",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 symboles républicains français",
+    "reponses": [
+      {
+        "texte": "Drapeau tricolore",
+        "points": 1
+      },
+      {
+        "texte": "La Marseillaise",
+        "points": 1
+      },
+      {
+        "texte": "Marianne",
+        "points": 1
+      },
+      {
+        "texte": "Liberté, Égalité, Fraternité",
+        "points": 1
+      },
+      {
+        "texte": "Coq gaulois",
+        "points": 1
+      },
+      {
+        "texte": "14 Juillet",
+        "points": 2
+      },
+      {
+        "texte": "Bonnet phrygien",
+        "points": 2
+      },
+      {
+        "texte": "Faisceau de licteur",
+        "points": 2
+      },
+      {
+        "texte": "Cocarde tricolore",
+        "points": 2
+      },
+      {
+        "texte": "Sceau de la République",
+        "points": 2
+      },
+      {
+        "texte": "Monogramme RF",
+        "points": 5
+      },
+      {
+        "texte": "La Semeuse",
+        "points": 5
+      }
+    ],
+    "bombe": "Fleur de lys",
+    "difficulte": 2
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 humoristes français connus",
+    "reponses": [
+      {
+        "texte": "Coluche",
+        "points": 1
+      },
+      {
+        "texte": "Jamel Debbouze",
+        "points": 1
+      },
+      {
+        "texte": "Florence Foresti",
+        "points": 1
+      },
+      {
+        "texte": "Les Inconnus",
+        "points": 1
+      },
+      {
+        "texte": "Kev Adams",
+        "points": 1
+      },
+      {
+        "texte": "Pierre Desproges",
+        "points": 2
+      },
+      {
+        "texte": "Fernand Raynaud",
+        "points": 2
+      },
+      {
+        "texte": "Anne Roumanoff",
+        "points": 2
+      },
+      {
+        "texte": "Élie Semoun",
+        "points": 2
+      },
+      {
+        "texte": "Dany Boon",
+        "points": 2
+      },
+      {
+        "texte": "Paul Mirabel",
+        "points": 5
+      },
+      {
+        "texte": "Blanche Gardin",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 2
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 grands chefs cuisiniers français",
+    "reponses": [
+      {
+        "texte": "Paul Bocuse",
+        "points": 1
+      },
+      {
+        "texte": "Alain Ducasse",
+        "points": 1
+      },
+      {
+        "texte": "Joël Robuchon",
+        "points": 1
+      },
+      {
+        "texte": "Cyril Lignac",
+        "points": 1
+      },
+      {
+        "texte": "Philippe Etchebest",
+        "points": 1
+      },
+      {
+        "texte": "Auguste Escoffier",
+        "points": 2
+      },
+      {
+        "texte": "Michel Bras",
+        "points": 2
+      },
+      {
+        "texte": "Pierre Gagnaire",
+        "points": 2
+      },
+      {
+        "texte": "Anne-Sophie Pic",
+        "points": 2
+      },
+      {
+        "texte": "Guy Savoy",
+        "points": 2
+      },
+      {
+        "texte": "Alain Passard",
+        "points": 5
+      },
+      {
+        "texte": "Thierry Marx",
+        "points": 5
+      }
+    ],
+    "bombe": "Gordon Ramsay",
+    "difficulte": 1
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 personnages de bande dessinée franco-belge",
+    "reponses": [
+      {
+        "texte": "Tintin",
+        "points": 1
+      },
+      {
+        "texte": "Astérix",
+        "points": 1
+      },
+      {
+        "texte": "Obélix",
+        "points": 1
+      },
+      {
+        "texte": "Lucky Luke",
+        "points": 1
+      },
+      {
+        "texte": "Les Schtroumpfs",
+        "points": 1
+      },
+      {
+        "texte": "Gaston Lagaffe",
+        "points": 2
+      },
+      {
+        "texte": "Spirou",
+        "points": 2
+      },
+      {
+        "texte": "Boule et Bill",
+        "points": 2
+      },
+      {
+        "texte": "Blake et Mortimer",
+        "points": 2
+      },
+      {
+        "texte": "Michel Vaillant",
+        "points": 2
+      },
+      {
+        "texte": "Largo Winch",
+        "points": 5
+      },
+      {
+        "texte": "Thorgal",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 1
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 départements français homonymes d'un fleuve ou d'une rivière",
+    "reponses": [
+      {
+        "texte": "Loire",
+        "points": 1
+      },
+      {
+        "texte": "Rhône",
+        "points": 1
+      },
+      {
+        "texte": "Marne",
+        "points": 1
+      },
+      {
+        "texte": "Somme",
+        "points": 1
+      },
+      {
+        "texte": "Hérault",
+        "points": 1
+      },
+      {
+        "texte": "Oise",
+        "points": 2
+      },
+      {
+        "texte": "Aisne",
+        "points": 2
+      },
+      {
+        "texte": "Aude",
+        "points": 2
+      },
+      {
+        "texte": "Eure",
+        "points": 2
+      },
+      {
+        "texte": "Cher",
+        "points": 2
+      },
+      {
+        "texte": "Vienne",
+        "points": 5
+      },
+      {
+        "texte": "Mayenne",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 villes françaises dont le nom commence par « Mont »",
+    "reponses": [
+      {
+        "texte": "Montpellier",
+        "points": 1
+      },
+      {
+        "texte": "Montauban",
+        "points": 1
+      },
+      {
+        "texte": "Montélimar",
+        "points": 1
+      },
+      {
+        "texte": "Montreuil",
+        "points": 1
+      },
+      {
+        "texte": "Montluçon",
+        "points": 1
+      },
+      {
+        "texte": "Montbéliard",
+        "points": 2
+      },
+      {
+        "texte": "Montargis",
+        "points": 2
+      },
+      {
+        "texte": "Montrouge",
+        "points": 2
+      },
+      {
+        "texte": "Montmorency",
+        "points": 2
+      },
+      {
+        "texte": "Montbrison",
+        "points": 2
+      },
+      {
+        "texte": "Mont-de-Marsan",
+        "points": 5
+      },
+      {
+        "texte": "Montceau-les-Mines",
+        "points": 5
+      }
+    ],
+    "bombe": "Mont Ventoux",
+    "difficulte": 1
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 races bovines françaises",
+    "reponses": [
+      {
+        "texte": "Charolaise",
+        "points": 1
+      },
+      {
+        "texte": "Limousine",
+        "points": 1
+      },
+      {
+        "texte": "Montbéliarde",
+        "points": 1
+      },
+      {
+        "texte": "Normande",
+        "points": 1
+      },
+      {
+        "texte": "Salers",
+        "points": 1
+      },
+      {
+        "texte": "Blonde d'Aquitaine",
+        "points": 2
+      },
+      {
+        "texte": "Aubrac",
+        "points": 2
+      },
+      {
+        "texte": "Abondance",
+        "points": 2
+      },
+      {
+        "texte": "Tarentaise",
+        "points": 2
+      },
+      {
+        "texte": "Gasconne",
+        "points": 2
+      },
+      {
+        "texte": "Parthenaise",
+        "points": 5
+      },
+      {
+        "texte": "Bretonne Pie-Noir",
+        "points": 5
+      }
+    ],
+    "bombe": null,
+    "difficulte": 3
+  },
+  {
+    "theme": "france",
+    "question": "Cite 9 personnalités françaises ayant remporté le prix Nobel",
+    "reponses": [
+      {
+        "texte": "Marie Curie",
+        "points": 1
+      },
+      {
+        "texte": "Albert Camus",
+        "points": 1
+      },
+      {
+        "texte": "Annie Ernaux",
+        "points": 1
+      },
+      {
+        "texte": "Patrick Modiano",
+        "points": 1
+      },
+      {
+        "texte": "André Gide",
+        "points": 1
+      },
+      {
+        "texte": "Pierre Curie",
+        "points": 2
+      },
+      {
+        "texte": "Henri Becquerel",
+        "points": 2
+      },
+      {
+        "texte": "Irène Joliot-Curie",
+        "points": 2
+      },
+      {
+        "texte": "Frédéric Joliot-Curie",
+        "points": 2
+      },
+      {
+        "texte": "Romain Rolland",
+        "points": 2
+      },
+      {
+        "texte": "Victor Grignard",
+        "points": 5
+      },
+      {
+        "texte": "Jean Tirole",
+        "points": 5
+      }
+    ],
+    "bombe": "Victor Hugo",
+    "difficulte": 3
   }
 ]
